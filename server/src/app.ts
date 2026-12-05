@@ -3,7 +3,8 @@ import helmet from 'helmet';
 import cors from 'cors';
 import compression from 'compression';
 import path from 'node:path';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { env } from './config/env.js';
 import { apiRouter } from './routes/index.js';
 import { errorHandler } from './middleware/errors.js';
@@ -11,8 +12,24 @@ import type { RateLimitOptions } from './middleware/rateLimit.js';
 
 export type AppOptions = { rateLimit?: RateLimitOptions; clientDist?: string };
 
+/**
+ * CSP hashes for the executable inline scripts in the built index.html (the motion flag).
+ * JSON-LD blocks are data, not script, so they need no allowance. No 'unsafe-inline'.
+ */
+export function inlineScriptHashes(indexHtml: string): string[] {
+  const hashes: string[] = [];
+  const INLINE_SCRIPT = /<script(?![^>]*\bsrc=)(?![^>]*type="application\/ld\+json")[^>]*>([\s\S]*?)<\/script>/g;
+  for (const m of indexHtml.matchAll(INLINE_SCRIPT)) {
+    hashes.push(`'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`);
+  }
+  return hashes;
+}
+
 export function createApp(opts: AppOptions = {}): Express {
   const app = express();
+  const dist = opts.clientDist ?? env.CLIENT_DIST;
+  const indexFile = dist ? path.join(dist, 'index.html') : '';
+  const scriptHashes = indexFile && existsSync(indexFile) ? inlineScriptHashes(readFileSync(indexFile, 'utf8')) : [];
   app.disable('x-powered-by');
   app.set('trust proxy', env.TRUST_PROXY);
   app.use(compression());
@@ -25,7 +42,7 @@ export function createApp(opts: AppOptions = {}): Express {
           'img-src': ["'self'", 'data:'],
           'frame-src': ["'self'", 'https://www.google.com', 'https://maps.google.com'],
           'connect-src': ["'self'"],
-          'script-src': ["'self'", "'unsafe-inline'"], // prerendered pages inline JSON-LD + the motion flag
+          'script-src': ["'self'", ...scriptHashes],
           'form-action': ["'self'"],
         },
       },
@@ -42,7 +59,6 @@ export function createApp(opts: AppOptions = {}): Express {
   app.use('/api', apiRouter(opts.rateLimit));
 
   // Production: serve the prerendered client build from the same origin.
-  const dist = opts.clientDist ?? env.CLIENT_DIST;
   if (dist && existsSync(dist)) {
     app.use(
       express.static(dist, {
