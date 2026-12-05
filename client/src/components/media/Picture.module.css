@@ -1,0 +1,53 @@
+.frame {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background: var(--sand-deep);
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+
+.frame picture,
+.frame img {
+  width: 100%;
+  height: 100%;
+}
+
+.frame img {
+  object-fit: cover;
+}
+
+/* Branded placeholder, shown until owner or licensed photography is supplied. */
+.tone-sand {
+  background:
+    radial-gradient(120% 90% at 30% 20%, #efe7da 0%, transparent 60%),
+    linear-gradient(160deg, #e6dccb 0%, #d9ccb6 100%);
+  color: color-mix(in oklab, var(--terracotta) 45%, transparent);
+}
+
+.tone-teal {
+  background:
+    radial-gradient(120% 90% at 70% 15%, #2a7c87 0%, transparent 60%),
+    linear-gradient(160deg, #1d6c78 0%, #134c54 100%);
+  color: color-mix(in oklab, var(--ivory) 22%, transparent);
+}
+
+.tone-deep {
+  background:
+    radial-gradient(110% 80% at 30% 20%, #19484e 0%, transparent 60%),
+    linear-gradient(160deg, #0f3a3f 0%, #0a2b2f 100%);
+  color: color-mix(in oklab, var(--terracotta-glow) 30%, transparent);
+}
+
+.mark {
+  position: absolute;
+  width: 38%;
+  max-width: 11rem;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+}

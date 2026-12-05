@@ -1,0 +1,139 @@
+.footer {
+  position: relative;
+  overflow: hidden;
+  padding-top: clamp(4rem, 3rem + 5vw, 7rem);
+  padding-bottom: calc(var(--space-6) + env(safe-area-inset-bottom));
+}
+
+.spiral {
+  position: absolute;
+  right: -12rem;
+  top: -10rem;
+  width: 40rem;
+  color: var(--terracotta-glow);
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  gap: var(--space-7);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .brandCol {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+  }
+  .brandCol {
+    grid-column: auto;
+  }
+}
+
+.logoLink {
+  display: inline-block;
+  color: var(--ivory);
+}
+
+.logo {
+  width: min(16rem, 70vw);
+}
+
+.blurb {
+  margin-top: var(--space-5);
+  max-width: 24rem;
+  color: var(--mist);
+  font-size: var(--fs-small);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: var(--space-4);
+  color: var(--ivory);
+}
+
+.col ul {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.col a {
+  display: inline-block;
+  padding-block: 0.3rem;
+  color: var(--mist);
+  text-decoration: none;
+  transition: color var(--dur-micro) ease;
+}
+
+@media (hover: hover) {
+  .col a:hover {
+    color: var(--ivory);
+    text-decoration: underline;
+  }
+}
+
+.muted {
+  color: var(--mist);
+  font-size: var(--fs-small);
+}
+
+.muted a {
+  color: var(--ivory) !important;
+  text-decoration: underline !important;
+}
+
+.address {
+  font-style: normal;
+  display: grid;
+  gap: 0.35rem;
+  color: var(--mist);
+}
+
+.socials {
+  display: flex !important;
+  gap: var(--space-4) !important;
+  margin-top: var(--space-4);
+}
+
+.legal {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: clamp(3rem, 2rem + 4vw, 6rem);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line-on-dark);
+  color: var(--mist);
+  font-size: 0.875rem;
+}
+
+.legal ul {
+  display: flex;
+  gap: var(--space-5);
+}
+
+.legal a {
+  color: var(--mist);
+  display: inline-block;
+  padding-block: 0.25rem;
+}
+
+@media (max-width: 767px) {
+  /* room for the sticky mobile action bar */
+  .footer {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom));
+  }
+}

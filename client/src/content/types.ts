@@ -1,0 +1,113 @@
+/**
+ * Every business fact is either confirmed by the owner or pending.
+ * Pending facts are never rendered as if they were real.
+ */
+export type FactStatus = 'confirmed' | 'pending';
+export type Fact<T> = { status: 'confirmed'; value: T } | { status: 'pending'; value?: undefined; note?: string };
+
+/** Items in collections carry their own status; `sample` marks development-only demo data. */
+export type Publishable = { status: FactStatus; sample?: boolean };
+
+export type Format = 'studio' | 'online';
+export type OnlineFormat = 'live-group' | 'live-1to1' | 'on-demand';
+export type Level = 'beginner' | 'returning' | 'intermediate' | 'experienced';
+
+export type ImageRef = {
+  /** Key into the image registry (content/images.ts). */
+  slot: string;
+};
+
+export type Program = Publishable & {
+  slug: string;
+  name: string;
+  summary: string;
+  description: string[];
+  levels: Level[];
+  durationMin?: number;
+  formats: Format[];
+  onlineFormats?: OnlineFormat[];
+  approach: string;
+  benefits: string[];
+  suitableFor: string[];
+  image: ImageRef;
+};
+
+export type Weekday = 'mon' | 'tue' | 'wed' | 'thu' | 'fri' | 'sat' | 'sun';
+
+export type ScheduleSlot = Publishable & {
+  id: string;
+  day: Weekday;
+  start: string; // "06:30"
+  durationMin: number;
+  programSlug: string;
+  format: Format;
+  instructorId?: string;
+};
+
+export type PricePlan = Publishable & {
+  id: string;
+  name: string;
+  price: number;
+  currency: 'INR';
+  per: string; // "per class", "per month"
+  format: Format | 'both';
+  includes: string[];
+  terms?: string;
+  highlight?: boolean;
+};
+
+export type Instructor = Publishable & {
+  id: string;
+  name: string;
+  role: string;
+  intro: string[];
+  philosophy?: string;
+  qualifications: string[];
+  experienceYears?: number;
+  image: ImageRef;
+};
+
+export type Testimonial = Publishable & {
+  id: string;
+  quote: string;
+  name: string;
+  context?: string;
+  permissionConfirmed: boolean;
+};
+
+export type FaqItem = {
+  id: string;
+  question: string;
+  /** General guidance that is true for any yoga class. */
+  answer: string;
+  /** Business facts the full answer depends on; if pending, the UI adds a "we'll confirm" note. */
+  dependsOn?: (keyof import('./business').Business)[];
+  group: 'Getting started' | 'Studio' | 'Online' | 'Booking & policies';
+};
+
+export type GalleryItem = { id: string; image: ImageRef; caption?: string; layout?: 'tall' | 'wide' | 'square' };
+
+export const LEVEL_LABEL: Record<Level, string> = {
+  beginner: 'Beginner',
+  returning: 'Returning',
+  intermediate: 'Intermediate',
+  experienced: 'Experienced',
+};
+
+export const FORMAT_LABEL: Record<Format, string> = { studio: 'In the studio', online: 'Online' };
+
+export const ONLINE_FORMAT_LABEL: Record<OnlineFormat, string> = {
+  'live-group': 'Live group class',
+  'live-1to1': 'Live one-to-one',
+  'on-demand': 'Recorded, on demand',
+};
+
+export const WEEKDAYS: { key: Weekday; short: string; long: string }[] = [
+  { key: 'mon', short: 'Mon', long: 'Monday' },
+  { key: 'tue', short: 'Tue', long: 'Tuesday' },
+  { key: 'wed', short: 'Wed', long: 'Wednesday' },
+  { key: 'thu', short: 'Thu', long: 'Thursday' },
+  { key: 'fri', short: 'Fri', long: 'Friday' },
+  { key: 'sat', short: 'Sat', long: 'Saturday' },
+  { key: 'sun', short: 'Sun', long: 'Sunday' },
+];

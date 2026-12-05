@@ -21,11 +21,11 @@ A premium, conversion-focused website for a hybrid (studio + online) yoga brand.
 
 ## 3. Content-integrity mechanism
 - `client/src/content/` holds typed content. Every business fact is a `Fact<T>` = `{ status: 'confirmed' | 'pending', value?: T }`, or the collection item has `status`.
-- `client/src/content/demo.ts` holds clearly labelled **sample** data, used only when `import.meta.env.VITE_DEMO_CONTENT === 'true'` (the default in `.env.development`). The production build defaults it to false. The `npm run build` script fails if `VITE_DEMO_CONTENT=true` and `VITE_ALLOW_DEMO_BUILD` is not set.
+- `client/src/content/demo.ts` holds clearly labelled **sample** data, used only when `import.meta.env.ANTARANG_DEMO_CONTENT === 'true'` (the default in `.env.development`). The production build defaults it to false. The `npm run build` script fails if `ANTARANG_DEMO_CONTENT=true` and `ANTARANG_ALLOW_DEMO_BUILD` is not set.
 - The selectors `getPrograms()`, `getSchedule()` and so on return confirmed items, plus demo items (tagged `sample: true`) only in demo mode. Components render a "SAMPLE" tag on sample items.
 - Empty-state components (`<PendingNotice>`) replace sections without confirmed data: "Our timetable is being finalised. Ask us and we'll share current timings." The CTA goes to the enquiry form (WhatsApp too if configured).
 - Hidden entirely when unconfirmed: testimonials, instructor credentials, ratings, the map, structured-data fields.
-- Contact config comes from `client/src/content/business.ts` plus env overrides (`VITE_WHATSAPP_NUMBER`, `VITE_PHONE`, `VITE_EMAIL`). WhatsApp UI renders only when a valid E.164 number is present.
+- Contact config comes from `client/src/content/business.ts` plus env overrides (`ANTARANG_WHATSAPP_NUMBER`, `ANTARANG_PHONE`, `ANTARANG_EMAIL`). WhatsApp UI renders only when a valid E.164 number is present.
 
 ## 4. Information architecture
 

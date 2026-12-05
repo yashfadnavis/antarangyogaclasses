@@ -1,0 +1,16 @@
+.lines {
+  display: block;
+}
+
+.line {
+  display: block;
+  overflow: clip;
+  /* room for descenders and italic overhang inside the mask */
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.inner {
+  display: inline-block;
+  will-change: transform;
+}

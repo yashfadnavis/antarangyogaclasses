@@ -153,7 +153,7 @@ it('hides samples when demo is off', () => expect(selectPrograms({ demo: false }
 it('includes samples in demo mode', () => expect(selectPrograms({ demo: true }).some(p => p.sample)).toBe(true));
 it('only confirmed real items are returned', () => expect(selectPrograms({ demo: false }).every(p => p.status === 'confirmed')).toBe(true));
 ```
-- [ ] Implement `types.ts` (`Fact<T>`, `Program`, `ScheduleSlot`, `PricePlan`, `Instructor`, `Testimonial`, `FaqItem`, `GalleryImage`), `business.ts` (all pending except name and online formats), empty confirmed collections, `demo.ts` (sample items with `sample:true`), and the selectors in `index.ts` that read `import.meta.env.VITE_DEMO_CONTENT`.
+- [ ] Implement `types.ts` (`Fact<T>`, `Program`, `ScheduleSlot`, `PricePlan`, `Instructor`, `Testimonial`, `FaqItem`, `GalleryImage`), `business.ts` (all pending except name and online formats), empty confirmed collections, `demo.ts` (sample items with `sample:true`), and the selectors in `index.ts` that read `import.meta.env.ANTARANG_DEMO_CONTENT`.
 - [ ] Tests PASS. Commit.
 
 ### Task 5: Brand assets

@@ -1,0 +1,146 @@
+.btn {
+  --bg: var(--teal);
+  --fg: var(--ivory);
+  --bd: var(--teal);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0 1.75rem;
+  border: 1px solid var(--bd);
+  border-radius: var(--radius-s);
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-text);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+  text-decoration: none;
+  text-align: center;
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    color var(--dur-ui) var(--ease-out),
+    border-color var(--dur-ui) var(--ease-out),
+    background-color var(--dur-ui) var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Fill that rises from the bottom on hover: slow, like a breath in. */
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--fill, var(--teal-ink));
+  transform: translateY(101%);
+  transition: transform var(--dur-ui) var(--ease-out);
+}
+
+@media (hover: hover) {
+  .btn:hover::before {
+    transform: translateY(0);
+  }
+  .btn:hover {
+    color: var(--fg-hover, var(--fg));
+    border-color: var(--bd-hover, var(--bd));
+  }
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.lg {
+  min-height: 3.75rem;
+  padding: 0 2.25rem;
+  font-size: 1rem;
+}
+
+.label {
+  position: relative;
+}
+
+.icon {
+  display: inline-flex;
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.icon :global(svg) {
+  width: 100%;
+  height: 100%;
+}
+
+.primary {
+  --fill: var(--teal-ink);
+}
+
+.secondary {
+  --bg: transparent;
+  --fg: var(--ink);
+  --bd: var(--line-strong);
+  --fill: var(--deep);
+  --fg-hover: var(--ivory);
+  --bd-hover: var(--deep);
+}
+
+.light {
+  --bg: var(--ivory);
+  --fg: var(--deep);
+  --bd: var(--ivory);
+  --fill: var(--sand);
+}
+
+.ghost-light {
+  --bg: transparent;
+  --fg: var(--ivory);
+  --bd: var(--line-on-dark);
+  --fill: var(--ivory);
+  --fg-hover: var(--deep);
+  --bd-hover: var(--ivory);
+}
+
+.text,
+.text-light {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  --fg: var(--teal);
+  overflow: visible;
+}
+
+.text-light {
+  --fg: var(--ivory);
+}
+
+.text::before,
+.text-light::before {
+  inset: auto 0 0.55rem 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0.35);
+  transform-origin: left;
+}
+
+@media (hover: hover) {
+  .text:hover::before,
+  .text-light:hover::before {
+    transform: scaleX(1);
+  }
+}
+
+.text:focus-visible::before,
+.text-light:focus-visible::before {
+  transform: scaleX(1);
+}
+
+@media (max-width: 479px) {
+  .btn:not(.text):not(.text-light) {
+    width: 100%;
+  }
+}

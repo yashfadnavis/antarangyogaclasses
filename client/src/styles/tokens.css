@@ -1,0 +1,79 @@
+/* Antarang design tokens. Source of truth: docs/BRAND_GUIDELINES.md */
+:root {
+  /* Colour */
+  --ivory: #f6f2ea;
+  --sand: #e8dfd0;
+  --sand-deep: #ddd1bd;
+  --teal: #1d6c78;
+  --teal-ink: #174f55;
+  --deep: #0f3a3f;
+  --deep-2: #0b2e32;
+  --ink: #22261f;
+  --muted: #5e625a;
+  --terracotta: #b4694b;
+  --terracotta-ink: #9a5136;
+  --terracotta-glow: #e3a584;
+  --sage: #a5ac92;
+  --mist: #c9d6cf;
+  --white: #fffdf8;
+
+  --line: color-mix(in oklab, var(--ink) 16%, transparent);
+  --line-strong: color-mix(in oklab, var(--ink) 30%, transparent);
+  --line-on-dark: color-mix(in oklab, var(--ivory) 22%, transparent);
+
+  /* Type */
+  --font-display: 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+  --font-text: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --fs-display: clamp(3.25rem, 1.6rem + 6.6vw, 8.75rem);
+  --fs-h1: clamp(2.75rem, 1.7rem + 4.2vw, 5.75rem);
+  --fs-h2: clamp(2.125rem, 1.5rem + 2.6vw, 3.875rem);
+  --fs-h3: clamp(1.5rem, 1.25rem + 1vw, 2.125rem);
+  --fs-lead: clamp(1.125rem, 1rem + 0.45vw, 1.375rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9375rem;
+  --fs-label: 0.8125rem;
+
+  /* Space (spacious density) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+  --section-y: clamp(5rem, 3rem + 8vw, 10rem);
+  --gutter: clamp(1.25rem, 0.5rem + 3.2vw, 4rem);
+  --max: 88rem;
+  --measure: 38rem;
+
+  /* Shape */
+  --radius-s: 2px;
+  --radius-m: 6px;
+  --leaf: min(40%, 14rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 0.25s;
+  --dur-ui: 0.45s;
+
+  /* Layers */
+  --z-header: 50;
+  --z-float: 60;
+  --z-menu: 80;
+  --z-dialog: 100;
+
+  --header-h: 5.25rem;
+  --shadow-float: 0 10px 30px -12px rgb(15 58 63 / 0.45);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-h: 4.25rem;
+  }
+}

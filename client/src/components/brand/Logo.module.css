@@ -1,0 +1,9 @@
+.logo {
+  display: block;
+  line-height: 0;
+}
+
+.logo :global(svg) {
+  width: 100%;
+  height: auto;
+}

@@ -1,0 +1,85 @@
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--deep);
+  color: var(--ivory);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-top: var(--header-h);
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.7s var(--ease-out);
+}
+
+.menu[data-open] {
+  clip-path: inset(0 0 0 0);
+}
+
+.menu[hidden] {
+  display: block;
+  visibility: hidden;
+  transition:
+    clip-path 0.5s var(--ease-out),
+    visibility 0s 0.5s;
+}
+
+.spiral {
+  position: absolute;
+  right: -30vw;
+  bottom: -20vw;
+  width: 110vw;
+  max-width: 44rem;
+  color: var(--terracotta-glow);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-7);
+  min-height: calc(100dvh - var(--header-h));
+  padding-block: var(--space-6) var(--space-7);
+}
+
+.primary li a {
+  display: block;
+  padding-block: 0.2rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 1.6rem + 3.5vw, 3.5rem);
+  font-weight: 300;
+  line-height: 1.12;
+  text-decoration: none;
+}
+
+.primary a.active {
+  color: var(--terracotta-glow);
+}
+
+.secondary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin-top: var(--space-6);
+  color: var(--mist);
+}
+
+.secondary a {
+  display: inline-block;
+  padding-block: 0.5rem;
+  text-decoration: none;
+}
+
+.cta {
+  display: grid;
+  gap: var(--space-3);
+  max-width: 26rem;
+}
+
+@media (min-width: 1100px) {
+  .menu {
+    display: none !important;
+  }
+}
