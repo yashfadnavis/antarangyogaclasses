@@ -1,6 +1,6 @@
 # Test Report
 
-**Date:** 2026-12-06 · **Branch:** `feat/website` · **Environment:** Windows 11, Node 24.19, MongoDB 6.0 (local), Chromium (Playwright 1.5x), Lighthouse 13.
+**Date:** 2026-12-06 · **Branch:** `feat/website` · **Environment:** Windows 11, Node 24.19, MongoDB 6.0 (local), Chromium (Playwright 1.65.2), Lighthouse 13.
 Every result below was produced by a command that was actually run. Nothing is estimated or assumed.
 
 ## 1. Summary
