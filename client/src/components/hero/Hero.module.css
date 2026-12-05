@@ -106,11 +106,14 @@
 
 .title {
   color: var(--ivory);
+  /* Authored line breaks: keep each line whole; size capped so both lines fit the copy column. */
+  font-size: min(var(--fs-display), 7.75rem, 12.5vw);
   /* Hanging indent: the second line steps in, like breath settling. */
 }
 
 .title :global(.line) {
   display: block;
+  white-space: nowrap;
   overflow: clip;
   padding-bottom: 0.06em;
 }
