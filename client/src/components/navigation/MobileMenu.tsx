@@ -45,7 +45,7 @@ export default function MobileMenu({ open, onClose, returnFocusTo }: Props) {
     document.addEventListener('keydown', onKey);
 
     if (!motionDisabled() && el) {
-      gsap.fromTo(el.querySelectorAll('[data-item]'), { yPercent: 60, autoAlpha: 0 }, { yPercent: 0, autoAlpha: 1, stagger: 0.05, duration: 0.9, ease: 'expo.out', delay: 0.15 });
+      gsap.fromTo(el.querySelectorAll('[data-item]'), { yPercent: 60, opacity: 0 }, { yPercent: 0, opacity: 1, stagger: 0.05, duration: 0.9, ease: 'expo.out', delay: 0.15 });
     }
 
     const toggle = returnFocusTo.current;

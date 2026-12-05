@@ -13,14 +13,7 @@
 
 /* JS motion hides only what the intro timeline reveals. */
 :global(.js-motion) .hero [data-hero-reveal] {
-  visibility: hidden;
-  animation: reveal-fallback 0s linear 2.5s forwards;
-}
-
-@keyframes reveal-fallback {
-  to {
-    visibility: visible;
-  }
+  opacity: 0;
 }
 
 .spiral {

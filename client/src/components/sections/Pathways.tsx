@@ -46,8 +46,8 @@ export default function Pathways() {
               </span>
               <h3 className={styles.title}>{s.title}</h3>
               <p className={styles.text}>{s.text}</p>
-              <Link to={`/programs?level=${s.level}`} className={styles.link}>
-                Classes for this stage<span className="visually-hidden">: {s.title}</span>
+              <Link to={`/programs?level=${s.level}`} className={styles.link} aria-label={`Classes for this stage: ${s.title}`}>
+                Classes for this stage
               </Link>
             </li>
           ))}

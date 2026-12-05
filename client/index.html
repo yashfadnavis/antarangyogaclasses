@@ -9,7 +9,12 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <!-- Motion is enabled only when JS runs and the visitor has not asked for reduced motion; content is always visible otherwise. -->
     <script>
-      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');
+      var d = document.documentElement;
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        d.classList.add('js-motion');
+        // Safety net: if the app never starts, turn motion off so nothing stays hidden.
+        setTimeout(function () { if (!d.classList.contains('app-ready')) d.classList.remove('js-motion'); }, 4000);
+      }
     </script>
   </head>
   <body>

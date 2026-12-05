@@ -20,12 +20,12 @@ export default function Hero() {
       const q = gsap.utils.selector(root);
       const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
 
-      tl.set(q('[data-hero-reveal]'), { autoAlpha: 1 })
+      tl.set(q('[data-hero-reveal]'), { opacity: 1 })
         .fromTo(q(`.${styles.archClip}`), { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.5, ease: 'expo.inOut' }, 0)
         .from(q(`.${styles.archClip} img, .${styles.archClip} [data-placeholder]`), { scale: 1.18, duration: 2, ease: 'power3.out' }, 0)
         .from(q(`.${styles.title} .line > span`), { yPercent: 110, duration: 1.2, stagger: 0.1 }, 0.35)
         .fromTo(spiral.current, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.4, ease: 'power2.inOut' }, 0.2)
-        .from(q('[data-hero-fade]'), { autoAlpha: 0, y: 16, duration: 1, stagger: 0.08, ease: 'power3.out' }, 0.9)
+        .from(q('[data-hero-fade]'), { opacity: 0, y: 16, duration: 1, stagger: 0.08, ease: 'power3.out' }, 0.9)
         .set(q(`.${styles.archClip}`), { clearProps: 'clipPath' });
 
       // Gentle drift of the image as the hero scrolls away.

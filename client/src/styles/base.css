@@ -125,17 +125,10 @@ ol[role='list'] {
   border: 0;
 }
 
-/* Content that animates in is only hidden when JS motion is active, so it is always visible without JS. */
+/* Content that animates in is only hidden while JS motion is active (see index.html safety net).
+   Opacity, not visibility, so hidden-until-revealed links stay keyboard focusable. */
 .js-motion [data-reveal] {
-  visibility: hidden;
-  /* Safety net: if the app bundle never runs, reveal content anyway. GSAP sets inline visibility first. */
-  animation: reveal-fallback 0s linear 2.5s forwards;
-}
-
-@keyframes reveal-fallback {
-  to {
-    visibility: visible;
-  }
+  opacity: 0;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -147,6 +140,11 @@ ol[role='list'] {
     transition-duration: 0.01ms !important;
   }
   .js-motion [data-reveal] {
-    visibility: visible;
+    opacity: 1;
   }
+}
+
+/* Image reveals scale their contents; clip-path alone does not stop that widening the page. */
+[data-reveal='image'] {
+  overflow: clip;
 }

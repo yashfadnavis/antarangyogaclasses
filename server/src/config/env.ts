@@ -11,6 +11,8 @@ const schema = z.object({
   IP_HASH_SALT: z.string().min(8).default('change-me-in-production'),
   /** Directory of the built client to serve in production. */
   CLIENT_DIST: z.string().optional(),
+  /** Enquiries allowed per IP per 10 minutes. */
+  ENQUIRY_RATE_LIMIT_MAX: z.coerce.number().int().positive().default(5),
   TRUST_PROXY: z.coerce.number().int().min(0).default(0),
   SMTP_HOST: z.string().optional(),
   SMTP_PORT: z.coerce.number().int().optional(),
