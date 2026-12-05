@@ -1,0 +1,128 @@
+.screen {
+  clip-path: url(#ellipse);
+  width: min(100%, 22rem);
+  justify-self: end;
+}
+
+.headActions {
+  margin-top: var(--space-3);
+}
+
+.h2 {
+  color: var(--teal);
+  margin-bottom: var(--space-6);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.formats {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--line-strong);
+}
+
+.format {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  justify-items: start;
+  padding-block: var(--space-6);
+  border-bottom: 1px solid var(--line);
+}
+
+.formatNum {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--terracotta-ink);
+}
+
+.formatTitle {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.formatLead {
+  color: var(--ink);
+}
+
+.points {
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+.points li::marker {
+  color: var(--teal);
+}
+
+@media (min-width: 900px) {
+  .formats {
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 0;
+  }
+  .format {
+    padding: var(--space-6) var(--space-6) var(--space-6) var(--space-5);
+    border-top: 1px solid var(--line-strong);
+    border-bottom: 0;
+    border-left: 1px solid var(--line);
+  }
+  .format:first-child {
+    border-left: 0;
+    padding-left: 0;
+  }
+}
+
+.howGrid {
+  display: grid;
+  gap: var(--space-7);
+}
+
+@media (min-width: 1024px) {
+  .howGrid {
+    grid-template-columns: 1fr 1.3fr;
+    gap: clamp(3rem, 7vw, 8rem);
+  }
+}
+
+.how {
+  display: grid;
+  border-top: 1px solid var(--line-strong);
+}
+
+.how li {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: var(--space-4);
+  padding-block: var(--space-5);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.howNum {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--teal-ink);
+}
+
+.howTitle {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 0.25rem;
+}
+
+.list {
+  border-bottom: 1px solid var(--line);
+}
+
+.tz {
+  margin-top: var(--space-4);
+  color: var(--muted);
+  font-size: var(--fs-label);
+}

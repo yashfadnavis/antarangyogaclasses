@@ -1,0 +1,41 @@
+.title {
+  color: var(--terracotta-glow);
+  margin-bottom: var(--space-7);
+}
+
+.feature {
+  max-width: 56rem;
+}
+
+.bigQuote {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.2rem + 2.2vw, 3rem);
+  font-weight: 300;
+  line-height: 1.25;
+}
+
+.cap {
+  margin-top: var(--space-5);
+  color: var(--mist);
+  font-size: var(--fs-small);
+}
+
+.more {
+  display: grid;
+  gap: var(--space-7);
+  margin-top: var(--space-9);
+  padding-top: var(--space-7);
+  border-top: 1px solid var(--line-on-dark);
+}
+
+.more blockquote {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 900px) {
+  .more {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

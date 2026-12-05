@@ -1,0 +1,95 @@
+.header {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding-top: calc(var(--header-h) + clamp(3rem, 2rem + 6vw, 7rem));
+  padding-bottom: clamp(3.5rem, 2rem + 5vw, 6.5rem);
+}
+
+.ivory {
+  background: var(--ivory);
+}
+
+.sand {
+  background: var(--sand);
+}
+
+.deep {
+  background: var(--deep);
+  color: var(--ivory);
+}
+
+.spiral {
+  position: absolute;
+  z-index: -1;
+  right: clamp(-14rem, -12vw, -4rem);
+  top: clamp(-10rem, -6vw, -3rem);
+  width: clamp(20rem, 38vw, 38rem);
+  color: var(--terracotta);
+  opacity: 0.28;
+  pointer-events: none;
+}
+
+.deep .spiral {
+  color: var(--terracotta-glow);
+  opacity: 0.4;
+}
+
+.inner {
+  display: grid;
+  gap: var(--space-7);
+}
+
+.main {
+  display: grid;
+  gap: var(--space-5);
+  align-content: start;
+}
+
+@media (min-width: 1024px) {
+  .withAside {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: end;
+    gap: clamp(3rem, 6vw, 7rem);
+  }
+}
+
+.title {
+  color: var(--teal);
+  max-width: 16ch;
+}
+
+.deep .title {
+  color: var(--ivory);
+}
+
+.intro {
+  max-width: 36rem;
+  color: var(--muted);
+}
+
+.deep .intro {
+  color: var(--mist);
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.6rem;
+  font-size: var(--fs-label);
+  color: var(--muted);
+}
+
+.deep .crumbs ol {
+  color: var(--mist);
+}
+
+.crumbs li + li::before {
+  content: '/';
+  margin-right: 0.6rem;
+  opacity: 0.6;
+}
+
+.crumbs a {
+  color: inherit;
+}

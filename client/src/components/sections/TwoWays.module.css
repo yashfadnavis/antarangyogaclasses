@@ -1,0 +1,136 @@
+.wrap {
+  padding-top: var(--section-y);
+  background: var(--ivory);
+}
+
+.head {
+  display: grid;
+  gap: var(--space-5);
+  margin-bottom: clamp(3rem, 2rem + 4vw, 6rem);
+}
+
+.head h2 {
+  color: var(--ink);
+}
+
+.headNote {
+  color: var(--muted);
+  max-width: 30rem;
+}
+
+@media (min-width: 1024px) {
+  .head {
+    grid-template-columns: 1.4fr 1fr;
+    align-items: end;
+  }
+}
+
+.split {
+  display: grid;
+}
+
+/* Studio: warm, textured, arch-framed, taller. */
+.studio {
+  background: var(--sand);
+  padding: clamp(3rem, 2rem + 4vw, 6rem) var(--gutter);
+  display: grid;
+  gap: var(--space-7);
+  align-content: start;
+}
+
+.studioMedia {
+  clip-path: url(#arch);
+  width: min(100%, 26rem);
+}
+
+.studioCopy {
+  display: grid;
+  gap: var(--space-5);
+  justify-items: start;
+  max-width: 30rem;
+}
+
+.studioCopy h3 {
+  color: var(--teal-ink);
+}
+
+/* Online: cool, clear, ellipse "screen", offset lower. */
+.online {
+  background: var(--deep);
+  color: var(--ivory);
+  padding: clamp(3rem, 2rem + 4vw, 6rem) var(--gutter);
+  display: grid;
+  gap: var(--space-7);
+  align-content: start;
+  position: relative;
+}
+
+.onlineCopy {
+  display: grid;
+  gap: var(--space-5);
+  justify-items: start;
+  max-width: 30rem;
+}
+
+.onlineLead {
+  color: var(--mist);
+}
+
+.formats {
+  display: grid;
+  width: 100%;
+  border-top: 1px solid var(--line-on-dark);
+}
+
+.formats li {
+  display: grid;
+  gap: 0.2rem;
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--line-on-dark);
+}
+
+.formatName {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.formatNote {
+  color: var(--mist);
+  font-size: var(--fs-small);
+}
+
+.screen {
+  clip-path: url(#ellipse);
+  width: min(72%, 18rem);
+  justify-self: end;
+}
+
+@media (min-width: 900px) {
+  .split {
+    grid-template-columns: 1.1fr 1fr;
+    align-items: stretch;
+  }
+
+  .studio {
+    padding-left: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter)));
+    padding-bottom: clamp(6rem, 10vw, 10rem);
+  }
+
+  .online {
+    margin-top: clamp(6rem, 12vw, 12rem);
+    padding-right: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter)));
+    grid-template-columns: 1fr;
+  }
+
+  .screen {
+    position: absolute;
+    right: clamp(2rem, 6vw, 6rem);
+    top: calc(-1 * clamp(5rem, 9vw, 9rem));
+    width: clamp(12rem, 17vw, 17rem);
+  }
+
+  .onlineCopy {
+    padding-top: clamp(4rem, 8vw, 8rem);
+  }
+}

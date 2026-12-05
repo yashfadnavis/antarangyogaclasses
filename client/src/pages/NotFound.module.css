@@ -1,0 +1,39 @@
+.wrap {
+  min-height: 100svh;
+  display: grid;
+  align-items: center;
+  padding-block: calc(var(--header-h) + 3rem) 4rem;
+}
+
+.inner {
+  display: grid;
+  gap: var(--space-5);
+  justify-items: start;
+}
+
+.mark {
+  width: 5rem;
+  color: var(--terracotta-glow);
+}
+
+.title {
+  max-width: 14ch;
+}
+
+.text {
+  color: var(--mist);
+  max-width: 32rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin-bottom: var(--space-4);
+}
+
+.links a {
+  display: inline-block;
+  padding-block: 0.4rem;
+  color: var(--ivory);
+}

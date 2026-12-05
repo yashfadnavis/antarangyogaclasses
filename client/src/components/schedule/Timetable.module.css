@@ -1,0 +1,144 @@
+.sampleNote {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  color: var(--terracotta-ink);
+  font-size: var(--fs-small);
+}
+
+.week {
+  display: grid;
+  border-top: 1px solid var(--line-strong);
+}
+
+.day {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: var(--space-4);
+  padding-block: var(--space-5);
+  border-bottom: 1px solid var(--line);
+}
+
+.dayName {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.dayShort {
+  display: none;
+}
+
+.slots {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.slot {
+  display: grid;
+  gap: 0.1rem;
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--sand-deep);
+}
+
+.slot[data-format='online'] {
+  border-left-color: var(--teal);
+}
+
+.slot[data-format='studio'] {
+  border-left-color: var(--terracotta);
+}
+
+.time {
+  font-weight: 600;
+  font-size: var(--fs-small);
+}
+
+.until {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.prog {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.2;
+}
+
+.prog a {
+  text-decoration: none;
+}
+
+.prog a:hover {
+  text-decoration: underline;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  color: var(--muted);
+  font-size: var(--fs-label);
+}
+
+.fmt {
+  font-weight: 600;
+}
+
+.ask {
+  justify-self: start;
+  margin-top: 0.25rem;
+  padding-block: 0.35rem;
+  color: var(--teal);
+  font-weight: 600;
+  font-size: var(--fs-label);
+  text-underline-offset: 0.25em;
+}
+
+.none {
+  color: var(--muted);
+  font-size: var(--fs-small);
+  align-self: center;
+}
+
+.footnote {
+  margin-top: var(--space-5);
+  color: var(--muted);
+  font-size: var(--fs-label);
+}
+
+@media (min-width: 1100px) {
+  .week {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    border-top: 0;
+    gap: 0;
+  }
+  .day {
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: var(--space-4);
+    padding: var(--space-4) var(--space-3) var(--space-6);
+    border-bottom: 0;
+    border-left: 1px solid var(--line);
+    border-top: 1px solid var(--line-strong);
+  }
+  .day:first-child {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .dayLong {
+    display: none;
+  }
+  .dayShort {
+    display: inline;
+  }
+  .none {
+    align-self: start;
+  }
+  .prog {
+    font-size: 1.25rem;
+  }
+}

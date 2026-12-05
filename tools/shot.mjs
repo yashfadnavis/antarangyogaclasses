@@ -18,13 +18,14 @@ for (const w of widthArg.split(',').map(Number)) {
   await page.goto(base + path, { waitUntil: 'networkidle' });
   if (full) {
     // Trigger scroll-based reveals before a full-page capture.
-    await page.evaluate(async () => {
-      for (let y = 0; y < document.body.scrollHeight; y += 400) {
-        window.scrollTo(0, y);
-        await new Promise((r) => setTimeout(r, 120));
-      }
-      window.scrollTo(0, 0);
-    });
+    // Scroll with the wheel, like a visitor, so scroll-triggered reveals play.
+    const total = await page.evaluate(() => document.documentElement.scrollHeight);
+    for (let y = 0; y < total; y += 350) {
+      await page.mouse.wheel(0, 350);
+      await page.waitForTimeout(90);
+    }
+    await page.waitForTimeout(1500);
+    await page.evaluate(() => window.scrollTo(0, 0));
   }
   if (scroll) await page.evaluate((y) => window.scrollTo(0, y), scroll);
   await page.waitForTimeout(wait);

@@ -1,0 +1,20 @@
+.body {
+  max-width: 48rem;
+}
+
+.body h2 {
+  color: var(--teal);
+}
+
+.body p {
+  color: var(--muted);
+}
+
+.draft {
+  margin-bottom: var(--space-7);
+  padding: var(--space-4) var(--space-5);
+  border-left: 2px solid var(--terracotta);
+  background: var(--sand);
+  font-size: var(--fs-small);
+  color: var(--ink) !important;
+}

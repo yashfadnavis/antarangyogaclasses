@@ -1,0 +1,76 @@
+.person {
+  display: grid;
+  gap: var(--space-7);
+  align-items: center;
+  padding-block: var(--space-8);
+  border-top: 1px solid var(--line);
+}
+
+.person:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.portrait {
+  clip-path: url(#arch);
+  width: min(100%, 26rem);
+}
+
+.copy {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 36rem;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--teal);
+}
+
+.role {
+  color: var(--muted);
+  margin-top: calc(-1 * var(--space-2));
+}
+
+.quote {
+  padding-left: var(--space-5);
+  border-left: 1px solid var(--terracotta);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.5rem;
+  line-height: 1.35;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.quals {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+
+.h3 {
+  font-size: var(--fs-label);
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: var(--space-2);
+}
+
+.quals ul {
+  padding-left: 1.1rem;
+}
+
+@media (min-width: 1024px) {
+  .person {
+    grid-template-columns: 1fr 1.3fr;
+    gap: clamp(3rem, 8vw, 9rem);
+  }
+  .person[data-flip] .portrait {
+    order: 2;
+    justify-self: end;
+  }
+}
