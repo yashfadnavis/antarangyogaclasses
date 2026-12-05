@@ -45,6 +45,7 @@ export function createApp(opts: AppOptions = {}): Express {
     app.use(
       express.static(dist, {
         extensions: ['html'],
+        redirect: false,
         setHeaders(res, file) {
           if (/[\\/]assets[\\/]/.test(file)) res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
           else if (/\.(avif|webp|jpg|png|svg|woff2)$/.test(file)) res.setHeader('Cache-Control', 'public, max-age=2592000');
@@ -52,10 +53,11 @@ export function createApp(opts: AppOptions = {}): Express {
         },
       }),
     );
-    // Unknown client routes: SPA shell with a 404 status (the app renders its NotFound page).
+    // Unknown URLs: the prerendered 404 page with a real 404 status (the app then renders NotFound).
+    const notFound = existsSync(path.join(dist, '404.html')) ? '404.html' : 'index.html';
     app.use((req, res, next) => {
       if (req.method !== 'GET' || !req.accepts('html')) return next();
-      res.status(404).sendFile(path.join(dist, 'index.html'));
+      res.status(404).sendFile(path.join(dist, notFound));
     });
   }
 

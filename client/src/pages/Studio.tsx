@@ -24,7 +24,7 @@ export default function Studio() {
   useSeo({
     title: 'Studio yoga classes',
     path: '/studio',
-    description: 'Practise yoga in person at the Antarang studio. Classes for beginners to experienced practitioners, taught with personal attention.',
+    description: 'Practise yoga in person at the Antarang studio. Classes for beginners to experienced practitioners, taught with care.',
   });
   const scope = useRef<HTMLDivElement>(null);
   useScrollReveal(scope);
