@@ -7,14 +7,14 @@
     "bestPractices": 100,
     "seo": 100,
     "lcp": "0.8 s",
-    "cls": "0",
+    "cls": "0.001",
     "tbt": "0 ms",
     "fcp": "0.3 s",
-    "lcpPhases": "timeToFirstByte: 6ms, elementRenderDelay: 585ms"
+    "lcpPhases": "timeToFirstByte: 9ms, elementRenderDelay: 646ms"
   },
   "failing": [
     "unused-javascript (0) Est savings of 76 KiB",
     "network-dependency-tree-insight (0) ",
-    "render-blocking-insight (0) Est savings of 30 ms"
+    "render-blocking-insight (0.5) Est savings of 10 ms"
   ]
 }

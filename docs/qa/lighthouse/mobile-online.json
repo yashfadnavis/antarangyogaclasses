@@ -2,23 +2,24 @@
   "row": {
     "formFactor": "mobile",
     "route": "/online",
-    "performance": 96,
+    "performance": 94,
     "accessibility": 100,
     "bestPractices": 100,
     "seo": 100,
     "lcp": "2.7 s",
     "cls": "0",
-    "tbt": "80 ms",
-    "fcp": "1.2 s"
+    "tbt": "160 ms",
+    "fcp": "1.2 s",
+    "lcpPhases": "timeToFirstByte: 9ms, resourceLoadDelay: 26ms, resourceLoadDuration: 48ms, elementRenderDelay: 2202ms"
   },
   "failing": [
-    "largest-contentful-paint (0.86) 2.7 s",
-    "max-potential-fid (0.86) 140 ms",
-    "interactive (0.88) 4.0 s",
-    "mainthread-work-breakdown (0) 2.5 s",
-    "unused-javascript (0.5) Est savings of 66 KiB",
+    "largest-contentful-paint (0.85) 2.7 s",
+    "max-potential-fid (0.75) 170 ms",
+    "interactive (0.87) 4.1 s",
+    "mainthread-work-breakdown (0) 2.9 s",
+    "unused-javascript (0.5) Est savings of 64 KiB",
     "forced-reflow-insight (0) ",
     "network-dependency-tree-insight (0) ",
-    "render-blocking-insight (0) Est savings of 240 ms"
+    "render-blocking-insight (0) Est savings of 200 ms"
   ]
 }

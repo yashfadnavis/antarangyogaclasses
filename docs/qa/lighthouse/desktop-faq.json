@@ -10,11 +10,11 @@
     "cls": "0.013",
     "tbt": "0 ms",
     "fcp": "0.3 s",
-    "lcpPhases": "timeToFirstByte: 8ms, elementRenderDelay: 589ms"
+    "lcpPhases": "timeToFirstByte: 34ms, elementRenderDelay: 670ms"
   },
   "failing": [
     "unused-javascript (0) Est savings of 69 KiB",
     "network-dependency-tree-insight (0) ",
-    "render-blocking-insight (0) Est savings of 30 ms"
+    "render-blocking-insight (0.5) Est savings of 20 ms"
   ]
 }

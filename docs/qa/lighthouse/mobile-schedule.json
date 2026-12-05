@@ -1,0 +1,22 @@
+{
+  "row": {
+    "formFactor": "mobile",
+    "route": "/schedule",
+    "performance": 90,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "3.6 s",
+    "cls": "0",
+    "tbt": "80 ms",
+    "fcp": "1.2 s",
+    "lcpPhases": "timeToFirstByte: 7ms, elementRenderDelay: 620ms"
+  },
+  "failing": [
+    "largest-contentful-paint (0.6) 3.6 s",
+    "mainthread-work-breakdown (0) 2.1 s",
+    "unused-javascript (0) Est savings of 69 KiB",
+    "network-dependency-tree-insight (0) ",
+    "render-blocking-insight (0) Est savings of 230 ms"
+  ]
+}

@@ -6,16 +6,16 @@
     "accessibility": 100,
     "bestPractices": 100,
     "seo": 100,
-    "lcp": "0.6 s",
-    "cls": "0.015",
-    "tbt": "20 ms",
+    "lcp": "0.7 s",
+    "cls": "0.001",
+    "tbt": "40 ms",
     "fcp": "0.3 s",
-    "lcpPhases": "timeToFirstByte: 7ms, resourceLoadDelay: 13ms, resourceLoadDuration: 8ms, elementRenderDelay: 436ms"
+    "lcpPhases": "timeToFirstByte: 10ms, resourceLoadDelay: 15ms, resourceLoadDuration: 10ms, elementRenderDelay: 580ms"
   },
   "failing": [
     "unused-javascript (0.5) Est savings of 68 KiB",
     "forced-reflow-insight (0) ",
     "network-dependency-tree-insight (0) ",
-    "render-blocking-insight (0.5) Est savings of 20 ms"
+    "render-blocking-insight (0.5) Est savings of 10 ms"
   ]
 }

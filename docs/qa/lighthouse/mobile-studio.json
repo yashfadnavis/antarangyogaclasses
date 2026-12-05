@@ -8,14 +8,17 @@
     "seo": 100,
     "lcp": "2.6 s",
     "cls": "0",
-    "tbt": "70 ms",
-    "fcp": "1.2 s"
+    "tbt": "120 ms",
+    "fcp": "1.2 s",
+    "lcpPhases": "timeToFirstByte: 9ms, resourceLoadDelay: 24ms, resourceLoadDuration: 44ms, elementRenderDelay: 2228ms"
   },
   "failing": [
-    "largest-contentful-paint (0.88) 2.6 s",
-    "interactive (0.89) 3.8 s",
-    "mainthread-work-breakdown (0) 2.4 s",
-    "unused-javascript (0.5) Est savings of 68 KiB",
+    "largest-contentful-paint (0.87) 2.6 s",
+    "max-potential-fid (0.83) 150 ms",
+    "interactive (0.89) 3.9 s",
+    "mainthread-work-breakdown (0) 2.6 s",
+    "unused-javascript (0.5) Est savings of 66 KiB",
+    "forced-reflow-insight (0) ",
     "network-dependency-tree-insight (0) ",
     "render-blocking-insight (0) Est savings of 250 ms"
   ]

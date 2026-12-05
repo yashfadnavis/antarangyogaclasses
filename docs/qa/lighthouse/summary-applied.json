@@ -1,0 +1,80 @@
+[
+  {
+    "formFactor": "mobile",
+    "route": "/",
+    "performance": 46,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "5.3 s",
+    "cls": "0",
+    "tbt": "1,830 ms",
+    "fcp": "3.2 s",
+    "lcpPhases": "timeToFirstByte: 566ms, resourceLoadDelay: 110ms, resourceLoadDuration: 1274ms, elementRenderDelay: 3350ms"
+  },
+  {
+    "formFactor": "mobile",
+    "route": "/programs",
+    "performance": 69,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "4.2 s",
+    "cls": "0",
+    "tbt": "430 ms",
+    "fcp": "3.0 s",
+    "lcpPhases": "timeToFirstByte: 565ms, elementRenderDelay: 3657ms"
+  },
+  {
+    "formFactor": "mobile",
+    "route": "/contact",
+    "performance": 69,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "4.1 s",
+    "cls": "0",
+    "tbt": "420 ms",
+    "fcp": "3.3 s",
+    "lcpPhases": "timeToFirstByte: 566ms, elementRenderDelay: 3560ms"
+  },
+  {
+    "formFactor": "desktop",
+    "route": "/",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.7 s",
+    "cls": "0.001",
+    "tbt": "40 ms",
+    "fcp": "0.3 s",
+    "lcpPhases": "timeToFirstByte: 10ms, resourceLoadDelay: 15ms, resourceLoadDuration: 10ms, elementRenderDelay: 580ms"
+  },
+  {
+    "formFactor": "desktop",
+    "route": "/programs",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.8 s",
+    "cls": "0",
+    "tbt": "0 ms",
+    "fcp": "0.3 s",
+    "lcpPhases": "timeToFirstByte: 9ms, elementRenderDelay: 631ms"
+  },
+  {
+    "formFactor": "desktop",
+    "route": "/contact",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.8 s",
+    "cls": "0.001",
+    "tbt": "0 ms",
+    "fcp": "0.3 s",
+    "lcpPhases": "timeToFirstByte: 9ms, elementRenderDelay: 646ms"
+  }
+]

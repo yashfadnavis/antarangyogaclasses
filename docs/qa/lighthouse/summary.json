@@ -2,15 +2,15 @@
   {
     "formFactor": "mobile",
     "route": "/",
-    "performance": 50,
+    "performance": 46,
     "accessibility": 100,
     "bestPractices": 100,
     "seo": 100,
-    "lcp": "4.8 s",
+    "lcp": "5.3 s",
     "cls": "0",
-    "tbt": "1,540 ms",
-    "fcp": "3.0 s",
-    "lcpPhases": "timeToFirstByte: 567ms, resourceLoadDelay: 86ms, resourceLoadDuration: 1296ms, elementRenderDelay: 2802ms"
+    "tbt": "1,830 ms",
+    "fcp": "3.2 s",
+    "lcpPhases": "timeToFirstByte: 566ms, resourceLoadDelay: 110ms, resourceLoadDuration: 1274ms, elementRenderDelay: 3350ms"
   },
   {
     "formFactor": "mobile",
@@ -21,35 +21,22 @@
     "seo": 100,
     "lcp": "4.2 s",
     "cls": "0",
-    "tbt": "450 ms",
+    "tbt": "430 ms",
     "fcp": "3.0 s",
-    "lcpPhases": "timeToFirstByte: 565ms, elementRenderDelay: 3609ms"
+    "lcpPhases": "timeToFirstByte: 565ms, elementRenderDelay: 3657ms"
   },
   {
     "formFactor": "mobile",
     "route": "/contact",
-    "performance": 80,
+    "performance": 69,
     "accessibility": 100,
     "bestPractices": 100,
     "seo": 100,
-    "lcp": "3.1 s",
+    "lcp": "4.1 s",
     "cls": "0",
-    "tbt": "340 ms",
-    "fcp": "3.1 s",
-    "lcpPhases": "timeToFirstByte: 565ms, elementRenderDelay: 2544ms"
-  },
-  {
-    "formFactor": "mobile",
-    "route": "/faq",
-    "performance": 77,
-    "accessibility": 100,
-    "bestPractices": 100,
-    "seo": 100,
-    "lcp": "3.0 s",
-    "cls": "0.004",
-    "tbt": "430 ms",
-    "fcp": "3.0 s",
-    "lcpPhases": "timeToFirstByte: 564ms, elementRenderDelay: 2482ms"
+    "tbt": "420 ms",
+    "fcp": "3.3 s",
+    "lcpPhases": "timeToFirstByte: 566ms, elementRenderDelay: 3560ms"
   },
   {
     "formFactor": "desktop",
@@ -58,11 +45,11 @@
     "accessibility": 100,
     "bestPractices": 100,
     "seo": 100,
-    "lcp": "0.6 s",
-    "cls": "0.015",
-    "tbt": "20 ms",
+    "lcp": "0.7 s",
+    "cls": "0.001",
+    "tbt": "40 ms",
     "fcp": "0.3 s",
-    "lcpPhases": "timeToFirstByte: 7ms, resourceLoadDelay: 13ms, resourceLoadDuration: 8ms, elementRenderDelay: 436ms"
+    "lcpPhases": "timeToFirstByte: 10ms, resourceLoadDelay: 15ms, resourceLoadDuration: 10ms, elementRenderDelay: 580ms"
   },
   {
     "formFactor": "desktop",
@@ -75,7 +62,7 @@
     "cls": "0",
     "tbt": "0 ms",
     "fcp": "0.3 s",
-    "lcpPhases": "timeToFirstByte: 8ms, elementRenderDelay: 570ms"
+    "lcpPhases": "timeToFirstByte: 9ms, elementRenderDelay: 631ms"
   },
   {
     "formFactor": "desktop",
@@ -85,22 +72,9 @@
     "bestPractices": 100,
     "seo": 100,
     "lcp": "0.8 s",
-    "cls": "0",
+    "cls": "0.001",
     "tbt": "0 ms",
     "fcp": "0.3 s",
-    "lcpPhases": "timeToFirstByte: 6ms, elementRenderDelay: 585ms"
-  },
-  {
-    "formFactor": "desktop",
-    "route": "/faq",
-    "performance": 100,
-    "accessibility": 100,
-    "bestPractices": 100,
-    "seo": 100,
-    "lcp": "0.8 s",
-    "cls": "0.013",
-    "tbt": "0 ms",
-    "fcp": "0.3 s",
-    "lcpPhases": "timeToFirstByte: 8ms, elementRenderDelay: 589ms"
+    "lcpPhases": "timeToFirstByte: 9ms, elementRenderDelay: 646ms"
   }
 ]

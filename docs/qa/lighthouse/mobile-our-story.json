@@ -1,0 +1,25 @@
+{
+  "row": {
+    "formFactor": "mobile",
+    "route": "/our-story",
+    "performance": 88,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "3.6 s",
+    "cls": "0",
+    "tbt": "170 ms",
+    "fcp": "1.2 s",
+    "lcpPhases": "timeToFirstByte: 7ms, elementRenderDelay: 707ms"
+  },
+  "failing": [
+    "largest-contentful-paint (0.61) 3.6 s",
+    "max-potential-fid (0.56) 230 ms",
+    "interactive (0.89) 3.8 s",
+    "mainthread-work-breakdown (0) 2.4 s",
+    "unused-javascript (0) Est savings of 66 KiB",
+    "forced-reflow-insight (0) ",
+    "network-dependency-tree-insight (0) ",
+    "render-blocking-insight (0) Est savings of 230 ms"
+  ]
+}
