@@ -80,9 +80,9 @@ Grounded · Warm · Precise · Unhurried · Welcoming. *Premium without being ex
 | Lead | Manrope 400 | `clamp(1.125rem, 1rem + 0.45vw, 1.375rem)` | 1.6 | 0 |
 | Body | Manrope 400 | `1.0625rem` (17px) | 1.7 | 0 |
 | Small | Manrope 400 | `0.9375rem` | 1.6 | 0 |
-| Eyebrow / meta | Manrope 600 caps | `0.75rem` | 1.4 | 0.18em |
+| Label (facts: level, length, format) | Manrope 600, sentence case | `0.8125rem` | 1.4 | 0.02em |
 | Nav | Manrope 500 | `0.9375rem` | 1 | 0.01em |
-| Button | Manrope 600 caps | `0.8125rem` | 1 | 0.14em |
+| Button | Manrope 600, sentence case | `0.9375rem` | 1.1 | 0.01em |
 | Caption | Cormorant italic 400 | `1.0625rem` | 1.4 | 0 |
 
 Rules:
@@ -90,7 +90,8 @@ Rules:
 - `text-wrap: balance` on headings, `pretty` on paragraphs.
 - Body text is never below 15px.
 - Tabular numerals for timetables and prices.
-- Italic plus terracotta is reserved for one word or phrase per heading at most.
+- **Revised during the build (design review):** no all-caps tracked eyebrows above headings, no italic or coloured single-word accents in headlines, and no arrows appended to link text. These are generic template tells. The spiral line art is the single accent. Labels appear only where they carry information (level, length, format).
+- Italic Cormorant is kept for captions, quotes and the instructor philosophy.
 
 ---
 
@@ -99,11 +100,11 @@ Rules:
 1. **Jharokha arch** (`--mask-arch`): a pointed-crown arch (a softened ogee/Mughal arch) for primary portrait images. Defined once as an SVG `clipPath` (`objectBoundingBox`), so it scales to any ratio.
 2. **Ellipse** (`--mask-ellipse`): online / screen moments and the instructor portrait.
 3. **Leaf corner:** one fully rounded corner on secondary images (`border-radius: 0 0 0 var(--leaf)` where `--leaf: min(40%, 14rem)`). Which corner is used depends on which side of the layout the image sits.
-4. **Hairlines:** 1px `color-mix(in oklab, var(--ink) 18%, transparent)`, often with tracked meta text.
+4. **Hairlines:** 1px `color-mix(in oklab, var(--ink) 16%, transparent)` dividing lists, timetables and principles (used instead of cards).
 5. **Spiral line art:** a stroked SVG derived from the logo "a" (`stroke: var(--terracotta)` at 1–1.25px). Used at most once per section.
 6. **Grain:** a 3–4% SVG-noise overlay on sand sections only (studio mood).
 
-No drop shadows except a single soft elevation for the floating WhatsApp button and the mobile action bar. Buttons are pill-free: 2px radius, tall (52px), uppercase tracked label.
+No drop shadows except a single soft elevation for the floating WhatsApp button and the mobile action bar. Buttons are pill-free: 2px radius, tall (52px), sentence-case label; the fill rises from the bottom on hover. Filter and choice chips are the only fully rounded controls.
 
 ---
 
@@ -137,10 +138,11 @@ No drop shadows except a single soft elevation for the floating WhatsApp button 
 | Parallax | ±8–12% `yPercent`, scrub 0.6, images only |
 
 Signature moments:
-1. **Hero intro (≤1.8s total, no loader):**
-   - The arch mask opens from the centre (`clip-path` inset → full).
+1. **Hero intro (≤1.8s total, no loader; CSS-driven from first paint so it never delays LCP):**
+   - The arch opens upward from a partly drawn state (`clip-path` inset 35% → 0).
    - Image scale goes 1.12 → 1.
-   - Headline lines rise from line masks.
+   - Headline lines rise inside line masks (from 55%, so text is never fully hidden).
+   - Internal page headers use the same CSS entrance; everything below the fold is revealed by GSAP ScrollTrigger, once.
    - The spiral strokes draw in.
    - CTAs fade in last.
 2. **Spiral scroll indicator:** a small spiral that draws as the page scrolls, also used as the progress mark.
