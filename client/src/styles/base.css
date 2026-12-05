@@ -148,3 +148,9 @@ ol[role='list'] {
 [data-reveal='image'] {
   overflow: clip;
 }
+
+/* Headings focused by script after navigation: announce, but don't draw a ring. */
+[tabindex='-1']:focus:not(:focus-visible),
+h1[tabindex='-1']:focus {
+  outline: none;
+}

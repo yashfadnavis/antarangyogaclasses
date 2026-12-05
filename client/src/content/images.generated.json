@@ -1,0 +1,200 @@
+{
+  "hero": {
+    "src": "/images/hero",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Yoga Pose by Burst, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/yoga-pose-USCQIUGHQW"
+  },
+  "intro": {
+    "src": "/images/intro",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "People Woman by Matthew Henry, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/people-woman-AYWO7QN7K7"
+  },
+  "studio": {
+    "src": "/images/studio",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Woman Yoga by Bruce Mars, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/woman-yoga-NK0FIGBQJM"
+  },
+  "online": {
+    "src": "/images/online",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Yoga Mom by Yoga Mom, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/yoga-mom-ORC8KGJSVS"
+  },
+  "approach": {
+    "src": "/images/approach",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Yoga Stretch by Christopher Campbell, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/yoga-stretch-IJ5FMCOR7O"
+  },
+  "atmos-1": {
+    "src": "/images/atmos-1",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Incense Scent by Jay Mantri, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/incense-scent-5C9084CBEA"
+  },
+  "atmos-2": {
+    "src": "/images/atmos-2",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "People Man by Mali Maeder, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/people-man-0XS1YTHVJ4"
+  },
+  "atmos-3": {
+    "src": "/images/atmos-3",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Incense Scent by Milada Vigerova, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/incense-scent-SH7ZEUENNZ"
+  },
+  "atmos-4": {
+    "src": "/images/atmos-4",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Agra Fort: Moti Masjid, view, via rawpixel (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.rawpixel.com/image/13963949/image-pattern-watercolour-public-domain"
+  },
+  "program-foundations": {
+    "src": "/images/program-foundations",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Male Fitness by Direct Media, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/male-fitness-MB4AFLSZDT"
+  },
+  "program-hatha": {
+    "src": "/images/program-hatha",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Yoga tree pose, woman wellness, via rawpixel (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.rawpixel.com/image/8809332/photo-image-plant-tree-woman"
+  },
+  "program-vinyasa": {
+    "src": "/images/program-vinyasa",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Woman Yoga by Burst, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/woman-yoga-ZM6UUXW2SB"
+  },
+  "program-pranayama": {
+    "src": "/images/program-pranayama",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "People Woman by Matthew Henry, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/people-woman-3LG8C13C8D"
+  },
+  "program-private": {
+    "src": "/images/program-private",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Free yoga position image, via rawpixel (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.rawpixel.com/image/5921924/photo-image-public-domain-leaf-plant"
+  },
+  "gallery-1": {
+    "src": "/images/gallery-1",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Woman Yoga by Burst, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/woman-yoga-PY35Y2APEQ"
+  },
+  "gallery-2": {
+    "src": "/images/gallery-2",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Goverdhun; Upper Portion Palace, Showing by thegetty, via rawpixel (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.rawpixel.com/image/14324518/image-art-public-domain-arch"
+  },
+  "gallery-3": {
+    "src": "/images/gallery-3",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Yoga Fitness by Dominik%20Wycis%u0142o, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/yoga-fitness-4S23GF9HGW"
+  },
+  "gallery-4": {
+    "src": "/images/gallery-4",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Woman Yoga by Burst, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/woman-yoga-MM6OVJGYRU"
+  },
+  "gallery-5": {
+    "src": "/images/gallery-5",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "Closeup of teal yoga mat, via rawpixel (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.rawpixel.com/image/11515772/closeup-teal-yoga-mat"
+  },
+  "gallery-6": {
+    "src": "/images/gallery-6",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Yoga Pose, via rawpixel (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.rawpixel.com/image/5969981/yoga-pose"
+  },
+  "gallery-7": {
+    "src": "/images/gallery-7",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Yoga Stretch by Burst, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/yoga-stretch-OYD9ZOOCCQ"
+  },
+  "gallery-8": {
+    "src": "/images/gallery-8",
+    "maxWidth": 480,
+    "owned": false,
+    "credit": "People Woman by Matthew Henry, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/people-woman-VGXL0IV43X"
+  }
+}

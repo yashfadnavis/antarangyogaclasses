@@ -7,6 +7,8 @@
     <meta name="description" content="Antarang Yoga Classes: yoga for every stage of practice, in the studio and online. Live group classes, one-to-one sessions and on-demand practice." />
     <meta name="theme-color" content="#0F3A3F" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- The hero photograph is the largest element on the home page: fetch it early. -->
+    <link rel="preload" as="image" type="image/avif" imagesrcset="/images/hero-480.avif 480w, /images/hero-800.avif 800w" imagesizes="(min-width: 900px) 42vw, 92vw" fetchpriority="high" />
     <!-- Motion is enabled only when JS runs and the visitor has not asked for reduced motion; content is always visible otherwise. -->
     <script>
       var d = document.documentElement;

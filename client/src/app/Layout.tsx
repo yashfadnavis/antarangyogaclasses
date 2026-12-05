@@ -9,13 +9,12 @@ import { ChromeProvider } from './chrome';
 
 function RouteEffects() {
   const { pathname, hash } = useLocation();
-  const first = useRef(true);
+  // Track the previous location rather than a first-run flag: StrictMode runs effects twice in development.
+  const prev = useRef(pathname + hash);
 
   useEffect(() => {
-    if (first.current) {
-      first.current = false;
-      return;
-    }
+    if (prev.current === pathname + hash) return;
+    prev.current = pathname + hash;
     if (hash) {
       const target = document.getElementById(hash.slice(1));
       if (target) {

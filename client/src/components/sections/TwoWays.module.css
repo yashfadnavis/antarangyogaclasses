@@ -1,5 +1,5 @@
 .wrap {
-  padding-top: var(--section-y);
+  padding-top: clamp(2rem, 1rem + 4vw, 5rem);
   background: var(--ivory);
 }
 
