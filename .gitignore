@@ -11,3 +11,8 @@ playwright-report/
 .lighthouseci/
 .DS_Store
 tools/.image-cache/
+
+# Local-only: third-party reference captures and regenerable QA screenshots
+docs/research/screenshots/
+docs/research/text/
+docs/qa/round-*/
