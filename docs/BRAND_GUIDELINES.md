@@ -30,7 +30,7 @@ Grounded · Warm · Precise · Unhurried · Welcoming. *Premium without being ex
 
 ## 2. Logo
 
-- Source: `Antrang logo pdf.pdf`, converted to `client/src/assets/brand/antarang-logo.svg` (vector, teal `#1F6B73`).
+- Source: `Antrang logo pdf.pdf`, converted to `client/src/assets/brand/antarang-logo.svg` (vector, teal `#1D6C78`).
 - Variants: **teal on light**, **ivory on dark/photo** (recoloured via `currentColor`). The "YOGA CLASSES" lockup line is kept in the footer and on large uses. The header uses the wordmark only, at a minimum height of 28px.
 - Clear space: the height of the spiral "a" on every side. Do not stretch, outline, add shadows, or place on busy photography without a scrim.
 - **The spiral mark** (the "a" alone) is the brand symbol: favicon, loader, scroll indicator, dividers.
@@ -43,7 +43,7 @@ Grounded · Warm · Precise · Unhurried · Welcoming. *Premium without being ex
 |---|---|---|
 | `--ivory` | `#F6F2EA` | Primary canvas (≈70% of surface) |
 | `--sand` | `#E8DFD0` | Secondary surfaces, studio mood |
-| `--teal` | `#1F6B73` | **Brand primary**: logo, primary buttons, links, key headings |
+| `--teal` | `#1D6C78` | **Brand primary**: logo, primary buttons, links, key headings |
 | `--teal-ink` | `#174F55` | Hover/pressed teal; teal text on sand |
 | `--deep` | `#0F3A3F` | Dark sections, online mood, footer |
 | `--ink` | `#22261F` | Body text |
