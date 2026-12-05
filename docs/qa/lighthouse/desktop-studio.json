@@ -1,0 +1,19 @@
+{
+  "row": {
+    "formFactor": "desktop",
+    "route": "/studio",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.8 s",
+    "cls": "0",
+    "tbt": "0 ms",
+    "fcp": "0.3 s"
+  },
+  "failing": [
+    "unused-javascript (0) Est savings of 68 KiB",
+    "network-dependency-tree-insight (0) ",
+    "render-blocking-insight (0) Est savings of 40 ms"
+  ]
+}

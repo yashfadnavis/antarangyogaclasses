@@ -34,9 +34,10 @@ export default function PageHeader({ title, intro, tone = 'ivory', crumbs, child
               </ol>
             </nav>
           ) : null}
-          <Lines as="h1" className={`t-h1 ${styles.title}`} lines={title} />
+          {/* Above the fold: CSS entrance, never gated on JS (keeps LCP fast). */}
+          <Lines as="h1" className={`t-h1 ${styles.title}`} lines={title} reveal={false} />
           {intro ? (
-            <div className={`t-lead ${styles.intro}`} data-reveal="fade">
+            <div className={`t-lead ${styles.intro}`}>
               {intro}
             </div>
           ) : null}

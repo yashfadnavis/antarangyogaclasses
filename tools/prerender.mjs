@@ -70,7 +70,9 @@ async function render(route) {
       if (!el.getAttribute('style')) el.removeAttribute('style');
     });
   });
-  const html = '<!doctype html>\n' + (await page.evaluate(() => document.documentElement.outerHTML));
+  // Vite's preload helper writes absolute URLs for route chunks and CSS; make them same-origin paths.
+  const html = ('<!doctype html>\n' + (await page.evaluate(() => document.documentElement.outerHTML))).replaceAll(BASE, '');
+  if (/localhost:\d+/.test(html)) throw new Error(`${route}: prerendered HTML still references a local origin`);
   const noindex = await page.locator('meta[name="robots"][content*="noindex"]').count();
   const links = await page.locator('a[href^="/"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
   return { html, noindex: noindex > 0, links };

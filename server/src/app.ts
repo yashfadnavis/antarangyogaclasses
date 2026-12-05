@@ -1,6 +1,7 @@
 import express, { type Express } from 'express';
 import helmet from 'helmet';
 import cors from 'cors';
+import compression from 'compression';
 import path from 'node:path';
 import { existsSync } from 'node:fs';
 import { env } from './config/env.js';
@@ -14,6 +15,7 @@ export function createApp(opts: AppOptions = {}): Express {
   const app = express();
   app.disable('x-powered-by');
   app.set('trust proxy', env.TRUST_PROXY);
+  app.use(compression());
 
   app.use(
     helmet({

@@ -1,0 +1,28 @@
+{
+  "row": {
+    "formFactor": "mobile",
+    "route": "/contact",
+    "performance": 80,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "3.1 s",
+    "cls": "0",
+    "tbt": "340 ms",
+    "fcp": "3.1 s",
+    "lcpPhases": "timeToFirstByte: 565ms, elementRenderDelay: 2544ms"
+  },
+  "failing": [
+    "first-contentful-paint (0.46) 3.1 s",
+    "largest-contentful-paint (0.75) 3.1 s",
+    "total-blocking-time (0.74) 340 ms",
+    "max-potential-fid (0.63) 210 ms",
+    "interactive (0.86) 4.2 s",
+    "mainthread-work-breakdown (0) 3.7 s",
+    "unused-javascript (0.5) Est savings of 75 KiB",
+    "forced-reflow-insight (0) ",
+    "lcp-breakdown-insight (0) ",
+    "network-dependency-tree-insight (0) ",
+    "render-blocking-insight (0) Est savings of 470 ms"
+  ]
+}

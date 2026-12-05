@@ -12,8 +12,51 @@
 }
 
 /* JS motion hides only what the intro timeline reveals. */
-:global(.js-motion) .hero [data-hero-reveal] {
-  opacity: 0;
+/* Entrance: pure CSS, runs from first paint (no JS gate), disabled by the global reduced-motion rule.
+   Elements start partly visible so the largest paint is not delayed. */
+:global(.js-motion) .title :global(.line) > span {
+  animation: hero-line 1.2s var(--ease-out) both;
+}
+:global(.js-motion) .title :global(.line:nth-child(2)) > span {
+  animation-delay: 0.1s;
+}
+:global(.js-motion) .archWrap {
+  animation: hero-arch 1.6s var(--ease-inout) both;
+}
+:global(.js-motion) .archInner {
+  animation: hero-zoom 2.2s var(--ease-soft) both;
+}
+:global(.js-motion) .hero [data-hero-fade] {
+  animation: hero-fade 1s var(--ease-soft) both;
+  animation-delay: 0.7s;
+}
+:global(.js-motion) .hero [data-hero-fade] + [data-hero-fade] {
+  animation-delay: 0.8s;
+}
+
+@keyframes hero-line {
+  from {
+    transform: translateY(55%);
+  }
+}
+@keyframes hero-arch {
+  from {
+    clip-path: inset(35% 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes hero-zoom {
+  from {
+    scale: 1.14;
+  }
+}
+@keyframes hero-fade {
+  from {
+    opacity: 0.001;
+    translate: 0 14px;
+  }
 }
 
 .spiral {

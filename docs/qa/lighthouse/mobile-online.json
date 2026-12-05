@@ -1,0 +1,24 @@
+{
+  "row": {
+    "formFactor": "mobile",
+    "route": "/online",
+    "performance": 96,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "2.7 s",
+    "cls": "0",
+    "tbt": "80 ms",
+    "fcp": "1.2 s"
+  },
+  "failing": [
+    "largest-contentful-paint (0.86) 2.7 s",
+    "max-potential-fid (0.86) 140 ms",
+    "interactive (0.88) 4.0 s",
+    "mainthread-work-breakdown (0) 2.5 s",
+    "unused-javascript (0.5) Est savings of 66 KiB",
+    "forced-reflow-insight (0) ",
+    "network-dependency-tree-insight (0) ",
+    "render-blocking-insight (0) Est savings of 240 ms"
+  ]
+}

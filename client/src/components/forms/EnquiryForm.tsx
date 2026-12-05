@@ -65,6 +65,9 @@ export default function EnquiryForm() {
   const summaryRef = useRef<HTMLDivElement>(null);
   const successRef = useRef<HTMLHeadingElement>(null);
   const abortRef = useRef<AbortController | null>(null);
+  // Set after mount so prerendered HTML and the first client render match (the build date is not today).
+  const [today, setToday] = useState<string>();
+  useEffect(() => setToday(new Date().toISOString().slice(0, 10)), []);
 
   useEffect(() => setForm(initial), [initial]);
   useEffect(() => () => abortRef.current?.abort(), []);
@@ -339,7 +342,7 @@ export default function EnquiryForm() {
             name="startDate"
             type="date"
             value={form.startDate}
-            min={new Date().toISOString().slice(0, 10)}
+            min={today}
             onChange={(e) => update('startDate', e.target.value)}
           />
         </Field>

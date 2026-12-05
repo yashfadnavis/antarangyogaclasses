@@ -93,3 +93,25 @@
 .crumbs a {
   color: inherit;
 }
+
+:global(.js-motion) .title :global(.line) > span {
+  animation: header-line 1.1s var(--ease-out) both;
+}
+:global(.js-motion) .title :global(.line:nth-child(2)) > span {
+  animation-delay: 0.08s;
+}
+:global(.js-motion) .intro {
+  animation: header-fade 0.9s var(--ease-soft) 0.35s both;
+}
+
+@keyframes header-line {
+  from {
+    transform: translateY(55%);
+  }
+}
+@keyframes header-fade {
+  from {
+    opacity: 0.001;
+    translate: 0 12px;
+  }
+}

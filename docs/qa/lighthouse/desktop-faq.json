@@ -1,0 +1,20 @@
+{
+  "row": {
+    "formFactor": "desktop",
+    "route": "/faq",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.8 s",
+    "cls": "0.013",
+    "tbt": "0 ms",
+    "fcp": "0.3 s",
+    "lcpPhases": "timeToFirstByte: 8ms, elementRenderDelay: 589ms"
+  },
+  "failing": [
+    "unused-javascript (0) Est savings of 69 KiB",
+    "network-dependency-tree-insight (0) ",
+    "render-blocking-insight (0) Est savings of 30 ms"
+  ]
+}

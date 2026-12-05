@@ -18,15 +18,9 @@ export default function Hero() {
     () => {
       if (motionDisabled()) return;
       const q = gsap.utils.selector(root);
-      const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
-
-      tl.set(q('[data-hero-reveal]'), { opacity: 1 })
-        .fromTo(q(`.${styles.archClip}`), { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.5, ease: 'expo.inOut' }, 0)
-        .from(q(`.${styles.archClip} img, .${styles.archClip} [data-placeholder]`), { scale: 1.18, duration: 2, ease: 'power3.out' }, 0)
-        .from(q(`.${styles.title} .line > span`), { yPercent: 110, duration: 1.2, stagger: 0.1 }, 0.35)
-        .fromTo(spiral.current, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.4, ease: 'power2.inOut' }, 0.2)
-        .from(q('[data-hero-fade]'), { opacity: 0, y: 16, duration: 1, stagger: 0.08, ease: 'power3.out' }, 0.9)
-        .set(q(`.${styles.archClip}`), { clearProps: 'clipPath' });
+      // The headline, arch and copy enter with CSS animations (they start on first paint, so LCP never waits for JS).
+      // GSAP adds the parts that need it: the spiral drawing in, and scroll-linked motion.
+      gsap.fromTo(spiral.current, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.4, ease: 'power2.inOut', delay: 0.2 });
 
       // Gentle drift of the image as the hero scrolls away.
       gsap.to(q(`.${styles.archInner}`), {
@@ -49,7 +43,7 @@ export default function Hero() {
     <section ref={root} className={`surface-deep ${styles.hero}`} data-surface="dark" aria-labelledby="hero-title">
       <div className={`container ${styles.grid}`}>
         <div className={styles.copy}>
-          <h1 id="hero-title" className={`t-display ${styles.title}`} data-hero-reveal>
+          <h1 id="hero-title" className={`t-display ${styles.title}`}>
             {HEADLINE.map((l, i) => (
               <span className="line" key={i}>
                 <span>{l}</span>
@@ -80,7 +74,7 @@ export default function Hero() {
           <div className={styles.spiral} aria-hidden="true">
             <SpiralLine ref={spiral} turns={3.4} rotate={150} strokeWidth={1.1} className={styles.spiralSvg} />
           </div>
-          <div className={styles.archWrap} data-hero-reveal>
+          <div className={styles.archWrap}>
           <div className={styles.archClip}>
             <div className={styles.archInner}>
               <Picture slot="hero" priority fill sizes="(min-width: 900px) 42vw, 92vw" />

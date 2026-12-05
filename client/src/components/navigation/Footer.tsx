@@ -112,7 +112,7 @@ export default function Footer() {
       </div>
 
       <div className={`container ${styles.legal}`}>
-        <p>© {year} Antarang Yoga Classes</p>
+        <p suppressHydrationWarning>© {year} Antarang Yoga Classes</p>
         <ul role="list">
           <li>
             <Link to="/privacy">Privacy policy</Link>

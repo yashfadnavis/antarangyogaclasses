@@ -1,0 +1,20 @@
+{
+  "row": {
+    "formFactor": "desktop",
+    "route": "/online",
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.9 s",
+    "cls": "0.001",
+    "tbt": "0 ms",
+    "fcp": "0.3 s"
+  },
+  "failing": [
+    "unused-javascript (0) Est savings of 66 KiB",
+    "forced-reflow-insight (0) ",
+    "network-dependency-tree-insight (0) ",
+    "render-blocking-insight (0) Est savings of 30 ms"
+  ]
+}
