@@ -186,6 +186,9 @@
   .scroll {
     display: none;
   }
+  .spiral {
+    opacity: 0.22;
+  }
 }
 
 @media (min-width: 900px) {

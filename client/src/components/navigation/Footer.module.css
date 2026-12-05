@@ -1,5 +1,7 @@
 .footer {
   position: relative;
+  background: var(--deep-2);
+  border-top: 1px solid var(--line-on-dark);
   overflow: hidden;
   padding-top: clamp(4rem, 3rem + 5vw, 7rem);
   padding-bottom: calc(var(--space-6) + env(safe-area-inset-bottom));

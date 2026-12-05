@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import Picture from '../media/Picture';
 import { SampleTag } from '../common/Notices';
-import { FORMAT_LABEL, LEVEL_LABEL, type Program } from '../../content';
+import { formatList, LEVEL_LABEL, type Program } from '../../content';
 import styles from './ProgramRow.module.css';
 
 /** One program as an editorial index row: number-free, image in an arch, facts in a quiet line. */
@@ -34,7 +34,7 @@ export default function ProgramRow({ program, headingLevel = 3 }: { program: Pro
         ) : null}
         <div>
           <dt>Where</dt>
-          <dd>{program.formats.map((f) => FORMAT_LABEL[f]).join(' and ')}</dd>
+          <dd>{formatList(program.formats)}</dd>
         </div>
       </dl>
     </article>

@@ -99,7 +99,7 @@ export const FORMAT_LABEL: Record<Format, string> = { studio: 'In the studio', o
 export const ONLINE_FORMAT_LABEL: Record<OnlineFormat, string> = {
   'live-group': 'Live group class',
   'live-1to1': 'Live one-to-one',
-  'on-demand': 'Recorded, on demand',
+  'on-demand': 'Recorded on demand',
 };
 
 export const WEEKDAYS: { key: Weekday; short: string; long: string }[] = [
@@ -111,3 +111,8 @@ export const WEEKDAYS: { key: Weekday; short: string; long: string }[] = [
   { key: 'sat', short: 'Sat', long: 'Saturday' },
   { key: 'sun', short: 'Sun', long: 'Sunday' },
 ];
+
+/** "In the studio and online": labels joined into a sentence. */
+export function formatList(formats: Format[]): string {
+  return formats.map((f, i) => (i === 0 ? FORMAT_LABEL[f] : FORMAT_LABEL[f].toLowerCase())).join(' and ');
+}

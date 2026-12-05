@@ -8,7 +8,7 @@ import { SampleTag } from '../components/common/Notices';
 import FinalCta from '../components/sections/FinalCta';
 import NotFound from './NotFound';
 import { useScrollReveal } from '../components/motion/useScrollReveal';
-import { FORMAT_LABEL, LEVEL_LABEL, ONLINE_FORMAT_LABEL, getProgram, selectSchedule } from '../content';
+import { formatList, LEVEL_LABEL, ONLINE_FORMAT_LABEL, getProgram, selectSchedule } from '../content';
 import { enquiryPath } from '../lib/routes';
 import { hasWhatsApp, whatsAppHref } from '../lib/contact';
 import { breadcrumbJsonLd, useSeo } from '../lib/seo';
@@ -66,7 +66,7 @@ function Detail({ slug }: { slug: string }) {
                 ) : null}
                 <div>
                   <dt>Where</dt>
-                  <dd>{p.formats.map((f) => FORMAT_LABEL[f]).join(' and ')}</dd>
+                  <dd>{formatList(p.formats)}</dd>
                 </div>
                 {p.onlineFormats?.length ? (
                   <div>

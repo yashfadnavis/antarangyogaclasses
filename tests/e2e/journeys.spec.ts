@@ -36,7 +36,7 @@ test.describe('user journeys', () => {
     await page.goto('/');
     await page.getByRole('link', { name: 'Explore online classes' }).first().click();
     await expect(page.getByRole('heading', { level: 1, name: /Practise online/ })).toBeVisible();
-    for (const f of ['Live group class', 'Live one-to-one', 'Recorded, on demand']) {
+    for (const f of ['Live group class', 'Live one-to-one', 'Recorded on demand']) {
       await expect(page.getByRole('heading', { level: 3, name: f })).toBeVisible();
     }
     await page.getByRole('link', { name: 'Ask about live one-to-one' }).click();

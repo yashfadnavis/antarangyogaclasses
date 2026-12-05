@@ -23,8 +23,9 @@
 }
 
 .figure {
-  width: min(70%, 18rem);
+  width: min(48%, 14rem);
   justify-self: end;
+  margin-top: calc(-1 * var(--space-5));
 }
 
 .ellipse {
