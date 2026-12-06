@@ -1,68 +1,74 @@
 # Antarang Yoga Classes: Website
 
-A premium, conversion-focused website for a hybrid yoga brand (studio + online), with a working enquiry backend.
+A premium, conversion-focused website for a hybrid yoga brand (studio + online), with an admin panel for the studio to publish journal articles and program (service) pages, and to manage enquiries.
 
-- **Client:** React 19, Vite, TypeScript, custom CSS (no UI frameworks), GSAP + ScrollTrigger, React Router
-- **Server:** Node, Express 5, MongoDB/Mongoose, zod, helmet
-- **Quality:** Vitest (unit), Playwright (e2e, accessibility, layout), Lighthouse, prerendered HTML for SEO
+- **Website:** React 19, Vite, TypeScript, custom CSS, GSAP. Every public page is **server-rendered** to full HTML so Google and AI assistants can read it.
+- **Backend:** Vercel Functions in `/api`. No separate server to run.
+- **Services:** Turso (database), Resend (enquiry emails), Vercel Blob (image uploads).
+- **Quality:** Vitest (38 API + 20 client tests), Playwright (76 end-to-end tests on the production build), Lighthouse.
 
-> **No business information is invented.** Contact details, address, programs, timetable, prices and instructor credentials are *pending* until the owner supplies them. See **[docs/CONTENT_REQUIREMENTS.md](docs/CONTENT_REQUIREMENTS.md)**.
+> **No business information is invented.** Contact details, address, timetable, prices and instructor credentials stay *pending* until the owner supplies them. See [docs/CONTENT_REQUIREMENTS.md](docs/CONTENT_REQUIREMENTS.md). Programs and articles are created by the studio in the admin panel.
 
-## Quick start (development)
+## What the studio can do in the admin panel (`/admin`)
 
-Requirements: Node 20+ (tested on 24), MongoDB 6+ running locally (or an Atlas URI).
+- **Journal:** write, preview and publish articles (Markdown toolbar, images, topics, search-result preview). Published articles appear at `/blog/<address>`, on the home page, in the sitemap, RSS feed and `llms.txt` within about a minute.
+- **Programs:** create service pages at `/programs/<address>` (levels, studio/online, length, photo, content). They appear on the home page, Programs page, footer, enquiry form and sitemap.
+- **Enquiries:** every contact-form submission (also emailed via Resend), with status (new → contacted → enrolled → closed), private notes, call/WhatsApp links and CSV export.
+
+Visitors never log in; only the studio administrator has an account.
+
+## Deploy to Vercel
+
+1. **Import** the GitHub repository in Vercel. Settings come from `vercel.json` (framework: Other, build `npm run build`, output `client/dist`).
+2. **Database:** create a Turso database (`turso db create antarang`), then set `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN`. Tables are created automatically on first request.
+3. **Images:** Vercel → Storage → create a **Blob** store and connect it to the project (sets `BLOB_READ_WRITE_TOKEN`).
+4. **Email:** create a Resend API key, verify your domain, then set `RESEND_API_KEY`, `ENQUIRY_FROM_EMAIL` and `ENQUIRY_NOTIFY_EMAIL`.
+5. **Admin login:** run `npm run admin:hash -- "your password"` locally and paste the output into `ADMIN_PASSWORD_HASH` and `SESSION_SECRET`. Set `ADMIN_EMAIL`.
+6. **Site:** set `ANTARANG_SITE_URL` (e.g. `https://www.yourdomain.com`), a random `IP_HASH_SALT`, and optionally `ANTARANG_WHATSAPP_NUMBER`, `ANTARANG_PHONE`, `ANTARANG_EMAIL`, `INDEXNOW_KEY`.
+7. **Deploy**, add your domain, then submit `https://<domain>/sitemap.xml` in Google Search Console and Bing Webmaster Tools (once; new pages are picked up automatically afterwards).
+
+Health check: `GET /api/health` returns `{"ok":true,"db":"up"}`.
+
+## Local development
+
+Requirements: Node 20+ (tested on 24).
 
 ```bash
 npm install
-cp .env.example server/.env     # then edit: MONGODB_URI, IP_HASH_SALT (keep NODE_ENV=development locally)
-npm run dev                     # API on :4000, website on http://localhost:5173
+cp .env.example .env                       # local file database works out of the box
+npm run admin:hash -- "local-test-password"  # paste results into .env with ADMIN_EMAIL
+npm run db:seed                            # sample programs + one sample article (local database only)
+npm run dev                                # http://localhost:5173  (site + /admin + /api)
 ```
 
-In development, `client/.env.development` turns on **sample content** (marked "Sample") so layouts can be reviewed. Production builds never include it.
+`npm run dev` renders pages in the browser for fast editing. To test exactly what Vercel serves (server-rendered HTML, rewrites, functions):
+
+```bash
+npm run build && npm start                 # http://localhost:4100
+```
 
 ## Scripts
 
 | Command | What it does |
 |---|---|
-| `npm run dev` | API (tsx watch) and Vite dev server together |
-| `npm run build` | Type-check and build the client, prerender every route, build the server |
-| `npm start` | Run the production server (`server/dist`), serving `CLIENT_DIST` + `/api` |
-| `npm test` | Server (28) and client (20) unit tests |
-| `npm run e2e` | Playwright suite (63 tests) against the dev servers; needs MongoDB |
-| `npm run sweep` | Screenshots of every route at 9 widths into `docs/qa/` |
-| `node tools/lighthouse.mjs http://localhost:4100` | Lighthouse mobile + desktop against a running production server |
-| `node tools/check-csp.mjs` | Confirms there are no CSP violations or console errors in production |
+| `npm run dev` | Vite dev server with the `/api` functions running inside it |
+| `npm run build` | Client build + server-render bundle (`client/dist`, `client/dist-server`) |
+| `npm start` | Production-like local server (`tools/serve-local.ts`), the same routing as `vercel.json` |
+| `npm test` | API tests (Vitest, real libSQL) + client unit tests |
+| `npm run e2e` | Builds, then runs Playwright against the production-like server with a throwaway seeded database |
+| `npm run typecheck` | Type-checks `/api`, tools, tests and the client |
+| `npm run db:seed` | Local sample content (refuses to run against a remote database) |
+| `npm run admin:hash -- "pw"` | Admin password hash + session secret |
+| `npm run sweep` | Screenshots of every route at 9 widths (`docs/qa/`) |
 
-## Updating content
+## Editing other content
 
-Everything editable lives in `client/src/content/`:
-
-- `business.ts`: phone, WhatsApp, email, address, map, hours, socials, online platform, trial offer, policies. Change `status: 'pending'` to `status: 'confirmed', value: …`.
-- `collections.ts`: programs, timetable, prices, instructors, testimonials (written permission only), FAQ, gallery.
-- `images.ts`: alt text per image slot. Photos are produced by `tools/optimize-images.mjs` (see `docs/ASSET_REQUIREMENTS.md`).
-
-Rebuild after editing (`npm run build`). The site updates itself: filters, footer links, structured data, sitemap and WhatsApp buttons all follow the content.
-
-## Deployment
-
-Any Node host (Render, Railway, a VPS with Nginx, etc.):
-
-1. Create a MongoDB database (e.g. Atlas) and a user with `readWrite` on it only. Allow the host's IP.
-2. Set the server variables from `.env.example` (`NODE_ENV=production`, `MONGODB_URI`, `IP_HASH_SALT`, `CLIENT_DIST=<absolute path>/client/dist`, `TRUST_PROXY=1`, optional SMTP).
-3. Set the client variables at build time (`ANTARANG_SITE_URL`, `ANTARANG_WHATSAPP_NUMBER`, …) in `client/.env.production` or the host's build environment.
-4. Build: `npm ci && npm run build` (Playwright's Chromium is needed for prerendering: `npx playwright install chromium`).
-5. Start: `npm start`. Health check: `GET /api/health` returns `{"ok":true,"db":"up"}`.
-6. Put HTTPS in front (the host's TLS, or Nginx + Let's Encrypt). Submit `https://<domain>/sitemap.xml` in Google Search Console.
-
-**Before going live:** work through `docs/CONTENT_REQUIREMENTS.md`, replace interim photos, review the draft Privacy/Terms, and set a real `IP_HASH_SALT`.
-
-**Reading enquiries:** they are stored in the `enquiries` collection (MongoDB Atlas UI or Compass). Set the SMTP variables to get an email for each new one. An admin dashboard was intentionally not built; the `status` field (`new`/`contacted`/`enrolled`/`closed`) is ready for one.
+Business facts that don't change often (contact details, address, hours, timetable, prices, instructors, FAQ) live in `client/src/content/` (`business.ts`, `collections.ts`). Mark a fact `status: 'confirmed'` with its `value`, then redeploy. Anything left `pending` shows an honest "being finalised" state instead of invented information.
 
 ## Documentation
 
-- [docs/DESIGN_RESEARCH.md](docs/DESIGN_RESEARCH.md): reference-site study (screenshots in `docs/research/`)
-- [docs/BRAND_GUIDELINES.md](docs/BRAND_GUIDELINES.md): concept, palette, type, shapes, motion, voice
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): how it fits together
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): how it fits together (rendering, functions, data, security)
 - [docs/CONTENT_REQUIREMENTS.md](docs/CONTENT_REQUIREMENTS.md): what the owner must supply
-- [docs/ASSET_REQUIREMENTS.md](docs/ASSET_REQUIREMENTS.md): shot list and image credits
+- [docs/ASSET_REQUIREMENTS.md](docs/ASSET_REQUIREMENTS.md): photography shot list and image credits
+- [docs/BRAND_GUIDELINES.md](docs/BRAND_GUIDELINES.md), [docs/DESIGN_RESEARCH.md](docs/DESIGN_RESEARCH.md)
 - [docs/TEST_REPORT.md](docs/TEST_REPORT.md): what was tested, and the results

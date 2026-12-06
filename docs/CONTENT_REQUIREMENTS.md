@@ -4,7 +4,8 @@ The website publishes **no invented business information**. Everything below is 
 
 Where each item goes:
 - **Business facts:** `client/src/content/business.ts` (set `status: 'confirmed'` and a `value`).
-- **Programs, timetable, prices, instructors, testimonials:** `client/src/content/collections.ts`.
+- **Programs (service pages) and journal articles:** created by the studio in the **admin panel** at `/admin`. No code changes are needed.
+- **Timetable, prices, instructors, testimonials:** `client/src/content/collections.ts`.
 - **Contact numbers:** these can also be set as environment variables (see `.env.example`).
 
 ## 1. Essential before launch
@@ -17,13 +18,14 @@ Where each item goes:
 | 4 | **Studio address** (line 1/2, city, state, PIN) | Studio, Contact, footer, LocalBusiness schema | Turns on local SEO structured data |
 | 5 | **Google Maps link + embed URL** | Studio, Contact | Maps → Share → Embed a map → copy the `src` |
 | 6 | **Directions / landmarks / parking** | Studio, Contact | |
-| 7 | **Programs** (for each: name, short summary, full description, levels, duration, studio/online, which online formats, teaching approach, what students can expect, who it suits) | Home, Programs, program pages, filters, form, footer | Filters build themselves from these |
+| 7 | **Programs** (for each: name, short summary, full description, levels, duration, studio/online, which online formats, teaching approach, what students can expect, who it suits, photo) | Home, Programs, program pages, filters, form, footer, sitemap | **Added by the studio in the admin panel** (`/admin` → Programs) |
 | 8 | **Weekly timetable** (day, start time, duration, program, studio/online, teacher) | Home, Schedule, Studio, Online, program pages | All times are shown as IST; confirm this |
 | 9 | **Prices and packages** (trial, single class, monthly, 1:1, online) incl. validity and terms | Schedule & Pricing | Currency INR |
 | 10 | **Trial class offer** (title, details, terms) | Home, Schedule, FAQ | |
 | 11 | **Cancellation / rescheduling policy** | Schedule, FAQ, Terms | |
 | 12 | **Instructor profile(s)**: name, role, introduction in their own words, teaching philosophy, **verified** qualifications and certifications, years teaching, portrait photo | Home, Our Story, Instructors (+ Person schema) | Never published until confirmed |
 | 13 | **Online platform** (Zoom / Google Meet / other) and how joining links are sent | Online, FAQ | |
+| 13b | **Accounts for Vercel, Turso, Resend** and an admin email + password | Hosting, database, enquiry emails, admin login | See README → Deploy to Vercel |
 | 14 | **Live domain** (e.g. https://www.antarangyoga.in) | Canonical URLs, sitemap, Open Graph | Set `ANTARANG_SITE_URL` |
 
 ## 2. Strongly recommended
