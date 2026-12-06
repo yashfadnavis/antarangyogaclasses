@@ -28,7 +28,7 @@ export default function Login() {
   return (
     <main className={styles.loginWrap}>
       <form className={styles.loginCard} onSubmit={submit} aria-labelledby="login-title">
-        <Logo className={styles.loginLogo} />
+        <Logo variant="full" className={styles.loginLogo} />
         <h1 id="login-title" className={styles.loginTitle}>
           Sign in to manage your website
         </h1>

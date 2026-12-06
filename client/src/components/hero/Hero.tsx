@@ -2,9 +2,8 @@ import { forwardRef, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import Picture from '../media/Picture';
 import SpiralLine from '../brand/SpiralLine';
-import { ButtonLink } from '../common/Button';
 import { gsap, motionDisabled, useGSAP } from '../motion/gsap';
-import { enquiryPath } from '../../lib/routes';
+import HeroForm from './HeroForm';
 import styles from './Hero.module.css';
 
 const HEADLINE = ['Find your', 'way inward.'];
@@ -57,16 +56,13 @@ export default function Hero() {
             pace.
           </p>
 
-          <div className={styles.ctas} data-hero-fade>
-            <ButtonLink to="/studio" variant="light" size="lg">
+          <p className={styles.explore} data-hero-fade>
+            <Link to="/studio" className={styles.inlineLink}>
               Explore studio classes
-            </ButtonLink>
-            <ButtonLink to="/online" variant="ghost-light" size="lg">
+            </Link>
+            <Link to="/online" className={styles.inlineLink}>
               Explore online classes
-            </ButtonLink>
-          </div>
-          <p className={styles.trial} data-hero-fade>
-            New to yoga? <ButtonLinkInline to={enquiryPath({ intent: 'trial' })}>Request a trial class</ButtonLinkInline>
+            </Link>
           </p>
         </div>
 
@@ -77,9 +73,12 @@ export default function Hero() {
           <div className={styles.archWrap}>
           <div className={styles.archClip}>
             <div className={styles.archInner}>
-              <Picture slot="hero" priority fill sizes="(min-width: 900px) 42vw, 92vw" />
+              <Picture slot="hero" priority fill sizes="(min-width: 900px) 30vw, 70vw" />
             </div>
           </div>
+          </div>
+          <div className={styles.formWrap} data-hero-fade data-hide-floating>
+            <HeroForm />
           </div>
         </div>
       </div>
@@ -125,10 +124,3 @@ const SpiralProgress = forwardRef<SVGPathElement>(function SpiralProgress(_p, re
   );
 });
 
-function ButtonLinkInline({ to, children }: { to: string; children: string }) {
-  return (
-    <Link to={to} className={styles.inlineLink}>
-      {children}
-    </Link>
-  );
-}

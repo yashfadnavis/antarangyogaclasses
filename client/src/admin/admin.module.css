@@ -38,11 +38,12 @@
 .brand {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
 }
 
 .logo {
-  width: 7.5rem;
+  width: 10rem;
   color: var(--ivory);
 }
 
@@ -1016,7 +1017,7 @@
 }
 
 .loginLogo {
-  width: 9rem;
+  width: 12rem;
   color: var(--teal);
 }
 

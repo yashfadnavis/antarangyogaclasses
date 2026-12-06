@@ -29,7 +29,7 @@ export default function Header() {
     >
       <div className={`container ${styles.bar}`}>
         <Link to="/" className={styles.brand} aria-label="Antarang Yoga Classes, home">
-          <Logo className={styles.logo} />
+          <Logo variant="full" className={styles.logo} />
         </Link>
 
         <nav aria-label="Main" className={styles.nav}>

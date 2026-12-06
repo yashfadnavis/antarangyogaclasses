@@ -46,7 +46,8 @@
 }
 
 .logo {
-  width: clamp(8.5rem, 7rem + 4vw, 11.5rem);
+  /* Full lockup incl. "YOGA CLASSES": wide enough for the tagline to stay legible. */
+  width: clamp(10.5rem, 8.5rem + 5vw, 14.5rem);
 }
 
 .nav {

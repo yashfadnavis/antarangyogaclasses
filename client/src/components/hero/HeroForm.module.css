@@ -1,0 +1,249 @@
+/* Ivory card on the deep-teal hero: the one bright surface, so the eye lands on it. */
+.card {
+  position: relative;
+  display: grid;
+  gap: var(--space-4);
+  padding: clamp(1.5rem, 1rem + 2vw, 2.25rem);
+  border-radius: var(--radius-m);
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 1.5rem 3.5rem -1.5rem rgb(5 25 28 / 0.55);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--teal);
+  outline: none;
+}
+
+.note {
+  color: var(--muted);
+  font-size: var(--fs-small);
+  margin-top: calc(-1 * var(--space-2));
+}
+
+.note a {
+  color: var(--teal);
+}
+
+.pair {
+  display: grid;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.field label,
+.fieldset legend {
+  font-weight: 600;
+  font-size: var(--fs-small);
+}
+
+.optional {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.field input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.65rem 0.85rem;
+  font-size: 1rem; /* 16px+: no iOS zoom on focus */
+  background: var(--ivory);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  transition:
+    border-color var(--dur-micro) ease,
+    box-shadow var(--dur-micro) ease;
+}
+
+.field input::placeholder {
+  color: color-mix(in oklab, var(--muted) 70%, transparent);
+}
+
+.field input:hover {
+  border-color: var(--ink);
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--teal) 28%, transparent);
+}
+
+.field input[aria-invalid='true'] {
+  border-color: var(--terracotta-ink);
+}
+
+.fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.fieldset legend {
+  padding: 0;
+  margin-bottom: 0.45rem;
+}
+
+/* Two-option segmented choice: native radios, full-size tap targets. */
+.toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.toggle label {
+  position: relative;
+  cursor: pointer;
+}
+
+.toggle input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.toggle span {
+  display: grid;
+  place-items: center;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  font-size: var(--fs-small);
+  background: var(--ivory);
+  transition:
+    background-color var(--dur-micro) ease,
+    color var(--dur-micro) ease,
+    border-color var(--dur-micro) ease;
+}
+
+.toggle input:checked + span {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: var(--ivory);
+}
+
+.toggle input:focus-visible + span {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.fieldset[aria-invalid='true'] .toggle span {
+  border-color: var(--terracotta-ink);
+}
+
+.consent {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  font-size: var(--fs-label);
+  line-height: 1.5;
+  color: var(--muted);
+  min-height: 1.75rem; /* the whole label is the tap target */
+  cursor: pointer;
+}
+
+.consent input {
+  flex-shrink: 0;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.1rem;
+  accent-color: var(--teal);
+}
+
+.consent a {
+  color: var(--teal);
+}
+
+.error,
+.formError {
+  margin-top: 0.3rem;
+  color: var(--terracotta-ink);
+  font-size: var(--fs-label);
+  font-weight: 600;
+}
+
+.formError {
+  margin-top: 0;
+  padding: var(--space-3);
+  border-left: 3px solid var(--terracotta-ink);
+  background: color-mix(in oklab, var(--terracotta-ink) 8%, var(--white));
+}
+
+.submit {
+  min-height: 3.25rem;
+  padding: 0 1.5rem;
+  border: 0;
+  border-radius: var(--radius-s);
+  background: var(--teal);
+  color: var(--ivory);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color var(--dur-micro) ease;
+}
+
+.submit:hover {
+  background: var(--deep);
+}
+
+.submit:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+.submit:disabled {
+  cursor: progress;
+  opacity: 0.75;
+}
+
+.more {
+  font-size: var(--fs-label);
+  color: var(--muted);
+  text-align: center;
+}
+
+.more a {
+  color: var(--teal);
+}
+
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Desktop: keep the whole card above the fold on common laptop heights. */
+@media (min-width: 900px) {
+  .card {
+    gap: var(--space-3);
+    padding: 1.75rem 2rem;
+  }
+  .note {
+    margin-top: calc(-1 * var(--space-1));
+  }
+  .field input {
+    min-height: 2.75rem;
+  }
+}
+
+/* Wide desktops: name and mobile side by side so the card fits 720-768px-tall laptop screens. */
+@media (min-width: 1200px) {
+  .pair {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+  }
+}

@@ -68,7 +68,7 @@ function Shell({ children }: { children: ReactNode }) {
       </a>
       <aside className={styles.sidebar} aria-label="Admin">
         <div className={styles.brand}>
-          <Logo className={styles.logo} />
+          <Logo variant="full" className={styles.logo} />
           <span className={styles.brandTag}>Admin</span>
         </div>
         <nav aria-label="Admin sections">
