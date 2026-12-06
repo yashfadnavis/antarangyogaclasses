@@ -125,11 +125,8 @@ export default function ProgramEditor() {
           <Field label="Program name" error={errors.name}>
             <input value={p.name} maxLength={120} onChange={(e) => set('name', e.target.value)} />
           </Field>
-          <Field label="Page address" hint="Changing it after publishing breaks old links." error={errors.slug}>
-            <div className={styles.slugInput}>
-              <span>/programs/</span>
-              <input value={p.slug} onChange={(e) => { setSlugTouched(true); set('slug', toSlug(e.target.value)); }} />
-            </div>
+          <Field label="Page address" hint="Changing it after publishing breaks old links." error={errors.slug} prefix="/programs/">
+            <input value={p.slug} onChange={(e) => { setSlugTouched(true); set('slug', toSlug(e.target.value)); }} />
           </Field>
           <Field label="One-sentence summary" hint="Shown in program lists and on the page under the title." error={errors.summary} count={{ value: p.summary.length, max: 200 }}>
             <textarea rows={2} maxLength={300} value={p.summary} onChange={(e) => set('summary', e.target.value)} />

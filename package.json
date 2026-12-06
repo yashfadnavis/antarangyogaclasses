@@ -12,7 +12,7 @@
     "start": "tsx tools/serve-local.ts",
     "test": "vitest run && npm -w client test",
     "typecheck": "tsc -p tsconfig.json && npm -w client run lint",
-    "e2e": "playwright test -c tests/playwright.config.ts",
+    "e2e": "npm run build && playwright test -c tests/playwright.config.ts",
     "sweep": "node tools/screenshot-sweep.mjs",
     "db:seed": "tsx --env-file-if-exists=.env tools/seed-dev.ts",
     "admin:hash": "tsx tools/admin-hash.ts"

@@ -120,17 +120,14 @@ export default function PostEditor() {
           <Field label="Title" error={errors.title} count={{ value: post.title.length, max: 100 }}>
             <input value={post.title} maxLength={160} onChange={(e) => set('title', e.target.value)} required />
           </Field>
-          <Field label="Page address" hint="Short, lowercase words. Changing it after publishing breaks old links." error={errors.slug}>
-            <div className={styles.slugInput}>
-              <span>/blog/</span>
-              <input
+          <Field label="Page address" hint="Short, lowercase words. Changing it after publishing breaks old links." error={errors.slug} prefix="/blog/">
+            <input
                 value={post.slug}
                 onChange={(e) => {
                   setSlugTouched(true);
                   set('slug', toSlug(e.target.value));
                 }}
               />
-            </div>
           </Field>
           <Field label="Summary" hint="Shown in article listings and used as the search description if you don't write one." error={errors.excerpt} count={{ value: post.excerpt.length, max: 300 }}>
             <textarea rows={3} maxLength={400} value={post.excerpt} onChange={(e) => set('excerpt', e.target.value)} />

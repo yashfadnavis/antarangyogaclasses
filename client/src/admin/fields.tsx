@@ -1,23 +1,39 @@
-import { useRef, useState, type ReactNode } from 'react';
+import { cloneElement, isValidElement, useId, useRef, useState, type ReactElement, type ReactNode } from 'react';
 import { ImagePlus, X } from 'lucide-react';
 import { uploadImage, ApiError } from './api';
 import styles from './admin.module.css';
 
-export function Field({ label, hint, error, children, count }: { label: string; hint?: string; error?: string; children: ReactNode; count?: { value: number; max: number } }) {
+/**
+ * Label + control + hint/counter/error. The label holds only the label text; hint, counter and error are linked to the
+ * control with aria-describedby, so screen readers announce "Title, edit text" and then the guidance.
+ */
+export function Field({ label, hint, error, children, count, prefix }: { label: string; hint?: string; error?: string; children: ReactNode; count?: { value: number; max: number }; prefix?: string }) {
+  const id = useId();
+  const describedBy = [hint && `${id}-hint`, count && `${id}-count`, error && `${id}-err`].filter(Boolean).join(' ') || undefined;
+  const control = isValidElement(children)
+    ? cloneElement(children as ReactElement<Record<string, unknown>>, { id, 'aria-describedby': describedBy, 'aria-invalid': error ? true : undefined })
+    : children;
   return (
-    <label className={styles.field} data-invalid={Boolean(error) || undefined}>
+    <div className={styles.field} data-invalid={Boolean(error) || undefined}>
       <span className={styles.labelRow}>
-        {label}
+        <label htmlFor={id}>{label}</label>
         {count ? (
-          <small className={styles.counter} data-over={count.value > count.max || undefined}>
-            {count.value}/{count.max}
+          <small id={`${id}-count`} className={styles.counter} data-over={count.value > count.max || undefined}>
+            {count.value} of {count.max} characters
           </small>
         ) : null}
       </span>
-      {hint ? <small className={styles.hint}>{hint}</small> : null}
-      {children}
-      {error ? <small className={styles.error}>{error}</small> : null}
-    </label>
+      {hint ? <small id={`${id}-hint`} className={styles.hint}>{hint}</small> : null}
+      {prefix ? (
+        <div className={styles.slugInput}>
+          <span aria-hidden="true">{prefix}</span>
+          {control}
+        </div>
+      ) : (
+        control
+      )}
+      {error ? <small id={`${id}-err`} className={styles.error}>{error}</small> : null}
+    </div>
   );
 }
 

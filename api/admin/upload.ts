@@ -40,7 +40,7 @@ export const POST = handle(async (req) => {
   if (isProduction()) throw new HttpError(503, 'Image uploads are not configured. Connect a Vercel Blob store to the project.');
   // Local development fallback: save next to the client so Vite serves it.
   const unique = name.replace(/(\.\w+)$/, `-${Date.now().toString(36)}$1`);
-  const target = path.join(process.cwd(), 'client', 'public', unique);
+  const target = path.join(process.env.ANTARANG_REPO_ROOT ?? process.cwd(), 'client', 'public', unique);
   await mkdir(path.dirname(target), { recursive: true });
   await writeFile(target, buf);
   return json({ url: `/${unique}` }, 201);

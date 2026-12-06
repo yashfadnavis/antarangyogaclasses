@@ -26,7 +26,7 @@ export default function Picture({ slot, sizes = '100vw', priority = false, class
 
   if (!img.src || failed) {
     return (
-      <div className={cls} style={style} role="img" aria-label={label} data-placeholder="true">
+      <div className={cls} style={style} data-placeholder="true" {...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': true })}>
         <SpiralMark className={styles.mark} />
       </div>
     );

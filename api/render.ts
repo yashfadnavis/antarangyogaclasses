@@ -69,7 +69,10 @@ export const GET = handle(async (req) => {
 
   // Admin: client-only shell, never cached or indexed.
   if (pathname === '/admin' || pathname.startsWith('/admin/')) {
-    const shell = template!.replace('<!--app-head-->', '<title>Admin | Antarang Yoga Classes</title>\n    <meta name="robots" content="noindex, nofollow" />');
+    const shell = template!
+      .replace(/<title>[\s\S]*?<\/title>\s*/, '')
+      .replace(/<meta name="description"[^>]*>\s*/, '')
+      .replace('<!--app-head-->', '<title>Admin | Antarang Yoga Classes</title>\n    <meta name="robots" content="noindex, nofollow" />');
     return new Response(shell, { status: 200, headers: { ...headers, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } });
   }
 

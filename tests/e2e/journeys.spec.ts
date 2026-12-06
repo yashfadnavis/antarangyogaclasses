@@ -1,8 +1,8 @@
 import { test, expect } from '@playwright/test';
-import mongoose from 'mongoose';
+import { createClient } from '@libsql/client';
 import { expectSuccess, fillEnquiry, submit, uniquePhone } from './helpers';
 
-const MONGO = process.env.E2E_MONGODB_URI ?? 'mongodb://127.0.0.1:27017/antarang_dev';
+const DB = process.env.E2E_DB!;
 
 test.describe('user journeys', () => {
   test('studio student: home → studio → program → enquiry → stored', async ({ page }) => {
@@ -26,9 +26,9 @@ test.describe('user journeys', () => {
     await submit(page);
     await expectSuccess(page);
 
-    await mongoose.connect(MONGO);
-    const doc = await mongoose.connection.collection('enquiries').findOne({ phone: `+91${phone}` });
-    await mongoose.disconnect();
+    const db = createClient({ url: `file:${DB.replace(/\\/g, '/')}` });
+    const doc = (await db.execute({ sql: 'SELECT * FROM enquiries WHERE phone = ?', args: [`+91${phone}`] })).rows[0];
+    db.close();
     expect(doc).toMatchObject({ name: 'Studio Journey', format: 'studio', program: programName, intent: 'trial', status: 'new', source: '/contact' });
   });
 
@@ -64,8 +64,8 @@ test.describe('user journeys', () => {
     await expect(page.getByText(/match your choices/)).toBeVisible();
     await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Schedule & Pricing' }).click();
     await expect(page.getByRole('heading', { level: 1, name: /Schedule/ })).toBeVisible();
-    await page.getByRole('button', { name: 'Online' }).click();
-    await expect(page.locator('[data-format="studio"]')).toHaveCount(0);
+    // Production has no sample timetable: the honest pending state must be shown instead of invented times.
+    await expect(page.getByText(/timetable is being finalised/i)).toBeVisible();
   });
 
   test('general contact: header CTA → form → success', async ({ page }) => {

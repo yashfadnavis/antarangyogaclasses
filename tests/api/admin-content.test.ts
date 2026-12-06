@@ -152,3 +152,17 @@ describe('upload', () => {
     expect(res.status).toBe(415);
   });
 });
+
+describe('form payloads from the admin UI', () => {
+  it('accepts null/empty optional fields (as the editor sends them)', async () => {
+    const cookie = await loginCookie();
+    const post = await posts.POST(
+      req('POST', '/api/admin/posts', { title: 'Null fields post', coverUrl: null, coverAlt: '', author: '', seoTitle: '', seoDescription: '', tags: [], status: 'draft' }, { cookie, origin: 'https://antarang.example' }),
+    );
+    expect(post.status).toBe(201);
+    const program = await programs.POST(
+      req('POST', '/api/admin/programs', { name: 'Null fields program', summary: 'A summary long enough.', levels: ['beginner'], formats: ['studio'], imageUrl: null, imageAlt: '', durationMin: null, seoTitle: '', seoDescription: '' }, { cookie, origin: 'https://antarang.example' }),
+    );
+    expect(program.status).toBe(201);
+  });
+});

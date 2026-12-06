@@ -64,7 +64,13 @@ function vercelFunctionsDev(): Plugin {
 export default defineConfig(({ command, mode, isSsrBuild }) => {
   const env = loadEnv(mode, process.cwd(), 'ANTARANG_');
   // Server-side env for the dev functions (Turso, Resend, admin…) comes from the repo-root .env.
-  if (command === 'serve') Object.assign(process.env, loadEnv(mode, ROOT, ''));
+  if (command === 'serve') {
+    Object.assign(process.env, loadEnv(mode, ROOT, ''));
+    // Relative local paths in .env are relative to the repo root, not client/.
+    const db = process.env.TURSO_DATABASE_URL;
+    if (db?.startsWith('file:') && !path.isAbsolute(db.slice(5))) process.env.TURSO_DATABASE_URL = 'file:' + path.join(ROOT, db.slice(5)).split(path.sep).join('/');
+    process.env.ANTARANG_REPO_ROOT = ROOT;
+  }
 
   if (command === 'build' && env.ANTARANG_DEMO_CONTENT === 'true' && process.env.ANTARANG_ALLOW_DEMO_BUILD !== 'true') {
     throw new Error('ANTARANG_DEMO_CONTENT=true in a production build. Remove it, or set ANTARANG_ALLOW_DEMO_BUILD=true for a labelled demo build.');
@@ -76,7 +82,7 @@ export default defineConfig(({ command, mode, isSsrBuild }) => {
     envPrefix: 'ANTARANG_',
     server: { port: 5173, fs: { allow: [ROOT] } },
     // The server bundle must be self-contained: Vercel loads it from api/render.ts at runtime.
-    ssr: { noExternal: true },
+    ssr: command === 'build' ? { noExternal: true } : {},
     build: {
       target: 'es2020',
       cssCodeSplit: true,

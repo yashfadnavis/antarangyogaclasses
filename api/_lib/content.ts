@@ -27,20 +27,25 @@ const slugField = z
   .refine((s) => s.length >= 2, 'Use at least two letters or numbers in the URL.')
   .refine((s) => !RESERVED.has(s), 'That URL is reserved. Please choose another.');
 
+/** Forms send null or '' for empty optional fields: both mean "not set". */
+const emptyToUndefined = (v: unknown) => (v === null || v === '' ? undefined : v);
+
 const optionalText = (max: number) =>
   z
-    .string()
-    .trim()
-    .max(max)
-    .optional()
+    .preprocess(emptyToUndefined, z.string().trim().max(max).optional())
     .transform((v) => (v ? v : null));
 
+
 const httpsUrl = z
-  .string()
-  .trim()
-  .max(1000)
-  .refine((u) => !u || /^https:\/\//.test(u) || u.startsWith('/'), 'Images must be uploaded or use an https:// address.')
-  .optional()
+  .preprocess(
+    emptyToUndefined,
+    z
+      .string()
+      .trim()
+      .max(1000)
+      .refine((u) => /^https:\/\//.test(u) || u.startsWith('/'), 'Images must be uploaded or use an https:// address.')
+      .optional(),
+  )
   .transform((v) => (v ? v : null));
 
 const status = z.enum(['draft', 'published']);
@@ -188,7 +193,7 @@ export const ProgramInput = z.object({
   summary: z.string().trim().min(10, 'Add a one-sentence summary.').max(300),
   bodyMd: z.string().max(100_000).default(''),
   levels: z.array(z.enum(LEVELS)).min(1, 'Choose at least one level.'),
-  durationMin: z.coerce.number().int().min(5).max(600).optional().nullable(),
+  durationMin: z.preprocess(emptyToUndefined, z.coerce.number().int().min(5).max(600).optional()),
   formats: z.array(z.enum(FORMATS)).min(1, 'Choose studio, online or both.'),
   onlineFormats: z.array(z.enum(ONLINE)).default([]),
   approach: z.string().trim().max(500).default(''),
