@@ -93,6 +93,9 @@
 .rich-text > * + * {
   margin-top: 1.15em;
 }
+.rich-text > :first-child {
+  margin-top: 0;
+}
 .rich-text h2,
 .rich-text h3,
 .rich-text h4 {

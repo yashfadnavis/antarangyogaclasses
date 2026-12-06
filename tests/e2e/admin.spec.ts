@@ -27,7 +27,7 @@ test.describe('admin panel', () => {
     await page.getByRole('navigation', { name: 'Admin sections' }).getByRole('link', { name: 'Journal' }).click();
     await page.getByRole('link', { name: /New article/ }).click();
     const title = `Morning breath practice ${Date.now()}`;
-    await page.getByLabel('Title', { exact: true }).fill(title);
+    await page.getByRole('textbox', { name: /^Title\b/ }).fill(title);
     await page.getByLabel('Summary').fill('A five-minute breathing routine to start the day.');
     await page.locator('#post-body').fill('## Why mornings\n\nSit **comfortably** and breathe slowly.\n\n- Inhale for four\n- Exhale for six');
     await page.getByLabel(/Topics/).fill('breath, beginners');
@@ -56,7 +56,7 @@ test.describe('admin panel', () => {
     await signIn(page);
     await page.goto('/admin/journal/new');
     const title = `Unfinished draft ${Date.now()}`;
-    await page.getByLabel('Title', { exact: true }).fill(title);
+    await page.getByRole('textbox', { name: /^Title\b/ }).fill(title);
     await page.getByRole('button', { name: 'Save draft' }).click();
     await expect(page.getByRole('status')).toContainText('Draft saved');
     const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-');

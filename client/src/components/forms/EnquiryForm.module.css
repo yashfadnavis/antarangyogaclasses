@@ -105,9 +105,11 @@
   border-color: var(--ink);
 }
 
-.field input:focus-visible,
-.field select:focus-visible,
-.field textarea:focus-visible {
+/* :focus-within covers date inputs, whose internal segments take keyboard focus. */
+.field input:focus,
+.field input:focus-within,
+.field select:focus,
+.field textarea:focus {
   outline: none;
   border-color: var(--teal);
   box-shadow: 0 0 0 3px color-mix(in oklab, var(--teal) 28%, transparent);

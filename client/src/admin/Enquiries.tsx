@@ -98,7 +98,21 @@ export default function Enquiries() {
         </label>
       </div>
 
-      {data && !data.items.length ? <p className={styles.empty}>No enquiries {status ? `marked “${status}”` : 'yet'}.</p> : null}
+      {data && !data.items.length ? (
+        <div className={styles.empty}>
+          {status || q ? (
+            <>
+              <strong>Nothing matches.</strong>
+              <span>No enquiries {status ? `marked “${status}”` : ''}{q ? ` matching “${q}”` : ''}. Try another filter.</span>
+            </>
+          ) : (
+            <>
+              <strong>No enquiries yet.</strong>
+              <span>When someone sends the contact form, it appears here (and is emailed to you if Resend is set up).</span>
+            </>
+          )}
+        </div>
+      ) : null}
 
       <ul role="list" className={styles.leads}>
         {data?.items.map((e) => {

@@ -1,0 +1,2811 @@
+{
+  "pass": "pass-1",
+  "base": "http://localhost:4300",
+  "date": "2026-12-06T02:52:46.061Z",
+  "routes": {
+    "/": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "hero-800.avif natural 294 < shown 560",
+          "intro-480.avif natural 192 < shown 269",
+          "studio-480.avif natural 256 < shown 560",
+          "online-480.avif natural 192 < shown 403"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "hero-800.avif natural 331 < shown 640",
+          "intro-480.avif natural 216 < shown 307",
+          "studio-480.avif natural 288 < shown 640",
+          "online-480.avif natural 216 < shown 461"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "hero-800.avif natural 345 < shown 670",
+          "intro-480.avif natural 224 < shown 322",
+          "studio-480.avif natural 300 < shown 670",
+          "online-480.avif natural 224 < shown 482"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "hero-800.avif natural 358 < shown 698",
+          "intro-480.avif natural 233 < shown 335",
+          "studio-480.avif natural 312 < shown 698",
+          "online-480.avif natural 233 < shown 503"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "hero-800.avif natural 380 < shown 743",
+          "intro-480.avif natural 248 < shown 357",
+          "studio-480.avif natural 331 < shown 743",
+          "online-480.avif natural 248 < shown 535"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "hero-800.avif natural 395 < shown 773",
+          "intro-480.avif natural 257 < shown 371",
+          "studio-480.avif natural 344 < shown 773"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "intro-480.avif natural 225 < shown 320",
+          "studio-480.avif natural 307 < shown 416"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/our-story": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 256 < shown 560"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 288 < shown 640"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 300 < shown 670"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 312 < shown 698"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 331 < shown 743"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 344 < shown 768"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/programs": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 89 < shown 176",
+          "program-hatha-480.avif natural 89 < shown 176",
+          "program-vinyasa-480.avif natural 89 < shown 176",
+          "program-private-480.avif natural 89 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 100 < shown 176",
+          "program-hatha-480.avif natural 100 < shown 176",
+          "program-vinyasa-480.avif natural 100 < shown 176",
+          "program-private-480.avif natural 100 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 104 < shown 176",
+          "program-hatha-480.avif natural 104 < shown 176",
+          "program-vinyasa-480.avif natural 104 < shown 176",
+          "program-private-480.avif natural 104 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 109 < shown 176",
+          "program-hatha-480.avif natural 109 < shown 176",
+          "program-vinyasa-480.avif natural 109 < shown 176",
+          "program-private-480.avif natural 109 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 115 < shown 176",
+          "program-hatha-480.avif natural 115 < shown 176",
+          "program-vinyasa-480.avif natural 115 < shown 176",
+          "program-private-480.avif natural 115 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 120 < shown 176",
+          "program-hatha-480.avif natural 120 < shown 176",
+          "program-vinyasa-480.avif natural 120 < shown 176",
+          "program-private-480.avif natural 120 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/programs/foundations": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 256 < shown 560"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 288 < shown 640"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 300 < shown 670"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 312 < shown 698"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 331 < shown 743"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [
+          "program-foundations-480.avif natural 344 < shown 773"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"All programs\" 85x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/studio": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "studio-480.avif natural 256 < shown 560",
+          "program-foundations-480.avif natural 89 < shown 176",
+          "program-hatha-480.avif natural 89 < shown 176",
+          "program-vinyasa-480.avif natural 89 < shown 176",
+          "program-private-480.avif natural 89 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "studio-480.avif natural 288 < shown 640",
+          "program-foundations-480.avif natural 100 < shown 176",
+          "program-hatha-480.avif natural 100 < shown 176",
+          "program-vinyasa-480.avif natural 100 < shown 176",
+          "program-private-480.avif natural 100 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "studio-480.avif natural 300 < shown 670",
+          "program-foundations-480.avif natural 104 < shown 176",
+          "program-hatha-480.avif natural 104 < shown 176",
+          "program-vinyasa-480.avif natural 104 < shown 176",
+          "program-private-480.avif natural 104 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "studio-480.avif natural 312 < shown 698",
+          "program-foundations-480.avif natural 109 < shown 176",
+          "program-hatha-480.avif natural 109 < shown 176",
+          "program-vinyasa-480.avif natural 109 < shown 176",
+          "program-private-480.avif natural 109 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "studio-480.avif natural 331 < shown 743",
+          "program-foundations-480.avif natural 115 < shown 176",
+          "program-hatha-480.avif natural 115 < shown 176",
+          "program-vinyasa-480.avif natural 115 < shown 176",
+          "program-private-480.avif natural 115 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "studio-480.avif natural 344 < shown 768",
+          "program-foundations-480.avif natural 120 < shown 176",
+          "program-hatha-480.avif natural 120 < shown 176",
+          "program-vinyasa-480.avif natural 120 < shown 176",
+          "program-private-480.avif natural 120 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/online": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "online-480.avif natural 224 < shown 560",
+          "program-foundations-480.avif natural 89 < shown 176",
+          "program-hatha-480.avif natural 89 < shown 176",
+          "program-private-480.avif natural 89 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "online-480.avif natural 251 < shown 640",
+          "program-foundations-480.avif natural 100 < shown 176",
+          "program-hatha-480.avif natural 100 < shown 176",
+          "program-private-480.avif natural 100 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "online-480.avif natural 262 < shown 670",
+          "program-foundations-480.avif natural 104 < shown 176",
+          "program-hatha-480.avif natural 104 < shown 176",
+          "program-private-480.avif natural 104 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "online-480.avif natural 273 < shown 698",
+          "program-foundations-480.avif natural 109 < shown 176",
+          "program-hatha-480.avif natural 109 < shown 176",
+          "program-private-480.avif natural 109 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "online-480.avif natural 289 < shown 704",
+          "program-foundations-480.avif natural 115 < shown 176",
+          "program-hatha-480.avif natural 115 < shown 176",
+          "program-private-480.avif natural 115 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "online-480.avif natural 301 < shown 704",
+          "program-foundations-480.avif natural 120 < shown 176",
+          "program-hatha-480.avif natural 120 < shown 176",
+          "program-private-480.avif natural 120 < shown 176"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/schedule": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/instructors": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/gallery": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-1-480.avif natural 160 < shown 268",
+          "gallery-2-480.avif natural 160 < shown 560",
+          "gallery-3-480.avif natural 160 < shown 268",
+          "gallery-4-480.avif natural 160 < shown 268",
+          "gallery-5-480.avif natural 160 < shown 268",
+          "gallery-6-480.avif natural 160 < shown 560",
+          "gallery-7-480.avif natural 160 < shown 268",
+          "gallery-8-480.avif natural 160 < shown 268"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-1-480.avif natural 180 < shown 308",
+          "gallery-2-480.avif natural 180 < shown 640",
+          "gallery-3-480.avif natural 180 < shown 308",
+          "gallery-4-480.avif natural 180 < shown 308",
+          "gallery-5-480.avif natural 180 < shown 308",
+          "gallery-6-480.avif natural 180 < shown 640",
+          "gallery-7-480.avif natural 180 < shown 308",
+          "gallery-8-480.avif natural 180 < shown 308"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-1-480.avif natural 187 < shown 323",
+          "gallery-2-480.avif natural 187 < shown 670",
+          "gallery-3-480.avif natural 187 < shown 323",
+          "gallery-4-480.avif natural 187 < shown 323",
+          "gallery-5-480.avif natural 187 < shown 323",
+          "gallery-6-480.avif natural 187 < shown 670",
+          "gallery-7-480.avif natural 187 < shown 323",
+          "gallery-8-480.avif natural 187 < shown 323"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-1-480.avif natural 194 < shown 337",
+          "gallery-2-480.avif natural 194 < shown 698",
+          "gallery-3-480.avif natural 194 < shown 337",
+          "gallery-4-480.avif natural 194 < shown 337",
+          "gallery-5-480.avif natural 194 < shown 337",
+          "gallery-6-480.avif natural 194 < shown 698",
+          "gallery-7-480.avif natural 194 < shown 337",
+          "gallery-8-480.avif natural 194 < shown 337"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-1-480.avif natural 207 < shown 360",
+          "gallery-2-480.avif natural 207 < shown 743",
+          "gallery-3-480.avif natural 207 < shown 360",
+          "gallery-4-480.avif natural 207 < shown 360",
+          "gallery-5-480.avif natural 207 < shown 360",
+          "gallery-6-480.avif natural 207 < shown 743",
+          "gallery-7-480.avif natural 207 < shown 360",
+          "gallery-8-480.avif natural 207 < shown 360"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-1-480.avif natural 215 < shown 375",
+          "gallery-2-480.avif natural 215 < shown 773",
+          "gallery-3-480.avif natural 215 < shown 375",
+          "gallery-4-480.avif natural 215 < shown 375",
+          "gallery-5-480.avif natural 215 < shown 375",
+          "gallery-6-480.avif natural 215 < shown 773",
+          "gallery-7-480.avif natural 215 < shown 375",
+          "gallery-8-480.avif natural 215 < shown 375"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-2-480.avif natural 384 < shown 703",
+          "gallery-6-480.avif natural 384 < shown 703"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-2-480.avif natural 410 < shown 752",
+          "gallery-6-480.avif natural 410 < shown 752"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-2-480.avif natural 307 < shown 463",
+          "gallery-6-480.avif natural 307 < shown 463"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-2-480.avif natural 384 < shown 583",
+          "gallery-6-480.avif natural 384 < shown 583"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-2-480.avif natural 409 < shown 623",
+          "gallery-6-480.avif natural 409 < shown 623"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "gallery-2-480.avif natural 432 < shown 642",
+          "gallery-6-480.avif natural 432 < shown 642"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/contact": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18",
+          "a \"Privacy policy (opens in a new\" 93x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18",
+          "a \"Privacy policy (opens in a new\" 93x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18",
+          "a \"Privacy policy (opens in a new\" 93x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18",
+          "a \"Privacy policy (opens in a new\" 93x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18",
+          "a \"Privacy policy (opens in a new\" 93x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18",
+          "a \"Privacy policy (opens in a new\" 93x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18",
+          "a \"Privacy policy (opens in a new\" 93x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "input#_R_16l_-format \"\" 18x18",
+          "input \"\" 18x18",
+          "input#_R_16l_-consent \"\" 18x18"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/faq": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/blog": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 294 < shown 560"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 331 < shown 640"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 345 < shown 670"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 358 < shown 698"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 380 < shown 743"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [
+          "approach-800.avif natural 395 < shown 773"
+        ],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/blog/sample-article-how-to-prepare-for-your-first-class": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [
+          "a \"Journal\" 51x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/privacy": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/terms": {
+      "320": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 200,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/nope": {
+      "320": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "360": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "375": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "390": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "414": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "430": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "768": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "820": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1024": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1280": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1366": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1440": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1600": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      },
+      "1920": {
+        "status": 404,
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": [],
+        "consoleErrors": []
+      }
+    },
+    "/admin": {
+      "390": {
+        "overflowX": 142,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [
+          "a._navLink_68hr3_72 \"Programs\" 384..508",
+          "a._stat_68hr3_278 \"0New enquiries to reply to\" 24..508",
+          "a._stat_68hr3_278 \"1Published articles\" 24..508",
+          "a._stat_68hr3_278 \"5Published programs\" 24..508"
+        ],
+        "emptyLinks": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": []
+      }
+    },
+    "/admin/enquiries": {
+      "390": {
+        "overflowX": 142,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [
+          "a._navLink_68hr3_72 \"Programs\" 384..508",
+          "a._ghostBtn_68hr3_193 \"Export CSV\" 367..508",
+          "button \"Enrolled 0\" 311..415",
+          "input \"\" 24..440"
+        ],
+        "emptyLinks": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": []
+      }
+    },
+    "/admin/journal": {
+      "390": {
+        "overflowX": 142,
+        "smallTargets": [
+          "a._rowLink_68hr3_710 \"Sample article: how to prepare\" 348x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [
+          "a._navLink_68hr3_72 \"Programs\" 384..508",
+          "a._primaryBtn_68hr3_192 \"New article\" 367..508"
+        ],
+        "emptyLinks": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "smallTargets": [
+          "a._rowLink_68hr3_710 \"Sample article: how to prepare\" 348x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": []
+      }
+    },
+    "/admin/journal/new": {
+      "390": {
+        "overflowX": 142,
+        "smallTargets": [
+          "a._back_68hr3_162 \"Journal\" 69x24"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [
+          "a._navLink_68hr3_72 \"Programs\" 384..508",
+          "input#_r_0_ \"\" 24..508",
+          "input#_r_1_ \"\" 84..495",
+          "textarea#_r_2_ \"\" 24..508",
+          "textarea#post-body._mdArea_68hr3_595 \"\" 25..507",
+          "button._primaryBtn_68hr3_192 \"Publish\" 49..483",
+          "button._ghostBtn_68hr3_193 \"Save draft\" 49..483",
+          "input#_r_3_ \"\" 49..483",
+          "input#_r_4_ \"\" 49..483",
+          "input#_r_5_ \"\" 49..483",
+          "textarea#_r_6_ \"\" 49..483"
+        ],
+        "emptyLinks": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "smallTargets": [
+          "a._back_68hr3_162 \"Journal\" 69x24"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": []
+      }
+    },
+    "/admin/programs": {
+      "390": {
+        "overflowX": 142,
+        "smallTargets": [
+          "a._rowLink_68hr3_710 \"Foundations\" 89x21",
+          "a._rowLink_68hr3_710 \"Hatha\" 43x21",
+          "a._rowLink_68hr3_710 \"Vinyasa Flow\" 91x21",
+          "a._rowLink_68hr3_710 \"Pranayama & Meditation\" 173x21",
+          "a._rowLink_68hr3_710 \"One-to-one sessions\" 151x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [
+          "a._navLink_68hr3_72 \"Programs\" 384..508",
+          "a._primaryBtn_68hr3_192 \"New program\" 353..508"
+        ],
+        "emptyLinks": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "smallTargets": [
+          "a._rowLink_68hr3_710 \"Foundations\" 89x21",
+          "a._rowLink_68hr3_710 \"Hatha\" 43x21",
+          "a._rowLink_68hr3_710 \"Vinyasa Flow\" 91x21",
+          "a._rowLink_68hr3_710 \"Pranayama & Meditation\" 173x21",
+          "a._rowLink_68hr3_710 \"One-to-one sessions\" 151x21"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": []
+      }
+    },
+    "/admin/programs/new": {
+      "390": {
+        "overflowX": 142,
+        "smallTargets": [
+          "a._back_68hr3_162 \"Programs\" 83x24",
+          "input \"\" 18x18"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [
+          "a._navLink_68hr3_72 \"Programs\" 384..508",
+          "input#_r_0_ \"\" 24..508",
+          "input#_r_1_ \"\" 121..495",
+          "textarea#_r_2_ \"\" 24..508",
+          "input#_r_3_ \"\" 24..508",
+          "input#_r_4_ \"\" 24..508",
+          "textarea#program-body._mdArea_68hr3_595 \"\" 25..507",
+          "textarea#_r_5_ \"\" 24..508",
+          "textarea#_r_6_ \"\" 24..508",
+          "textarea#_r_7_ \"\" 24..508",
+          "button._primaryBtn_68hr3_192 \"Publish\" 49..483",
+          "button._ghostBtn_68hr3_193 \"Save draft\" 49..483",
+          "input#_r_8_ \"\" 49..483",
+          "textarea#_r_9_ \"\" 49..483"
+        ],
+        "emptyLinks": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "smallTargets": [
+          "a._back_68hr3_162 \"Programs\" 83x24",
+          "input \"\" 18x18"
+        ],
+        "tinyText": [],
+        "blurryImages": [],
+        "offscreen": [],
+        "emptyLinks": []
+      }
+    }
+  }
+}

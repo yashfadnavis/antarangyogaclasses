@@ -21,3 +21,4 @@ docs/qa/round-*/
 client/dist-server/
 client/public/uploads/
 .vercel/
+docs/qa/police/*/*.png

@@ -93,6 +93,7 @@
   border-radius: 999px;
   font-size: 0.8125rem;
   color: var(--muted);
+  text-transform: capitalize;
 }
 
 @media (min-width: 1024px) {

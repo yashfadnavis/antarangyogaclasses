@@ -86,6 +86,8 @@ export default defineConfig(({ command, mode, isSsrBuild }) => {
     build: {
       target: 'es2020',
       cssCodeSplit: true,
+      // The client manifest tells the server renderer which CSS/JS each lazy page needs (no unstyled flash).
+      manifest: !isSsrBuild,
       outDir: isSsrBuild ? 'dist-server' : 'dist',
       emptyOutDir: true,
       rollupOptions: isSsrBuild

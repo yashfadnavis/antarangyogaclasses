@@ -117,7 +117,7 @@ export default function PostEditor() {
 
       <div className={styles.editorGrid}>
         <div className={styles.editorMain}>
-          <Field label="Title" error={errors.title} count={{ value: post.title.length, max: 100 }}>
+          <Field label="Title" required error={errors.title} count={{ value: post.title.length, max: 100 }}>
             <input value={post.title} maxLength={160} onChange={(e) => set('title', e.target.value)} required />
           </Field>
           <Field label="Page address" hint="Short, lowercase words. Changing it after publishing breaks old links." error={errors.slug} prefix="/blog/">

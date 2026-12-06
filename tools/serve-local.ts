@@ -4,6 +4,7 @@
  * Usage: npm run build && npm start   (PORT defaults to 4100; env from .env)
  */
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
+import { gzipSync } from 'node:zlib';
 import { readFile, stat } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
@@ -33,6 +34,18 @@ function toRegex(source: string) {
 }
 const rewrites = vercel.rewrites.map((r) => ({ ...r, ...toRegex(r.source) }));
 
+// Vercel compresses text responses; do the same so local Lighthouse numbers are representative.
+function send(res: ServerResponse, body: Buffer) {
+  const type = String(res.getHeader('Content-Type') ?? '');
+  if (body.length > 1024 && /text|javascript|json|xml|svg/.test(type) && /\bgzip\b/.test(String(res.req?.headers['accept-encoding'] ?? ''))) {
+    res.setHeader('Content-Encoding', 'gzip');
+    res.setHeader('Vary', 'Accept-Encoding');
+    res.removeHeader('Content-Length');
+    return res.end(gzipSync(body));
+  }
+  res.end(body);
+}
+
 async function serveStatic(pathname: string, res: ServerResponse): Promise<boolean> {
   const candidates = [pathname, `${pathname}.html`];
   for (const c of candidates) {
@@ -42,7 +55,7 @@ async function serveStatic(pathname: string, res: ServerResponse): Promise<boole
       if ((await stat(file)).isFile()) {
         res.setHeader('Content-Type', TYPES[path.extname(file)] ?? 'application/octet-stream');
         if (pathname.startsWith('/assets/')) res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
-        res.end(await readFile(file));
+        send(res, await readFile(file));
         return true;
       }
     } catch {
@@ -70,7 +83,7 @@ async function callFunction(fnPath: string, url: URL, req: IncomingMessage, res:
   response.headers.forEach((v, k) => res.setHeader(k, v));
   const cookies = response.headers.getSetCookie?.();
   if (cookies?.length) res.setHeader('set-cookie', cookies);
-  res.end(Buffer.from(await response.arrayBuffer()));
+  send(res, Buffer.from(await response.arrayBuffer()));
 }
 
 createServer(async (req, res) => {

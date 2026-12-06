@@ -12,12 +12,14 @@ const ROOT = process.cwd();
 let template: string | undefined;
 let render: Render | undefined;
 let scriptHashes: string[] = [];
+let routeAssets: Record<string, { css: string[]; js: string[] }> = {};
 
 async function load() {
   if (template && render) return;
   template = await readFile(path.join(ROOT, 'client', 'dist-server', 'template.html'), 'utf8');
   const mod = (await import(pathToFileURL(path.join(ROOT, 'client', 'dist-server', 'entry-server.js')).href)) as { render: Render };
   render = mod.render;
+  routeAssets = JSON.parse(await readFile(path.join(ROOT, 'client', 'dist-server', 'route-assets.json'), 'utf8').catch(() => '{}'));
   // CSP: allow exactly the inline scripts in the template (the motion flag), nothing else.
   scriptHashes = [...template.matchAll(/<script(?![^>]*\bsrc=)(?![^>]*type="application\/(?:ld\+)?json")[^>]*>([\s\S]*?)<\/script>/g)].map(
     (m) => `'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`,
@@ -44,6 +46,16 @@ function csp() {
 /** The home hero photo is the largest paint on '/', so fetch it early there (and only there). */
 const HERO_PRELOAD =
   '<link rel="preload" as="image" type="image/avif" imagesrcset="/images/hero-480.avif 480w, /images/hero-800.avif 800w" imagesizes="(min-width: 900px) 42vw, 92vw" fetchpriority="high" />\n    ';
+
+/** Stylesheets + modulepreloads for the lazy page that renders this path (home is in the entry bundle). */
+function pageAssets(pathname: string): string {
+  if (pathname === '/') return '';
+  const clean = pathname.replace(/\/+$/, '') || '/';
+  const parent = clean.slice(0, clean.lastIndexOf('/')) + '/*';
+  const a = routeAssets[clean] ?? (clean.split('/').length === 3 ? routeAssets[parent] : undefined) ?? routeAssets['*'];
+  if (!a) return '';
+  return [...a.css.map((h) => `<link rel="stylesheet" crossorigin href="${h}" />`), ...a.js.map((h) => `<link rel="modulepreload" crossorigin href="${h}" />`)].join('\n    ') + '\n    ';
+}
 
 const safeJson = (data: unknown) => JSON.stringify(data).replace(/</g, '\\u003c').replace(/\u2028|\u2029/g, '');
 
@@ -91,7 +103,7 @@ export const GET = handle(async (req) => {
   const html = template!
     .replace(/<title>[\s\S]*?<\/title>\s*/, '')
     .replace(/<meta name="description"[^>]*>\s*/, '')
-    .replace('<!--app-head-->', (pathname === '/' ? HERO_PRELOAD : '') + result.head)
+    .replace('<!--app-head-->', (pathname === '/' ? HERO_PRELOAD : '') + pageAssets(pathname) + result.head)
     .replace('<div id="root"></div>', `<div id="root">${result.html}</div>\n    <script type="application/json" id="antarang-data">${safeJson(data)}</script>`);
 
   const cache = result.status === 200 ? 'public, max-age=0, s-maxage=60, stale-while-revalidate=86400' : 'public, max-age=0, s-maxage=30';

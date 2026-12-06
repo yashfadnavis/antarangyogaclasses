@@ -75,6 +75,7 @@
 .crumbs ol {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.25rem 0.6rem;
   font-size: var(--fs-label);
   color: var(--muted);
@@ -91,6 +92,8 @@
 }
 
 .crumbs a {
+  display: inline-block;
+  padding-block: 0.4rem;
   color: inherit;
 }
 
@@ -113,5 +116,14 @@
   from {
     opacity: 0.001;
     translate: 0 12px;
+  }
+}
+
+@media (max-width: 599px) {
+  .spiral {
+    width: 15rem;
+    right: -7rem;
+    top: -4rem;
+    opacity: 0.18;
   }
 }

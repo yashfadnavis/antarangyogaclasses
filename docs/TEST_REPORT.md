@@ -1,5 +1,7 @@
 # Test Report
 
+> **Superseded for the current architecture.** The site now runs on Vercel Functions + Turso/libSQL (no Express/MongoDB). Current results (2026-12-06, branch `feat/cms`): API tests 38/38, client tests 20/20, e2e 76/76 (incl. axe and admin publishing), `npm audit` 0 vulnerabilities, Lighthouse mobile A11y/BP/SEO 100, Performance 75–82 mobile / 99 desktop. Full inspection and verdict: [FRONTEND_POLICE.md](FRONTEND_POLICE.md). The sections below are the historical record of the pre-CMS build.
+
 **Date:** 2026-12-06 · **Branch:** `feat/website` · **Environment:** Windows 11, Node 24.19, MongoDB 6.0 (local), Chromium (Playwright 1.65.2), Lighthouse 13.
 Every result below was produced by a command that was actually run. Nothing is estimated or assumed.
 

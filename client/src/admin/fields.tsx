@@ -7,19 +7,23 @@ import styles from './admin.module.css';
  * Label + control + hint/counter/error. The label holds only the label text; hint, counter and error are linked to the
  * control with aria-describedby, so screen readers announce "Title, edit text" and then the guidance.
  */
-export function Field({ label, hint, error, children, count, prefix }: { label: string; hint?: string; error?: string; children: ReactNode; count?: { value: number; max: number }; prefix?: string }) {
+export function Field({ label, hint, error, children, count, prefix, required }: { label: string; hint?: string; error?: string; children: ReactNode; count?: { value: number; max: number }; prefix?: string; required?: boolean }) {
   const id = useId();
   const describedBy = [hint && `${id}-hint`, count && `${id}-count`, error && `${id}-err`].filter(Boolean).join(' ') || undefined;
   const control = isValidElement(children)
-    ? cloneElement(children as ReactElement<Record<string, unknown>>, { id, 'aria-describedby': describedBy, 'aria-invalid': error ? true : undefined })
+    ? cloneElement(children as ReactElement<Record<string, unknown>>, { id, 'aria-describedby': describedBy, 'aria-invalid': error ? true : undefined, 'aria-required': required || undefined })
     : children;
   return (
     <div className={styles.field} data-invalid={Boolean(error) || undefined}>
       <span className={styles.labelRow}>
-        <label htmlFor={id}>{label}</label>
+        <label htmlFor={id}>
+          {label}
+          {required ? <RequiredMark /> : null}
+        </label>
         {count ? (
           <small id={`${id}-count`} className={styles.counter} data-over={count.value > count.max || undefined}>
-            {count.value} of {count.max} characters
+            {count.value}/{count.max}
+            <span className="visually-hidden"> characters used</span>
           </small>
         ) : null}
       </span>
@@ -128,5 +132,15 @@ export function SeoPanel({
         <textarea rows={3} value={description} maxLength={170} onChange={(e) => onDescription(e.target.value)} />
       </Field>
     </section>
+  );
+}
+
+/** Visible asterisk; screen readers hear "required" instead. */
+export function RequiredMark() {
+  return (
+    <>
+      <span aria-hidden="true" className={styles.req}> *</span>
+      <span className="visually-hidden"> (required)</span>
+    </>
   );
 }

@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { api, ApiError } from './api';
 import MarkdownEditor from './MarkdownEditor';
-import { Field, ImageField, LinesField, SeoPanel } from './fields';
+import { Field, ImageField, LinesField, RequiredMark, SeoPanel } from './fields';
 import styles from './admin.module.css';
 
 type Program = {
@@ -122,23 +122,28 @@ export default function ProgramEditor() {
 
       <div className={styles.editorGrid}>
         <div className={styles.editorMain}>
-          <Field label="Program name" error={errors.name}>
+          <p className={styles.muted}>Fields marked <span aria-hidden="true">*</span><span className="visually-hidden">as required</span> are required to publish.</p>
+          <Field label="Program name" error={errors.name} required>
             <input value={p.name} maxLength={120} onChange={(e) => set('name', e.target.value)} />
           </Field>
           <Field label="Page address" hint="Changing it after publishing breaks old links." error={errors.slug} prefix="/programs/">
             <input value={p.slug} onChange={(e) => { setSlugTouched(true); set('slug', toSlug(e.target.value)); }} />
           </Field>
-          <Field label="One-sentence summary" hint="Shown in program lists and on the page under the title." error={errors.summary} count={{ value: p.summary.length, max: 200 }}>
+          <Field required label="One-sentence summary" hint="Shown in program lists and on the page under the title." error={errors.summary} count={{ value: p.summary.length, max: 200 }}>
             <textarea rows={2} maxLength={300} value={p.summary} onChange={(e) => set('summary', e.target.value)} />
           </Field>
 
           <fieldset className={styles.fieldset} data-invalid={Boolean(errors.levels) || undefined}>
-            <legend>Suitable for</legend>
+            <legend>
+              Suitable for <RequiredMark />
+            </legend>
             <div className={styles.checks}>{checks('levels', LEVELS)}</div>
             {errors.levels ? <small className={styles.error}>{errors.levels}</small> : null}
           </fieldset>
           <fieldset className={styles.fieldset} data-invalid={Boolean(errors.formats) || undefined}>
-            <legend>Where it runs</legend>
+            <legend>
+              Where it runs <RequiredMark />
+            </legend>
             <div className={styles.checks}>{checks('formats', FORMATS)}</div>
             {p.formats.includes('online') ? <div className={styles.checks}>{checks('onlineFormats', ONLINE)}</div> : null}
             {errors.formats ? <small className={styles.error}>{errors.formats}</small> : null}

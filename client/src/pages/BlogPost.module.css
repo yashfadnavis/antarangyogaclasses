@@ -22,6 +22,8 @@
 }
 
 .crumbs a {
+  display: inline-block;
+  padding-block: 0.4rem;
   font-size: var(--fs-small);
   color: var(--muted);
   text-underline-offset: 0.25em;

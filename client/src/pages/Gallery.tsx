@@ -68,7 +68,7 @@ export default function Gallery() {
               return (
                 <li key={g.id} className={styles[g.layout ?? 'square']} data-reveal="image">
                   <button type="button" className={styles.thumb} onClick={(e) => open(i, e.currentTarget)}>
-                    <Picture slot={g.image.slot} fill sizes="(min-width: 1024px) 30vw, 50vw" />
+                    <Picture slot={g.image.slot} fill sizes={g.layout === 'wide' ? '(min-width: 900px) 50vw, 100vw' : '(min-width: 900px) 25vw, 50vw'} />
                     <span className="visually-hidden">Open larger: {img.alt}</span>
                   </button>
                 </li>

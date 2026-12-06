@@ -134,3 +134,21 @@
     padding-top: clamp(4rem, 8vw, 8rem);
   }
 }
+
+/* Tablet: each half becomes a two-column composition instead of a stretched single column. */
+@media (min-width: 600px) and (max-width: 899px) {
+  .studio {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-6);
+  }
+  .online {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: center;
+    gap: var(--space-6);
+  }
+  .screen {
+    width: 100%;
+    max-width: 16rem;
+  }
+}
