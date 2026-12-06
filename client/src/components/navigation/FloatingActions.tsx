@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { MessageCircle, Phone, CalendarCheck } from 'lucide-react';
+import { Phone, CalendarCheck } from 'lucide-react';
+import WhatsAppIcon from '../brand/WhatsAppIcon';
 import { Link } from 'react-router-dom';
 import { contact, hasWhatsApp, telHref, whatsAppHref } from '../../lib/contact';
 import { enquiryPath } from '../../lib/routes';
@@ -28,7 +29,7 @@ export default function FloatingActions() {
         </Link>
         {hasWhatsApp && wa ? (
           <a href={wa} target="_blank" rel="noopener noreferrer" className={styles.barBtn} tabIndex={show ? 0 : -1}>
-            <MessageCircle aria-hidden="true" size={18} strokeWidth={1.6} />
+            <WhatsAppIcon size={18} />
             WhatsApp
           </a>
         ) : contact.phone ? (
@@ -45,7 +46,7 @@ export default function FloatingActions() {
 
       {hasWhatsApp && wa ? (
         <a href={wa} target="_blank" rel="noopener noreferrer" className={styles.float} data-visible={pastHero || undefined}>
-          <MessageCircle aria-hidden="true" size={24} strokeWidth={1.6} />
+          <WhatsAppIcon size={28} />
           <span className="visually-hidden">Message us on WhatsApp (opens in a new tab)</span>
         </a>
       ) : null}

@@ -58,8 +58,9 @@
     width: 3.75rem;
     height: 3.75rem;
     border-radius: 50%;
-    background: var(--teal);
-    color: var(--ivory);
+    /* WhatsApp-recognisable green, darkened to keep 3:1 contrast with the white glyph and the page. */
+    background: #1a9e4b;
+    color: #fff;
     box-shadow: var(--shadow-float);
     opacity: 0;
     transform: translateY(1rem) scale(0.9);
@@ -77,6 +78,11 @@
   }
 
   .float:hover {
-    background: var(--teal-ink);
+    background: #168f44;
+  }
+
+  .float:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 3px;
   }
 }

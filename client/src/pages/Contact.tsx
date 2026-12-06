@@ -1,5 +1,6 @@
 import { useRef } from 'react';
-import { Mail, MapPin, MessageCircle, Phone, Clock } from 'lucide-react';
+import { Mail, MapPin, Phone, Clock } from 'lucide-react';
+import WhatsAppIcon from '../components/brand/WhatsAppIcon';
 import PageHeader from '../components/common/PageHeader';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import { useScrollReveal } from '../components/motion/useScrollReveal';
@@ -47,7 +48,7 @@ export default function Contact() {
             <ul role="list" className={styles.channels}>
               {hasWhatsApp && wa ? (
                 <li>
-                  <MessageCircle aria-hidden="true" />
+                  <WhatsAppIcon />
                   <div>
                     <p className={styles.k}>WhatsApp</p>
                     <a href={wa} target="_blank" rel="noopener noreferrer">

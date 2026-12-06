@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Phone, MessageCircle, Mail, Download } from 'lucide-react';
+import { Phone, Mail, Download } from 'lucide-react';
+import WhatsAppIcon from '../components/brand/WhatsAppIcon';
 import { api, ApiError } from './api';
 import styles from './admin.module.css';
 
@@ -135,7 +136,7 @@ export default function Enquiries() {
                 <div className={styles.leadBody}>
                   <div className={styles.contactRow}>
                     <a href={`tel:${e.phone}`} className={styles.ghostBtn}><Phone aria-hidden="true" /> {e.phone}</a>
-                    <a href={wa} target="_blank" rel="noopener noreferrer" className={styles.ghostBtn}><MessageCircle aria-hidden="true" /> WhatsApp</a>
+                    <a href={wa} target="_blank" rel="noopener noreferrer" className={styles.ghostBtn}><WhatsAppIcon size={16} /> WhatsApp</a>
                     {e.email ? <a href={`mailto:${e.email}`} className={styles.ghostBtn}><Mail aria-hidden="true" /> {e.email}</a> : null}
                   </div>
                   <dl className={styles.facts}>
