@@ -5,6 +5,9 @@ import Home from '../pages/Home';
 import RouteError from '../pages/RouteError';
 
 const OurStory = lazy(() => import('../pages/OurStory'));
+const Services = lazy(() => import('../pages/Services'));
+const Locations = lazy(() => import('../pages/Locations'));
+const TestimonialsPage = lazy(() => import('../pages/TestimonialsPage'));
 const Programs = lazy(() => import('../pages/Programs'));
 const ProgramDetail = lazy(() => import('../pages/ProgramDetail'));
 const Studio = lazy(() => import('../pages/Studio'));
@@ -27,6 +30,9 @@ export const routes: RouteObject[] = [
     errorElement: <RouteError />,
     children: [
       { path: '/', element: <Home /> },
+      { path: '/services', element: <Services /> },
+      { path: '/locations', element: <Locations /> },
+      { path: '/testimonials', element: <TestimonialsPage /> },
       { path: '/our-story', element: <OurStory /> },
       { path: '/programs', element: <Programs /> },
       { path: '/programs/:slug', element: <ProgramDetail /> },

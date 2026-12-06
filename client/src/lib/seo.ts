@@ -23,7 +23,7 @@ export const HeadContext = createContext<HeadCollector | null>(null);
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
 export function fullTitle(seo: Seo) {
-  return seo.path === '/' ? `${SITE_NAME} | Yoga in the studio and online` : `${seo.title} | ${SITE_NAME}`;
+  return `${seo.title} | ${SITE_NAME}`;
 }
 
 function absolute(url: string, base: string) {
@@ -138,6 +138,10 @@ export function organizationJsonLd(base = SITE_URL): Record<string, unknown> {
       postalCode: address.postalCode,
       addressCountry: address.country,
     };
+    const map = factValue(business.mapLink);
+    if (map) out.hasMap = map;
+    const area = factValue(business.serviceArea);
+    if (area) out.areaServed = area;
     const hours = factValue(business.openingHours);
     if (hours) out.openingHours = hours;
   }

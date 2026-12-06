@@ -7,7 +7,7 @@ import { business, faq, isConfirmed, type Fact, type FaqItem } from '../content'
 import { useSeo } from '../lib/seo';
 import styles from './Faq.module.css';
 
-const GROUPS: FaqItem['group'][] = ['Getting started', 'Online', 'Studio', 'Booking & policies'];
+const GROUPS: FaqItem['group'][] = ['Classes in Bhopal', 'Getting started', 'Online', 'Studio', 'Booking & policies'];
 
 /** True when an answer relies on business facts the owner hasn't confirmed yet. */
 const needsConfirmation = (f: FaqItem) => Boolean(f.dependsOn?.some((k) => !isConfirmed(business[k] as Fact<unknown>)));

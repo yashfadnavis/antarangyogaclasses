@@ -1,0 +1,37 @@
+.wrap {
+  background: var(--surface-brand-strong);
+  color: var(--on-brand);
+  padding-block: clamp(2rem, 1.5rem + 2vw, 3rem);
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5) var(--space-7);
+}
+
+.copy {
+  display: grid;
+  gap: var(--space-2);
+  max-width: 40rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-medium);
+  line-height: 1.15;
+}
+
+.text {
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}

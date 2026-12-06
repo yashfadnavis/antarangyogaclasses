@@ -36,15 +36,15 @@
 
 .num {
   font-family: var(--font-display);
-  font-size: 1.125rem;
+  font-size: var(--fs-md);
   color: var(--terracotta-ink);
   font-variant-numeric: lining-nums;
 }
 
 .title {
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.375rem);
-  font-weight: 400;
+  font-size: var(--fs-h3-lg);
+  font-weight: var(--fw-regular);
   line-height: 1.1;
 }
 
@@ -59,7 +59,7 @@
   margin-top: var(--space-2);
   padding-block: 0.4rem;
   color: var(--teal-ink);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   font-size: var(--fs-small);
   text-underline-offset: 0.3em;
 }

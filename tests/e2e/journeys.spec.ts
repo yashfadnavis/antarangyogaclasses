@@ -47,14 +47,13 @@ test.describe('user journeys', () => {
     await expectSuccess(page);
   });
 
-  test('beginner: pathways → filtered programs → trial request', async ({ page }) => {
+  test('back pain: home service card → service details → prefilled enquiry', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('link', { name: /Classes for this stage: Starting out/ }).click();
-    await expect(page).toHaveURL(/\/programs\?level=beginner/);
-    await expect(page.getByRole('button', { name: 'Beginner' })).toHaveAttribute('aria-pressed', 'true');
-    const rows = page.locator('article');
-    await expect(rows.first()).toBeVisible();
-    for (const text of await rows.allTextContents()) expect(text).toContain('Beginner');
+    await page.locator('#services').getByRole('link', { name: 'Explore service' }).first().click();
+    await expect(page).toHaveURL(/\/services#yoga-for-back-pain/);
+    await expect(page.getByRole('heading', { level: 2, name: 'Yoga for Back Pain' })).toBeVisible();
+    await page.getByRole('link', { name: 'Enquire about Yoga for Back Pain' }).click();
+    await expect(page).toHaveURL(/\/contact\?.*program=Yoga/);
   });
 
   test('experienced practitioner: programs → level filter → schedule', async ({ page }) => {
@@ -62,7 +61,7 @@ test.describe('user journeys', () => {
     await page.getByRole('button', { name: 'Experienced' }).click();
     await expect(page).toHaveURL(/level=experienced/);
     await expect(page.getByText(/match your choices/)).toBeVisible();
-    await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Schedule & Pricing' }).click();
+    await page.getByRole('contentinfo').getByRole('link', { name: 'Schedule & Pricing' }).click();
     await expect(page.getByRole('heading', { level: 1, name: /Schedule/ })).toBeVisible();
     // Production has no sample timetable: the honest pending state must be shown instead of invented times.
     await expect(page.getByText(/timetable is being finalised/i)).toBeVisible();

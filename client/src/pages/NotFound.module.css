@@ -2,7 +2,7 @@
   min-height: 100svh;
   display: grid;
   align-items: center;
-  padding-block: calc(var(--header-h) + 3rem) 4rem;
+  padding-block: calc(var(--header-offset) + 3rem) 4rem;
 }
 
 .inner {
@@ -13,7 +13,7 @@
 
 .mark {
   width: 5rem;
-  color: var(--terracotta-glow);
+  color: var(--on-brand-accent);
 }
 
 .title {
@@ -35,5 +35,5 @@
 .links a {
   display: inline-block;
   padding-block: 0.4rem;
-  color: var(--ivory);
+  color: var(--on-brand);
 }

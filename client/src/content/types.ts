@@ -98,6 +98,16 @@ export type Testimonial = Publishable & {
   quote: string;
   name: string;
   context?: string;
+  /** Star rating from the review source (1-5). */
+  rating?: number;
+  /** Date as shown on Google, e.g. "25 Jun 2024". */
+  date?: string;
+  /** Language of the quote when not English (e.g. "hi"), for screen readers. */
+  lang?: string;
+  /** Where in Bhopal the reviewer is from, shown under the name. */
+  area?: string;
+  /** 'google' shows the Google mark: use only for reviews copied from our Google Business Profile. */
+  source?: 'google';
   permissionConfirmed: boolean;
 };
 
@@ -108,7 +118,9 @@ export type FaqItem = {
   answer: string;
   /** Business facts the full answer depends on; if pending, the UI adds a "we'll confirm" note. */
   dependsOn?: (keyof import('./business').Business)[];
-  group: 'Getting started' | 'Studio' | 'Online' | 'Booking & policies';
+  group: 'Classes in Bhopal' | 'Getting started' | 'Studio' | 'Online' | 'Booking & policies';
+  /** Show in the home page FAQ. */
+  home?: boolean;
 };
 
 export type GalleryItem = { id: string; image: ImageRef; caption?: string; layout?: 'tall' | 'wide' | 'square' };

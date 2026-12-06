@@ -57,7 +57,7 @@
 /* Online: cool, clear, ellipse "screen", offset lower. */
 .online {
   background: var(--deep);
-  color: var(--ivory);
+  color: var(--on-brand);
   padding: clamp(3rem, 2rem + 4vw, 6rem) var(--gutter);
   display: grid;
   gap: var(--space-7);
@@ -91,7 +91,7 @@
 
 .formatName {
   font-family: var(--font-display);
-  font-size: 1.5rem;
+  font-size: var(--fs-2xl);
   line-height: 1.2;
 }
 

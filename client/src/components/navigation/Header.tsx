@@ -6,6 +6,7 @@ import { NAV, enquiryPath } from '../../lib/routes';
 import { useScrollState } from '../../hooks/useScrollState';
 import { useChrome } from '../../app/chrome';
 import MobileMenu from './MobileMenu';
+import TopBar from './TopBar';
 import styles from './Header.module.css';
 
 export default function Header() {
@@ -21,6 +22,8 @@ export default function Header() {
   const onDark = !solid && (tone === 'dark' || open);
 
   return (
+    <>
+    <TopBar />
     <header
       className={styles.header}
       data-solid={solid || undefined}
@@ -66,5 +69,6 @@ export default function Header() {
       </div>
       <MobileMenu open={open} onClose={() => setOpen(false)} returnFocusTo={toggleRef} />
     </header>
+    </>
   );
 }

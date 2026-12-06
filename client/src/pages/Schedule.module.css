@@ -8,7 +8,7 @@
 }
 
 .h2 {
-  color: var(--teal);
+  color: var(--brand-ink);
   margin-bottom: var(--space-5);
 }
 
@@ -18,8 +18,8 @@
 
 .h3 {
   font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 400;
+  font-size: var(--fs-4xl);
+  font-weight: var(--fw-regular);
   margin-bottom: var(--space-3);
 }
 
@@ -32,20 +32,20 @@
   display: inline-flex;
   padding: 0.25rem;
   border: 1px solid var(--line-strong);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
 }
 
 .toggle button {
   min-height: 2.5rem;
   padding: 0 1rem;
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   font-size: var(--fs-small);
-  font-weight: 500;
+  font-weight: var(--fw-medium);
 }
 
 .toggle button[aria-pressed='true'] {
-  background: var(--teal);
-  color: var(--ivory);
+  background: var(--button-bg);
+  color: var(--on-brand);
 }
 
 .legend {

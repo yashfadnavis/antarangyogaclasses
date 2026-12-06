@@ -47,7 +47,10 @@ export function robotsTxt(base: string) {
 export async function llmsTxt(base: string) {
   const { programs, posts } = await indexableUrls();
   const pageNames: Record<string, string> = {
-    '/': 'Home: yoga for every stage of practice, in the studio and online',
+    '/': 'Home: top rated yoga classes in Bhopal, for all age groups',
+    '/services': 'Services: yoga for back pain, diabetes, weight loss, stress, kids, and a personal yoga trainer at home',
+    '/locations': 'Locations: studio address in Gautam Nagar, Bhopal, map and directions',
+    '/testimonials': 'Testimonials: reviews from students in Bhopal',
     '/our-story': 'Our story and teaching approach',
     '/programs': 'All yoga programs, with level, length and studio/online availability',
     '/studio': 'Practising in the studio, first visit, how to find us',
@@ -61,7 +64,7 @@ export async function llmsTxt(base: string) {
   const out = [
     '# Antarang Yoga Classes',
     '',
-    '> Yoga classes for complete beginners to experienced practitioners, taught in a physical studio and online (live group classes, live one-to-one sessions, and recorded classes).',
+    '> Yoga classes in Bhopal for all age groups: group classes at the Gautam Nagar studio, a personal yoga trainer at home, and online classes (live group, live one-to-one, recorded).',
     '',
     '## Pages',
     ...Object.entries(pageNames).map(([p, d]) => `- [${d.split(':')[0]}](${base}${p}): ${d}`),

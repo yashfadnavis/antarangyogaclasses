@@ -12,7 +12,7 @@
   right: -12rem;
   top: -10rem;
   width: 40rem;
-  color: var(--terracotta-glow);
+  color: var(--on-brand-accent);
   opacity: 0.18;
   pointer-events: none;
 }
@@ -44,7 +44,7 @@
 
 .logoLink {
   display: inline-block;
-  color: var(--ivory);
+  color: var(--on-brand);
 }
 
 .logo {
@@ -60,10 +60,10 @@
 
 .heading {
   font-family: var(--font-display);
-  font-size: 1.5rem;
-  font-weight: 400;
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-regular);
   margin-bottom: var(--space-4);
-  color: var(--ivory);
+  color: var(--on-brand);
 }
 
 .col ul {
@@ -81,7 +81,7 @@
 
 @media (hover: hover) {
   .col a:hover {
-    color: var(--ivory);
+    color: var(--on-brand);
     text-decoration: underline;
   }
 }
@@ -92,7 +92,7 @@
 }
 
 .muted a {
-  color: var(--ivory) !important;
+  color: var(--on-brand) !important;
   text-decoration: underline !important;
 }
 
@@ -119,7 +119,7 @@
   padding-top: var(--space-5);
   border-top: 1px solid var(--line-on-dark);
   color: var(--mist);
-  font-size: 0.875rem;
+  font-size: var(--fs-xs);
 }
 
 .legal ul {

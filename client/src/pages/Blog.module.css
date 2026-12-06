@@ -9,16 +9,16 @@
   min-height: 2.75rem;
   padding: 0 1.1rem;
   border: 1px solid var(--line-strong);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   font-size: var(--fs-small);
-  font-weight: 500;
+  font-weight: var(--fw-medium);
   text-transform: capitalize;
 }
 
 .filters button[aria-pressed='true'] {
-  background: var(--teal);
-  border-color: var(--teal);
-  color: var(--ivory);
+  background: var(--button-bg);
+  border-color: var(--brand-ink);
+  color: var(--on-brand);
 }
 
 .grid {

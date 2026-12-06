@@ -24,8 +24,8 @@ test('mobile menu navigates and closes @mobile', async ({ page }) => {
 });
 
 test('desktop nav marks the active page and skip link works', async ({ page }) => {
-  await page.goto('/studio');
-  await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Studio' })).toHaveClass(/active/);
+  await page.goto('/locations');
+  await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Locations' })).toHaveClass(/active/);
   await page.keyboard.press('Tab');
   const skip = page.getByRole('link', { name: 'Skip to content' });
   await expect(skip).toBeFocused();

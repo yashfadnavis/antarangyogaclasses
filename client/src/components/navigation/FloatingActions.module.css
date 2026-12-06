@@ -26,17 +26,17 @@
   gap: 0.5rem;
   min-height: 3rem;
   border-radius: 6px;
-  color: var(--ivory);
-  font-size: 0.9375rem;
-  font-weight: 600;
+  color: var(--on-brand);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
   text-decoration: none;
   border: 1px solid var(--line-on-dark);
 }
 
 .primary {
   background: var(--ivory);
-  color: var(--deep);
-  border-color: var(--ivory);
+  color: var(--brand-ink);
+  border-color: var(--on-brand);
 }
 
 .float {
@@ -59,8 +59,8 @@
     height: 3.75rem;
     border-radius: 50%;
     /* WhatsApp-recognisable green, darkened to keep 3:1 contrast with the white glyph and the page. */
-    background: #1a9e4b;
-    color: #fff;
+    background: var(--whatsapp);
+    color: var(--pure);
     box-shadow: var(--shadow-float);
     opacity: 0;
     transform: translateY(1rem) scale(0.9);
@@ -78,11 +78,11 @@
   }
 
   .float:hover {
-    background: #168f44;
+    background: var(--whatsapp-hover);
   }
 
   .float:focus-visible {
-    outline: 2px solid var(--teal);
+    outline: 2px solid var(--focus);
     outline-offset: 3px;
   }
 }

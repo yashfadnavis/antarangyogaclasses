@@ -39,12 +39,29 @@ export const business: Business = {
   shortName: { status: 'confirmed', value: 'Antarang' },
   nameMeaning: pending('Owner to confirm the intended meaning before it is published.'),
   description: pending(),
-  phone: pending(),
-  whatsapp: pending(),
+  phone: { status: 'confirmed', value: '+91 97534 29675' },
+  // Same number as the phone (owner shared one number for the site, 2026-12-06).
+  whatsapp: { status: 'confirmed', value: '+91 97534 29675' },
   email: pending(),
-  address: pending(),
-  mapEmbedUrl: pending(),
-  mapLink: pending(),
+  address: {
+    status: 'confirmed',
+    value: {
+      line1: 'Ramayan Complex, 18 JR MIG',
+      line2: 'Gautam Nagar, Govindpura',
+      city: 'Bhopal',
+      region: 'Madhya Pradesh',
+      postalCode: '462023',
+      country: 'IN',
+    },
+  },
+  mapEmbedUrl: {
+    status: 'confirmed',
+    value: 'https://www.google.com/maps?output=embed&q=' + encodeURIComponent('Ramayan Complex, 18 JR MIG, Gautam Nagar, Govindpura, Bhopal 462023'),
+  },
+  mapLink: {
+    status: 'confirmed',
+    value: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Antarang Yoga Classes, Ramayan Complex, 18 JR MIG, Gautam Nagar, Govindpura, Bhopal 462023'),
+  },
   directions: pending(),
   openingHours: pending(),
   instagram: pending(),
@@ -56,7 +73,7 @@ export const business: Business = {
   trialOffer: pending(),
   cancellationPolicy: pending(),
   studioFacilities: pending(),
-  serviceArea: pending(),
+  serviceArea: { status: 'confirmed', value: 'Bhopal' },
   siteUrl: pending(),
 };
 

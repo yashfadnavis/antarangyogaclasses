@@ -21,7 +21,7 @@
 
 .surface-deep {
   background: var(--deep);
-  color: var(--ivory);
+  color: var(--on-brand);
 }
 
 /* Fine grain for studio (sand) surfaces */

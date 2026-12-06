@@ -40,10 +40,10 @@
 
 .pTitle {
   font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 400;
+  font-size: var(--fs-4xl);
+  font-weight: var(--fw-regular);
   line-height: 1.15;
-  color: var(--teal);
+  color: var(--brand-ink);
 }
 
 .pText {
@@ -57,7 +57,7 @@
   }
   .lead {
     position: sticky;
-    top: calc(var(--header-h) + 2rem);
+    top: calc(var(--header-offset) + 2rem);
     align-self: start;
   }
   .side {

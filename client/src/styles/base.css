@@ -11,7 +11,7 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-  scroll-padding-top: calc(var(--header-h) + 1rem);
+  scroll-padding-top: calc(var(--header-offset) + 1rem);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -82,18 +82,18 @@ ol[role='list'] {
 
 ::selection {
   background: var(--teal);
-  color: var(--ivory);
+  color: var(--on-brand);
 }
 
 :focus-visible {
-  outline: 2px solid var(--teal);
+  outline: 2px solid var(--focus);
   outline-offset: 3px;
   border-radius: var(--radius-s);
 }
 
 .on-dark :focus-visible,
 :where([data-surface='dark']) :focus-visible {
-  outline-color: var(--terracotta-glow);
+  outline-color: var(--focus-on-brand);
 }
 
 .skip-link {
@@ -103,8 +103,8 @@ ol[role='list'] {
   z-index: calc(var(--z-dialog) + 1);
   padding: 0.75rem 1.25rem;
   background: var(--deep);
-  color: var(--ivory);
-  font-weight: 600;
+  color: var(--on-brand);
+  font-weight: var(--fw-semibold);
   transform: translateY(-200%);
   transition: transform var(--dur-micro) var(--ease-out);
 }

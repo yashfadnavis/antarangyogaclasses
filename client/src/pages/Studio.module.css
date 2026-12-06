@@ -12,7 +12,7 @@
 }
 
 .h2 {
-  color: var(--teal);
+  color: var(--brand-ink);
   margin-bottom: var(--space-6);
 }
 
@@ -26,7 +26,7 @@
 }
 
 .visitGrid h2 {
-  color: var(--teal);
+  color: var(--brand-ink);
   margin-bottom: var(--space-4);
 }
 
@@ -52,15 +52,15 @@
 
 .stepNum {
   font-family: var(--font-display);
-  font-size: 2rem;
+  font-size: var(--fs-5xl);
   line-height: 1;
   color: var(--terracotta-ink);
 }
 
 .stepTitle {
   font-family: var(--font-display);
-  font-size: 1.625rem;
-  font-weight: 400;
+  font-size: var(--fs-3xl);
+  font-weight: var(--fw-regular);
   line-height: 1.2;
   margin-bottom: 0.25rem;
 }

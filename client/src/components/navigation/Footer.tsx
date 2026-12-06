@@ -1,3 +1,4 @@
+import NapAddressLines from '../common/NapAddress';
 import { Link } from 'react-router-dom';
 import Logo from '../brand/Logo';
 import SpiralLine from '../brand/SpiralLine';
@@ -26,7 +27,7 @@ export default function Footer() {
             <Logo variant="full" className={styles.logo} />
           </Link>
           <p className={styles.blurb}>
-            Yoga for every stage of practice, in the studio and online. Live classes, one-to-one guidance and recorded sessions, taught with
+            Yoga classes in Bhopal for every age group: group classes in Gautam Nagar, a personal yoga trainer at home, and online classes, taught with
             care.
           </p>
         </div>
@@ -67,10 +68,7 @@ export default function Footer() {
           <address className={styles.address}>
             {address ? (
               <p>
-                {address.line1}
-                {address.line2 ? <><br />{address.line2}</> : null}
-                <br />
-                {address.city}, {address.region} {address.postalCode}
+                <NapAddressLines withName />
               </p>
             ) : (
               <p className={styles.muted}>Studio address to be announced.</p>

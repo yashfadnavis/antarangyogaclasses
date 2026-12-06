@@ -196,5 +196,59 @@
     "license": "cc0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceUrl": "https://stocksnap.io/photo/people-woman-VGXL0IV43X"
+  },
+  "service-back-pain": {
+    "src": "/images/service-back-pain",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Free woman doing yoga pose, via rawpixel (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.rawpixel.com/image/5928379/photo-image-public-domain-pink-black"
+  },
+  "service-diabetes": {
+    "src": "/images/service-diabetes",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Fitness programming Greenville Aquatics &, via rawpixel (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.rawpixel.com/image/9658113/image-person-woman-public-domain"
+  },
+  "service-home-trainer": {
+    "src": "/images/service-home-trainer",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Mom Yoga by Yoga Mom, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/mom-yoga-JY6NBVDAT9"
+  },
+  "service-weight-loss": {
+    "src": "/images/service-weight-loss",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Fitness programming Greenville Aquatics &, via rawpixel (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.rawpixel.com/image/9657956/image-people-woman-public-domain"
+  },
+  "service-kids": {
+    "src": "/images/service-kids",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Yoga Mom by Yoga Mom, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/yoga-mom-SWCXGJMJ59"
+  },
+  "service-stress": {
+    "src": "/images/service-stress",
+    "maxWidth": 800,
+    "owned": false,
+    "credit": "Young Woman by Altered Reality, via stocksnap (CC0)",
+    "license": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://stocksnap.io/photo/young-woman-YRE7TNGEOW"
   }
 }

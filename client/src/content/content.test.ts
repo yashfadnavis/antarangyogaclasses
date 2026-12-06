@@ -20,8 +20,9 @@ describe('content integrity', () => {
   });
 
   it('keeps unconfirmed business facts pending', () => {
-    expect(isConfirmed(business.address)).toBe(false);
-    expect(isConfirmed(business.phone)).toBe(false);
+    expect(isConfirmed(business.trialOffer)).toBe(false);
+    expect(isConfirmed(business.openingHours)).toBe(false);
+    expect(isConfirmed(business.phone)).toBe(true);
     expect(isConfirmed(business.name)).toBe(true);
   });
 

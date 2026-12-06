@@ -1,7 +1,7 @@
 .btn {
-  --bg: var(--teal);
-  --fg: var(--ivory);
-  --bd: var(--teal);
+  --bg: var(--button-bg);
+  --fg: var(--button-fg);
+  --bd: var(--button-bg);
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -14,8 +14,8 @@
   background: var(--bg);
   color: var(--fg);
   font-family: var(--font-text);
-  font-size: 0.9375rem;
-  font-weight: 600;
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
   letter-spacing: 0.01em;
   line-height: 1.1;
   text-decoration: none;
@@ -35,7 +35,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: var(--fill, var(--teal-ink));
+  background: var(--fill, var(--button-bg-hover));
   transform: translateY(101%);
   transition: transform var(--dur-ui) var(--ease-out);
 }
@@ -57,7 +57,7 @@
 .lg {
   min-height: 3.75rem;
   padding: 0 2.25rem;
-  font-size: 1rem;
+  font-size: var(--fs-base);
 }
 
 .label {
@@ -76,7 +76,7 @@
 }
 
 .primary {
-  --fill: var(--teal-ink);
+  --fill: var(--button-bg-hover);
 }
 
 .secondary {
@@ -84,23 +84,23 @@
   --fg: var(--ink);
   --bd: var(--line-strong);
   --fill: var(--deep);
-  --fg-hover: var(--ivory);
+  --fg-hover: var(--on-brand);
   --bd-hover: var(--deep);
 }
 
 .light {
   --bg: var(--ivory);
-  --fg: var(--deep);
+  --fg: var(--brand-ink);
   --bd: var(--ivory);
   --fill: var(--sand);
 }
 
 .ghost-light {
   --bg: transparent;
-  --fg: var(--ivory);
+  --fg: var(--on-brand);
   --bd: var(--line-on-dark);
   --fill: var(--ivory);
-  --fg-hover: var(--deep);
+  --fg-hover: var(--brand-ink);
   --bd-hover: var(--ivory);
 }
 
@@ -110,12 +110,12 @@
   padding: 0;
   border: 0;
   background: none;
-  --fg: var(--teal);
+  --fg: var(--brand-ink);
   overflow: visible;
 }
 
 .text-light {
-  --fg: var(--ivory);
+  --fg: var(--on-brand);
 }
 
 .text::before,

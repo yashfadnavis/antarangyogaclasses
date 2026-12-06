@@ -3,7 +3,7 @@
 .t-h2,
 .t-h3 {
   font-family: var(--font-display);
-  font-weight: 300;
+  font-weight: var(--fw-light);
   text-wrap: balance;
   font-feature-settings: 'kern', 'liga', 'dlig';
 }
@@ -22,14 +22,14 @@
 
 .t-h2 {
   font-size: var(--fs-h2);
-  font-weight: 400;
+  font-weight: var(--fw-regular);
   line-height: 1.05;
   letter-spacing: -0.015em;
 }
 
 .t-h3 {
   font-size: var(--fs-h3);
-  font-weight: 500;
+  font-weight: var(--fw-medium);
   line-height: 1.15;
   letter-spacing: -0.01em;
 }
@@ -54,7 +54,7 @@
 /* Sentence-case label: used only where it carries information (formats, levels, durations). */
 .t-label {
   font-size: var(--fs-label);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   letter-spacing: 0.02em;
   line-height: 1.4;
 }
@@ -62,7 +62,7 @@
 .t-caption {
   font-family: var(--font-display);
   font-style: italic;
-  font-size: 1.0625rem;
+  font-size: var(--fs-body);
   line-height: 1.4;
   color: var(--muted);
 }
@@ -100,22 +100,22 @@
 .rich-text h3,
 .rich-text h4 {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: var(--fw-regular);
   line-height: 1.15;
-  color: var(--teal);
+  color: var(--brand-ink);
   margin-top: 2em;
-  scroll-margin-top: calc(var(--header-h) + 1rem);
+  scroll-margin-top: calc(var(--header-offset) + 1rem);
   text-wrap: balance;
 }
 .rich-text h2 {
   font-size: var(--fs-h3);
 }
 .rich-text h3 {
-  font-size: 1.5rem;
+  font-size: var(--fs-2xl);
 }
 .rich-text h4 {
-  font-size: 1.25rem;
-  font-weight: 500;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-medium);
 }
 .rich-text a {
   color: var(--teal-ink);
@@ -140,7 +140,7 @@
   border-left: 1px solid var(--terracotta);
   font-family: var(--font-display);
   font-style: italic;
-  font-size: 1.5rem;
+  font-size: var(--fs-2xl);
   line-height: 1.4;
 }
 .rich-text img {

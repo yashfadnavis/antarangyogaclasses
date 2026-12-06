@@ -1,0 +1,235 @@
+/* ==========================================================================
+   ANTARANG THEME: the single place for every colour, font and size.
+
+   Edit section 1 only. Everything else on the site (sections, buttons, forms,
+   footer, admin, plus the favicon, browser bar colour and enquiry email via
+   tools/sync-theme.mjs) is derived from these values, so changing one
+   variable here restyles the whole site.
+
+   1. INPUTS        raw values you change
+   2. PALETTE       shades derived from the inputs (no raw values)
+   3. SEMANTIC      what components use: text, surfaces, buttons, states
+   4. TYPE          fonts, weights, the size scale (one --text-scale knob)
+   5. SPACE / SHAPE / MOTION / LAYERS
+   ========================================================================== */
+
+:root {
+  /* ---- 1. INPUTS ------------------------------------------------------- */
+
+  /* Brand teal, sampled from the official logo artwork. */
+  --brand: #419dac;
+  /* Warm secondary accent (lines, markers, spiral art). */
+  --accent: #b4694b;
+
+  /* Neutrals */
+  --paper: #f6f2ea; /* page background */
+  --paper-alt: #e8dfd0; /* alternate (sand) sections */
+  --ink-base: #22261f; /* body text */
+  --ink-soft: #5e625a; /* secondary text on light backgrounds */
+  --pure: #ffffff; /* text on the brand colour, cards */
+  --sage-base: #a5ac92;
+
+  /* Status and third-party colours */
+  --danger-base: #a2382b;
+  --success-base: #2f7d5b;
+  --info-base: #2d3a5c;
+  --whatsapp-base: #1a9e4b; /* WhatsApp green, darkened for 3:1 with its white glyph */
+
+  /* Fonts */
+  --font-display: 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+  --font-text: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  /* Multiply every font size on the site (1 = as designed, 1.1 = 10% larger). */
+  --text-scale: 1;
+
+  /* ---- 2. PALETTE (derived) -------------------------------------------- */
+
+  /* Brand teal and its shades. */
+  --brand-ink: color-mix(in oklab, var(--brand) 80%, black); /* small text and links on light backgrounds (AA) */
+  --brand-deep: color-mix(in oklab, var(--brand) 70%, black); /* hover fills, footer */
+  --brand-tint: color-mix(in oklab, var(--brand) 12%, var(--paper)); /* soft teal wash */
+  --brand-light: color-mix(in oklab, var(--brand) 55%, var(--pure)); /* highlights on brand surfaces */
+
+  /* Accent shades. */
+  --accent-ink: color-mix(in oklab, var(--accent) 85%, black);
+  --accent-glow: color-mix(in oklab, var(--accent) 55%, var(--pure));
+
+  /* Neutral shades. */
+  --paper-deep: color-mix(in oklab, var(--paper-alt) 92%, var(--ink-base));
+  --paper-warm: color-mix(in oklab, var(--paper-alt) 55%, var(--paper));
+
+  /* Status shades. */
+  --danger: var(--danger-base);
+  --danger-ink: color-mix(in oklab, var(--danger-base) 88%, black);
+  --danger-tint: color-mix(in oklab, var(--danger-base) 14%, var(--pure));
+  --danger-line: color-mix(in oklab, var(--danger-base) 35%, var(--pure));
+  --success: var(--success-base);
+  --success-tint: color-mix(in oklab, var(--success-base) 14%, var(--pure));
+  --success-line: color-mix(in oklab, var(--success-base) 35%, var(--pure));
+  --success-ink: color-mix(in oklab, var(--success-base) 75%, black);
+  --info-tint: color-mix(in oklab, var(--info-base) 12%, var(--pure));
+  --whatsapp: var(--whatsapp-base);
+  --whatsapp-hover: color-mix(in oklab, var(--whatsapp-base) 88%, black);
+
+  /* ---- 3. SEMANTIC (what components use) ------------------------------- */
+
+  /* Surfaces: the "deep" sections (hero, page headers, call to action, menu)
+     use the logo colour itself. Set --surface-brand to var(--brand-ink) if
+     you need small white text on it to pass WCAG AA (4.5:1). */
+  --surface-brand: var(--brand);
+  --surface-brand-strong: var(--brand-ink); /* footer: deeper logo teal, AA for small text */
+
+  /* Text on the brand surfaces. */
+  --on-brand: var(--pure);
+  --on-brand-muted: var(--pure);
+  --on-brand-accent: var(--pure); /* spiral art, links underline on brand */
+
+  /* Buttons (filled). Logo teal would give white labels only 3.2:1, so buttons
+     use the deeper logo shade (5.4:1). Set to var(--brand) to match the logo exactly. */
+  --button-bg: var(--brand-ink);
+  --button-bg-hover: var(--brand-deep);
+  --button-fg: var(--on-brand);
+
+  /* Legacy short names, kept so every component reads from the inputs above. */
+  --teal: var(--brand);
+  --teal-ink: var(--brand-ink);
+  --deep: var(--surface-brand);
+  --deep-2: var(--surface-brand-strong);
+  --ivory: var(--paper);
+  --sand: var(--paper-alt);
+  --sand-deep: var(--paper-deep);
+  --ink: var(--ink-base);
+  --muted: var(--ink-soft);
+  --terracotta: var(--accent);
+  --terracotta-ink: var(--accent-ink);
+  --terracotta-glow: var(--accent-glow);
+  --sage: var(--sage-base);
+  --mist: var(--on-brand-muted);
+  --white: color-mix(in oklab, var(--pure) 70%, var(--paper));
+
+  /* Lines */
+  --line: color-mix(in oklab, var(--ink) 16%, transparent);
+  --line-strong: color-mix(in oklab, var(--ink) 30%, transparent);
+  --line-on-dark: color-mix(in oklab, var(--on-brand) 35%, transparent);
+
+  /* Focus rings */
+  --focus: var(--brand-ink);
+  --focus-on-brand: var(--on-brand);
+
+  /* Overlays and shadows */
+  --scrim: color-mix(in oklab, var(--brand-deep) 60%, transparent);
+  --scrim-strong: color-mix(in oklab, var(--brand-deep) 85%, transparent);
+  --shadow-color: color-mix(in oklab, var(--brand-deep) 45%, transparent);
+  --shadow-float: 0 10px 30px -12px var(--shadow-color);
+  --shadow-card: 0 1.5rem 3.5rem -1.5rem color-mix(in oklab, var(--brand-deep) 55%, transparent);
+
+  /* Hover/active washes on brand surfaces (admin sidebar). */
+  --on-brand-hover: color-mix(in oklab, var(--on-brand) 10%, transparent);
+  --on-brand-active: color-mix(in oklab, var(--on-brand) 18%, transparent);
+
+  /* Admin's Google search preview mimics Google's own colours. */
+  --serp-bg: var(--pure);
+  --serp-text: #4d5156;
+  --serp-link: #1a0dab;
+  --serp-font: Arial, sans-serif;
+
+  /* Glows used in the big brand sections. */
+  --brand-glow: color-mix(in oklab, var(--brand-light) 45%, transparent);
+
+  /* Top contact bar */
+  --topbar-bg: var(--brand-ink);
+  --topbar-fg: var(--on-brand);
+
+  /* Review stars (Google gold) */
+  --star: #f4b400;
+  --google-blue: #4285f4;
+  --google-red: #ea4335;
+  --google-yellow: #fbbc05;
+  --google-green: #34a853;
+
+  /* Image placeholders (shown before photos load). */
+  --ph-sand-1: var(--paper-warm);
+  --ph-sand-2: var(--paper-alt);
+  --ph-sand-3: var(--paper-deep);
+
+  /* ---- 4. TYPE --------------------------------------------------------- */
+
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* Fixed steps */
+  --fs-2xs: calc(0.75rem * var(--text-scale));
+  --fs-label: calc(0.8125rem * var(--text-scale));
+  --fs-xs: calc(0.875rem * var(--text-scale));
+  --fs-small: calc(0.9375rem * var(--text-scale));
+  --fs-base: calc(1rem * var(--text-scale)); /* form fields: 16px+ avoids iOS zoom */
+  --fs-body: calc(1.0625rem * var(--text-scale));
+  --fs-md: calc(1.125rem * var(--text-scale));
+  --fs-lg: calc(1.25rem * var(--text-scale));
+  --fs-xl: calc(1.375rem * var(--text-scale));
+  --fs-2xl: calc(1.5rem * var(--text-scale));
+  --fs-3xl: calc(1.625rem * var(--text-scale));
+  --fs-4xl: calc(1.75rem * var(--text-scale));
+  --fs-5xl: calc(2rem * var(--text-scale));
+  --fs-6xl: calc(2.25rem * var(--text-scale));
+  --fs-7xl: calc(2.5rem * var(--text-scale));
+  --fs-8xl: calc(3rem * var(--text-scale));
+
+  /* Fluid headings */
+  --fs-display: calc(clamp(3.25rem, 1.6rem + 6.6vw, 8.75rem) * var(--text-scale));
+  --fs-h1: calc(clamp(2.75rem, 1.7rem + 4.2vw, 5.75rem) * var(--text-scale));
+  --fs-title: calc(clamp(2.5rem, 1.6rem + 3.4vw, 4.75rem) * var(--text-scale));
+  --fs-h2: calc(clamp(2.125rem, 1.5rem + 2.6vw, 3.875rem) * var(--text-scale));
+  --fs-h2-sm: calc(clamp(2rem, 1.5rem + 1.8vw, 3rem) * var(--text-scale));
+  --fs-h3-lg: calc(clamp(1.75rem, 1.3rem + 1.6vw, 2.75rem) * var(--text-scale));
+  --fs-h3: calc(clamp(1.5rem, 1.25rem + 1vw, 2.125rem) * var(--text-scale));
+  --fs-lead: calc(clamp(1.125rem, 1rem + 0.45vw, 1.375rem) * var(--text-scale));
+
+  /* ---- 5. SPACE / SHAPE / MOTION / LAYERS ------------------------------ */
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+  --section-y: clamp(5rem, 3rem + 8vw, 10rem);
+  --gutter: clamp(1.25rem, 0.5rem + 3.2vw, 4rem);
+  --max: 88rem;
+  --measure: 38rem;
+
+  --radius-s: 2px;
+  --radius-m: 6px;
+  --radius-pill: 999px;
+  --leaf: min(40%, 14rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 0.25s;
+  --dur-ui: 0.45s;
+
+  --z-header: 50;
+  --z-float: 60;
+  --z-menu: 80;
+  --z-dialog: 100;
+
+  --topbar-h: 2.5rem; /* phone / address strip that stays at the top */
+  --header-h: 5.25rem; /* main navigation bar */
+  --header-offset: calc(var(--topbar-h) + var(--header-h)); /* space content leaves for both */
+  --z-topbar: 55;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-h: 4.25rem;
+  }
+}

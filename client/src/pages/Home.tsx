@@ -1,27 +1,35 @@
-import { useRef } from 'react';
+import { useMemo, useRef } from 'react';
 import Hero from '../components/hero/Hero';
-import Intro from '../components/sections/Intro';
+import Services from '../components/sections/Services';
+import CallStrip from '../components/sections/CallStrip';
 import TwoWays from '../components/sections/TwoWays';
-import ProgramsPreview from '../components/sections/ProgramsPreview';
-import Pathways from '../components/sections/Pathways';
-import Approach from '../components/sections/Approach';
-import InstructorTeaser from '../components/sections/InstructorTeaser';
-import Atmosphere from '../components/sections/Atmosphere';
 import Testimonials from '../components/sections/Testimonials';
-import SchedulePreview from '../components/sections/SchedulePreview';
-import JournalPreview from '../components/sections/JournalPreview';
+import HomeFaq, { homeFaq } from '../components/sections/HomeFaq';
 import FinalCta from '../components/sections/FinalCta';
 import { useScrollReveal } from '../components/motion/useScrollReveal';
 import { useHeaderTone } from '../app/chrome';
 import { useSeo } from '../lib/seo';
 
+/**
+ * Home, in the order the owner asked for (2026-12-06): headline + enquiry, services, reviews, FAQs,
+ * with a call to action between sections.
+ */
 export default function Home() {
   useHeaderTone('dark');
+  const jsonLd = useMemo(
+    () => ({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: homeFaq.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
+    }),
+    [],
+  );
   useSeo({
-    title: 'Home',
+    title: 'Top Rated Yoga Classes in Bhopal',
     path: '/',
     description:
-      'Yoga for every stage of practice, in the studio and online. Live group classes, one-to-one sessions and recorded classes, taught with care by Antarang Yoga Classes.',
+      'Top rated yoga classes in Bhopal for all age groups: group classes in Gautam Nagar, personal yoga trainer at home, online classes, and yoga for back pain, diabetes, weight loss, stress and kids.',
+    jsonLd,
   });
   const scope = useRef<HTMLDivElement>(null);
   useScrollReveal(scope);
@@ -29,17 +37,13 @@ export default function Home() {
   return (
     <div ref={scope}>
       <Hero />
-      <Intro />
+      <Services />
+      <CallStrip />
       <TwoWays />
-      <ProgramsPreview />
-      <Pathways />
-      <Approach />
-      <InstructorTeaser />
-      <Atmosphere />
-      <Testimonials />
-      <SchedulePreview />
-      <JournalPreview />
-      <FinalCta />
+      <Testimonials limit={3} />
+      <HomeFaq />
+      <CallStrip title="Ready to start yoga in Bhopal?" text="Call or WhatsApp us today and book your first class." />
+      <FinalCta title={['Your practice', 'begins here.']} />
     </div>
   );
 }

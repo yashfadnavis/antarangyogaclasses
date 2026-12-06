@@ -27,7 +27,9 @@ export const selectPricing = (o?: Opts) => publishable(pricing, demoPricing, o);
 export const selectInstructors = (o?: Opts) => publishable(instructors, demoInstructors, o);
 /** Testimonials are never sampled: no invented student voices, even in development. */
 export const selectTestimonials = (_o?: Opts) =>
-  testimonials.filter((t) => t.status === 'confirmed' && t.permissionConfirmed && !t.sample);
+  testimonials.filter((t) => t.status === 'confirmed' && t.permissionConfirmed && !t.sample && t.name.trim() && t.quote.trim());
+/** Review slots still waiting for their text (development preview only). */
+export const pendingReviewSlots = () => testimonials.filter((t) => t.status === 'pending');
 
 export function filterPrograms(list: Program[], f: { format?: Format; level?: Level }): Program[] {
   return list.filter((p) => (!f.format || p.formats.includes(f.format)) && (!f.level || p.levels.includes(f.level)));

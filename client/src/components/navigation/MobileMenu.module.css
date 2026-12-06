@@ -3,10 +3,10 @@
   inset: 0;
   z-index: -1;
   background: var(--deep);
-  color: var(--ivory);
+  color: var(--on-brand);
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding-top: var(--header-h);
+  padding-top: var(--header-offset);
   clip-path: inset(0 0 100% 0);
   transition: clip-path 0.7s var(--ease-out);
 }
@@ -29,7 +29,7 @@
   bottom: -20vw;
   width: 110vw;
   max-width: 44rem;
-  color: var(--terracotta-glow);
+  color: var(--on-brand-accent);
   opacity: 0.35;
   pointer-events: none;
 }
@@ -40,7 +40,7 @@
   flex-direction: column;
   justify-content: space-between;
   gap: var(--space-7);
-  min-height: calc(100dvh - var(--header-h));
+  min-height: calc(100dvh - var(--header-offset));
   padding-block: var(--space-6) var(--space-7);
 }
 
@@ -48,14 +48,14 @@
   display: block;
   padding-block: 0.2rem;
   font-family: var(--font-display);
-  font-size: clamp(2.25rem, 1.6rem + 3.5vw, 3.5rem);
-  font-weight: 300;
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-light);
   line-height: 1.12;
   text-decoration: none;
 }
 
 .primary a.active {
-  color: var(--terracotta-glow);
+  color: var(--on-brand-accent);
 }
 
 .secondary {

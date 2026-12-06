@@ -1,12 +1,15 @@
 import { forwardRef, useRef } from 'react';
-import { Link } from 'react-router-dom';
+import { Phone } from 'lucide-react';
+import { ButtonA, ButtonLink } from '../common/Button';
+import { contact, telHref } from '../../lib/contact';
+import { enquiryPath } from '../../lib/routes';
 import Picture from '../media/Picture';
 import SpiralLine from '../brand/SpiralLine';
 import { gsap, motionDisabled, useGSAP } from '../motion/gsap';
 import HeroForm from './HeroForm';
 import styles from './Hero.module.css';
 
-const HEADLINE = ['Find your', 'way inward.'];
+const HEADLINE = ['Top Rated Yoga', 'Classes in Bhopal'];
 
 export default function Hero() {
   const root = useRef<HTMLElement>(null);
@@ -44,18 +47,20 @@ export default function Hero() {
           </h1>
 
           <p className={`t-lead ${styles.lead}`} data-hero-fade>
-            Yoga for every stage of practice, taught with care. Join a class in the studio, or practise online, live or at your own
-            pace.
+            Group classes at our Gautam Nagar studio, a personal yoga trainer at your home, and online classes, for every age group.
+            Yoga for back pain, diabetes, weight loss, stress and kids.
           </p>
 
-          <p className={styles.explore} data-hero-fade>
-            <Link to="/studio" className={styles.inlineLink}>
-              Explore studio classes
-            </Link>
-            <Link to="/online" className={styles.inlineLink}>
-              Explore online classes
-            </Link>
-          </p>
+          <div className={styles.actions} data-hero-fade>
+            <ButtonLink to={enquiryPath({ intent: 'trial' })} variant="light" size="lg">
+              Book your yoga class
+            </ButtonLink>
+            {contact.phone ? (
+              <ButtonA href={telHref(contact.phone)} variant="ghost-light" size="lg" icon={<Phone size={18} strokeWidth={1.8} />}>
+                Call {contact.phone}
+              </ButtonA>
+            ) : null}
+          </div>
         </div>
 
         <div className={styles.media}>
@@ -77,16 +82,16 @@ export default function Hero() {
 
       <div className={`container ${styles.foot}`} data-hero-fade>
         <ul role="list" className={styles.formats} aria-label="Ways to practise">
-          <li>Studio classes</li>
-          <li>Live online, in a group or one-to-one</li>
-          <li>Recorded classes, any time</li>
+          <li>Group classes in Gautam Nagar</li>
+          <li>Personal yoga trainer at home</li>
+          <li>Online yoga classes</li>
         </ul>
-        <a href="#introduction" className={styles.scroll}>
+        <a href="#services" className={styles.scroll}>
           <svg viewBox="0 0 200 200" aria-hidden="true" className={styles.scrollSpiral}>
             <SpiralTrack />
             <SpiralProgress ref={progress} />
           </svg>
-          <span className="visually-hidden">Skip to introduction</span>
+          <span className="visually-hidden">Skip to our services</span>
         </a>
       </div>
     </section>

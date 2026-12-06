@@ -1,5 +1,6 @@
 import { Resend } from 'resend';
 import { env } from './env.js';
+import { theme } from './theme.js';
 import type { EnquiryInput } from './enquiry-schema.js';
 
 let resend: Resend | null | undefined;
@@ -32,13 +33,13 @@ export async function sendEnquiryEmail(e: EnquiryInput, id: string, adminUrl?: s
     ['Page', e.source],
   ];
   const present = rows.filter(([, v]) => v);
-  const html = `<div style="font-family:system-ui,sans-serif;color:#22261f;max-width:560px">
-<h2 style="font-weight:500;color:#1d6c78;margin:0 0 16px">New enquiry from ${esc(e.name)}</h2>
+  const html = `<div style="font-family:system-ui,sans-serif;color:${theme.ink};max-width:560px">
+<h2 style="font-weight:500;color:${theme.brandInk};margin:0 0 16px">New enquiry from ${esc(e.name)}</h2>
 <table style="border-collapse:collapse;width:100%">${present
-    .map(([k, v]) => `<tr><td style="padding:6px 12px 6px 0;color:#5e625a;vertical-align:top">${k}</td><td style="padding:6px 0">${esc(String(v))}</td></tr>`)
+    .map(([k, v]) => `<tr><td style="padding:6px 12px 6px 0;color:${theme.inkSoft};vertical-align:top">${k}</td><td style="padding:6px 0">${esc(String(v))}</td></tr>`)
     .join('')}</table>
-${e.message ? `<p style="margin:16px 0 4px;color:#5e625a">Message</p><p style="white-space:pre-wrap;margin:0">${esc(e.message)}</p>` : ''}
-<p style="margin-top:24px"><a href="tel:${esc(e.phone)}" style="color:#1d6c78">Call ${esc(e.phone)}</a> · <a href="https://wa.me/${e.phone.replace(/\D/g, '')}" style="color:#1d6c78">WhatsApp</a>${adminUrl ? ` · <a href="${esc(adminUrl)}" style="color:#1d6c78">Open in admin</a>` : ''}</p>
+${e.message ? `<p style="margin:16px 0 4px;color:${theme.inkSoft}">Message</p><p style="white-space:pre-wrap;margin:0">${esc(e.message)}</p>` : ''}
+<p style="margin-top:24px"><a href="tel:${esc(e.phone)}" style="color:${theme.brandInk}">Call ${esc(e.phone)}</a> · <a href="https://wa.me/${e.phone.replace(/\D/g, '')}" style="color:${theme.brandInk}">WhatsApp</a>${adminUrl ? ` · <a href="${esc(adminUrl)}" style="color:${theme.brandInk}">Open in admin</a>` : ''}</p>
 </div>`;
   const textBody = [...present.map(([k, v]) => `${k}: ${v}`), e.message ? `\nMessage:\n${e.message}` : '', `\nReference: ${id}`].join('\n');
   try {

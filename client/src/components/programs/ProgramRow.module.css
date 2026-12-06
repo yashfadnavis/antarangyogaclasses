@@ -22,8 +22,8 @@
 
 .name {
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.75rem);
-  font-weight: 400;
+  font-size: var(--fs-h3-lg);
+  font-weight: var(--fw-regular);
   line-height: 1.05;
   letter-spacing: -0.01em;
   color: var(--ink);
@@ -46,7 +46,7 @@
 
 @media (hover: hover) {
   .row:hover .link {
-    color: var(--teal);
+    color: var(--brand-ink);
     background-size: 100% 1px;
   }
   .row:hover .thumb {
@@ -78,7 +78,7 @@
 
 .facts dd {
   margin: 0;
-  font-weight: 500;
+  font-weight: var(--fw-medium);
 }
 
 @media (min-width: 900px) {

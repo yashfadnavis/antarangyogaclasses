@@ -5,9 +5,9 @@
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  padding-top: calc(var(--header-h) + clamp(1.5rem, 4vw, 3.5rem));
+  padding-top: calc(var(--header-offset) + clamp(1.5rem, 4vw, 3.5rem));
   background:
-    radial-gradient(80% 70% at 85% 30%, #155058 0%, transparent 60%),
+    radial-gradient(80% 70% at 85% 30%, var(--brand-glow) 0%, transparent 60%),
     var(--deep);
 }
 
@@ -67,7 +67,7 @@
   width: 260%;
   aspect-ratio: 1;
   translate: -50% -50%;
-  color: var(--terracotta-glow);
+  color: var(--on-brand-accent);
   opacity: 0.38;
   pointer-events: none;
 }
@@ -105,9 +105,9 @@
 }
 
 .title {
-  color: var(--ivory);
+  color: var(--on-brand);
   /* Authored line breaks: keep each line whole; size capped so both lines fit the copy column. */
-  font-size: min(var(--fs-display), 7.75rem, 12.5vw);
+  font-size: min(var(--fs-display), calc(6rem * var(--text-scale)), calc(10.5vw * var(--text-scale)));
   /* Hanging indent: the second line steps in, like breath settling. */
 }
 
@@ -132,6 +132,13 @@
   color: var(--mist);
 }
 
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
 .explore {
   display: flex;
   flex-wrap: wrap;
@@ -147,8 +154,8 @@
 }
 
 .inlineLink {
-  color: var(--ivory);
-  text-decoration-color: var(--terracotta-glow);
+  color: var(--on-brand);
+  text-decoration-color: var(--on-brand-accent);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.3em;
   transition: text-underline-offset var(--dur-micro) ease;
@@ -222,7 +229,7 @@
   place-items: center;
   width: 3.5rem;
   height: 3.5rem;
-  color: var(--terracotta-glow);
+  color: var(--on-brand-accent);
   border-radius: 50%;
 }
 

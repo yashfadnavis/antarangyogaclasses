@@ -47,6 +47,12 @@ export const images: Record<string, ImageSlot> = {
   'gallery-6': { alt: 'A woman seated on the sand with her hands joined behind her back, facing the sea', ratio: 16 / 10, tone: 'sand' },
   'gallery-7': { alt: 'A woman in dancer’s pose on a beach', ratio: 3 / 4, tone: 'sand' },
   'gallery-8': { alt: 'A woman seen from behind with her hands joined in reverse prayer', ratio: 1, tone: 'teal' },
+  'service-back-pain': { alt: 'A woman resting in child’s pose on a pink yoga mat, stretching her back', ratio: 4 / 3, tone: 'sand' },
+  'service-diabetes': { alt: 'Older adults reaching towards their toes in a seated group stretch', ratio: 4 / 3, tone: 'sand' },
+  'service-home-trainer': { alt: 'A woman holding a deep lunge on her mat in a bright living room', ratio: 4 / 3, tone: 'teal' },
+  'service-weight-loss': { alt: 'A group of women exercising together with light weights', ratio: 4 / 3, tone: 'sand' },
+  'service-kids': { alt: 'A toddler standing beside his mother as she meditates on her mat at home', ratio: 4 / 3, tone: 'sand' },
+  'service-stress': { alt: 'A woman meditating with her eyes closed in soft morning light', ratio: 4 / 3, tone: 'teal' },
   'final-cta': { alt: 'A practitioner seated in stillness at dusk', ratio: 3 / 4, tone: 'deep' },
 };
 

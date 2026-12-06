@@ -11,7 +11,7 @@
 
 .dark {
   border-color: var(--line-on-dark);
-  color: var(--ivory);
+  color: var(--on-brand);
 }
 
 .mark {
@@ -20,13 +20,13 @@
 }
 
 .dark .mark {
-  color: var(--terracotta-glow);
+  color: var(--on-brand-accent);
 }
 
 .title {
   font-family: var(--font-display);
   font-size: var(--fs-h3);
-  font-weight: 500;
+  font-weight: var(--fw-medium);
   line-height: 1.15;
 }
 
@@ -58,11 +58,11 @@
   align-items: center;
   padding: 0.15rem 0.55rem;
   border: 1px solid var(--terracotta-ink);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   color: var(--terracotta-ink);
   background: color-mix(in oklab, var(--ivory) 85%, transparent);
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--fs-2xs);
+  font-weight: var(--fw-bold);
   letter-spacing: 0.04em;
   cursor: help;
 }
@@ -72,9 +72,9 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.3rem 0.8rem;
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   font-size: var(--fs-label);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   line-height: 1.3;
 }
 
@@ -85,7 +85,7 @@
 
 .chip-deep {
   background: var(--deep);
-  color: var(--ivory);
+  color: var(--on-brand);
 }
 
 .chip-outline {

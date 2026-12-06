@@ -7,15 +7,15 @@
   border-radius: var(--radius-m);
   background: var(--white);
   color: var(--ink);
-  box-shadow: 0 1.5rem 3.5rem -1.5rem rgb(5 25 28 / 0.55);
+  box-shadow: var(--shadow-card);
 }
 
 .title {
   font-family: var(--font-display);
   font-size: var(--fs-h3);
-  font-weight: 400;
+  font-weight: var(--fw-regular);
   line-height: 1.1;
-  color: var(--teal);
+  color: var(--brand-ink);
   outline: none;
 }
 
@@ -26,7 +26,7 @@
 }
 
 .note a {
-  color: var(--teal);
+  color: var(--brand-ink);
 }
 
 .pair {
@@ -42,12 +42,12 @@
 
 .field label,
 .fieldset legend {
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   font-size: var(--fs-small);
 }
 
 .optional {
-  font-weight: 400;
+  font-weight: var(--fw-regular);
   color: var(--muted);
 }
 
@@ -55,7 +55,7 @@
   width: 100%;
   min-height: 3rem;
   padding: 0.65rem 0.85rem;
-  font-size: 1rem; /* 16px+: no iOS zoom on focus */
+  font-size: var(--fs-base); /* 16px+: no iOS zoom on focus */
   background: var(--ivory);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-s);
@@ -74,7 +74,7 @@
 
 .field input:focus {
   outline: none;
-  border-color: var(--teal);
+  border-color: var(--brand-ink);
   box-shadow: 0 0 0 3px color-mix(in oklab, var(--teal) 28%, transparent);
 }
 
@@ -129,13 +129,13 @@
 }
 
 .toggle input:checked + span {
-  background: var(--teal);
-  border-color: var(--teal);
-  color: var(--ivory);
+  background: var(--button-bg);
+  border-color: var(--brand-ink);
+  color: var(--on-brand);
 }
 
 .toggle input:focus-visible + span {
-  outline: 2px solid var(--teal);
+  outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
 
@@ -159,11 +159,11 @@
   width: 1.15rem;
   height: 1.15rem;
   margin-top: 0.1rem;
-  accent-color: var(--teal);
+  accent-color: var(--brand-ink);
 }
 
 .consent a {
-  color: var(--teal);
+  color: var(--brand-ink);
 }
 
 .error,
@@ -171,7 +171,7 @@
   margin-top: 0.3rem;
   color: var(--terracotta-ink);
   font-size: var(--fs-label);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 .formError {
@@ -186,20 +186,20 @@
   padding: 0 1.5rem;
   border: 0;
   border-radius: var(--radius-s);
-  background: var(--teal);
-  color: var(--ivory);
-  font-weight: 600;
-  font-size: 1rem;
+  background: var(--button-bg);
+  color: var(--button-fg);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-base);
   cursor: pointer;
   transition: background-color var(--dur-micro) ease;
 }
 
 .submit:hover {
-  background: var(--deep);
+  background: var(--button-bg-hover);
 }
 
 .submit:focus-visible {
-  outline: 2px solid var(--teal);
+  outline: 2px solid var(--focus);
   outline-offset: 3px;
 }
 
@@ -215,7 +215,7 @@
 }
 
 .more a {
-  color: var(--teal);
+  color: var(--brand-ink);
 }
 
 .hp {

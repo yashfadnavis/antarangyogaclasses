@@ -1,7 +1,7 @@
 .header {
   --fg: var(--ink);
   position: fixed;
-  inset: 0 0 auto;
+  inset: var(--topbar-h) 0 auto;
   z-index: var(--z-header);
   color: var(--fg);
   transition:
@@ -12,7 +12,7 @@
 }
 
 .header[data-on-dark] {
-  --fg: var(--ivory);
+  --fg: var(--on-brand);
 }
 
 .header[data-solid] {
@@ -23,7 +23,8 @@
 }
 
 .header[data-hidden] {
-  transform: translateY(-105%);
+  /* Slides up behind the contact strip, which stays. */
+  transform: translateY(calc(-100% - var(--topbar-h)));
 }
 
 .bar {
@@ -36,13 +37,13 @@
 
 .brand {
   display: block;
-  color: var(--teal);
+  color: var(--brand-ink);
   flex-shrink: 0;
   border-radius: var(--radius-s);
 }
 
 .header[data-on-dark] .brand {
-  color: var(--ivory);
+  color: var(--on-brand);
 }
 
 .logo {
@@ -63,8 +64,8 @@
   position: relative;
   display: inline-block;
   padding-block: 0.5rem;
-  font-size: 0.9375rem;
-  font-weight: 500;
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
   text-decoration: none;
   white-space: nowrap;
 }
@@ -102,7 +103,7 @@
 .cta {
   min-height: 2.875rem !important;
   padding-inline: 1.25rem !important;
-  font-size: 0.875rem !important;
+  font-size: var(--fs-xs) !important;
   width: auto !important;
 }
 

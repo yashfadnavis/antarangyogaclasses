@@ -1,13 +1,17 @@
+/** Main menu, in the order the owner asked for (2026-12-06). */
 export const NAV = [
-  { to: '/our-story', label: 'Our Story' },
-  { to: '/programs', label: 'Programs' },
-  { to: '/studio', label: 'Studio' },
-  { to: '/online', label: 'Online' },
-  { to: '/schedule', label: 'Schedule & Pricing' },
-  { to: '/contact', label: 'Contact' },
+  { to: '/services', label: 'Services' },
+  { to: '/locations', label: 'Locations' },
+  { to: '/online', label: 'Online Yoga Classes' },
+  { to: '/testimonials', label: 'Testimonials' },
+  { to: '/our-story', label: 'About Us' },
+  { to: '/programs', label: 'Yoga Types' },
 ] as const;
 
 export const SECONDARY_NAV = [
+  { to: '/studio', label: 'Studio' },
+  { to: '/schedule', label: 'Schedule & Pricing' },
+  { to: '/contact', label: 'Contact' },
   { to: '/instructors', label: 'Instructors' },
   { to: '/gallery', label: 'Gallery' },
   { to: '/blog', label: 'Journal' },
@@ -17,6 +21,9 @@ export const SECONDARY_NAV = [
 /** Every prerendered route (used by tools/prerender.mjs and the sitemap). */
 export const STATIC_ROUTES = [
   '/',
+  '/services',
+  '/locations',
+  '/testimonials',
   '/our-story',
   '/programs',
   '/studio',

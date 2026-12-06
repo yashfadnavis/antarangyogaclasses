@@ -2,7 +2,7 @@
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  padding-top: calc(var(--header-h) + clamp(3rem, 2rem + 6vw, 7rem));
+  padding-top: calc(var(--header-offset) + clamp(3rem, 2rem + 6vw, 7rem));
   padding-bottom: clamp(3.5rem, 2rem + 5vw, 6.5rem);
 }
 
@@ -16,7 +16,7 @@
 
 .deep {
   background: var(--deep);
-  color: var(--ivory);
+  color: var(--on-brand);
 }
 
 .spiral {
@@ -31,7 +31,7 @@
 }
 
 .deep .spiral {
-  color: var(--terracotta-glow);
+  color: var(--on-brand-accent);
   opacity: 0.4;
 }
 
@@ -55,12 +55,12 @@
 }
 
 .title {
-  color: var(--teal);
+  color: var(--brand-ink);
   max-width: 16ch;
 }
 
 .deep .title {
-  color: var(--ivory);
+  color: var(--on-brand);
 }
 
 .intro {

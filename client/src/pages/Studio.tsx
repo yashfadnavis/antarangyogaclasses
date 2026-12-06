@@ -1,3 +1,4 @@
+import NapAddressLines from '../components/common/NapAddress';
 import { useRef } from 'react';
 import PageHeader from '../components/common/PageHeader';
 import Lines from '../components/motion/Lines';
@@ -118,10 +119,7 @@ export default function Studio() {
           <div className={styles.location}>
             {address ? (
               <address className={styles.address}>
-                {address.line1}
-                {address.line2 ? <><br />{address.line2}</> : null}
-                <br />
-                {address.city}, {address.region} {address.postalCode}
+                <NapAddressLines />
               </address>
             ) : (
               <PendingNotice title="Studio address to be announced." format="studio">

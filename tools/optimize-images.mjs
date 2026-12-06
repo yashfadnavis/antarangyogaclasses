@@ -1,7 +1,8 @@
 // Downloads selected CC0 / public-domain photos (Openverse), crops them to their design slot,
 // applies one consistent grade, and writes AVIF/WebP/JPEG at responsive widths.
 // Output: client/public/images/<slot>-<w>.<ext> + client/src/content/images.generated.json (src, credits).
-// Usage: node tools/optimize-images.mjs <candidates.json> [--only=slot1,slot2]
+// Usage: node tools/optimize-images.mjs <candidates.json> [--only=slot1,slot2] [--select=selection.json]
+//   --select replaces the built-in SELECTION with { slot: { i, ratio, position } } read from a file.
 import sharp from 'sharp';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -18,7 +19,8 @@ const candidates = JSON.parse(await readFile(candidatesFile, 'utf8'));
  * Slot -> candidate index (from the contact sheet) + crop ratio (w/h) + focal hint.
  * Instructor portraits are intentionally absent: stock photos must never stand in for the real teacher.
  */
-const SELECTION = {
+const selectFile = process.argv.find((a) => a.startsWith('--select='))?.slice(9);
+const BUILT_IN = {
   hero: { i: 2, ratio: 4 / 5, position: 'attention' },
   intro: { i: 22, ratio: 4 / 5, position: 'centre' },
   studio: { i: 61, ratio: 3 / 4, position: 'west' },
@@ -43,6 +45,8 @@ const SELECTION = {
   'gallery-8': { i: 33, ratio: 1, position: 'attention' },
 };
 
+const SELECTION = selectFile ? JSON.parse(await readFile(selectFile, 'utf8')) : BUILT_IN;
+
 const WIDTHS = [480, 800, 1200, 1800];
 const rawDir = path.join(root, 'tools', '.image-cache'); // git-ignored originals
 const outDir = path.join(root, 'client', 'public', 'images');
@@ -60,7 +64,7 @@ for (const [slot, sel] of Object.entries(SELECTION)) {
 
   const raw = path.join(rawDir, `${c.id}.img`);
   if (!existsSync(raw)) {
-    const res = await fetch(c.url, { headers: { 'User-Agent': 'AntarangSiteBuild/1.0 (image pipeline)' }, redirect: 'follow' });
+    const res = await fetch(c.url, { headers: { 'User-Agent': 'SiteBuild/1.0 (image pipeline)' }, redirect: 'follow' });
     if (!res.ok) {
       console.warn(`SKIP ${slot}: download failed (${res.status}) ${c.url}`);
       continue;

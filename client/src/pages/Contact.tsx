@@ -1,3 +1,4 @@
+import NapAddressLines from '../components/common/NapAddress';
 import { useRef } from 'react';
 import { Mail, MapPin, Phone, Clock } from 'lucide-react';
 import WhatsAppIcon from '../components/brand/WhatsAppIcon';
@@ -81,10 +82,7 @@ export default function Contact() {
                   <p className={styles.k}>Studio</p>
                   {address ? (
                     <address className={styles.addr}>
-                      {address.line1}
-                      {address.line2 ? <><br />{address.line2}</> : null}
-                      <br />
-                      {address.city}, {address.region} {address.postalCode}
+                      <NapAddressLines />
                     </address>
                   ) : (
                     <p className={styles.muted}>Address to be announced. We will share it when we confirm your class.</p>

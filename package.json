@@ -7,16 +7,17 @@
     "client"
   ],
   "scripts": {
-    "dev": "npm -w client run dev",
-    "build": "npm -w client run build && npm -w client run build:ssr && node tools/finalize-build.mjs",
+    "dev": "node tools/sync-theme.mjs && npm -w client run dev",
+    "build": "node tools/sync-theme.mjs && npm -w client run build && npm -w client run build:ssr && node tools/finalize-build.mjs",
     "start": "tsx tools/serve-local.ts",
-    "test": "node --no-experimental-require-module tools/check-functions.mjs && vitest run && npm -w client test",
+    "test": "node tools/sync-theme.mjs --check && node --no-experimental-require-module tools/check-functions.mjs && vitest run && npm -w client test",
     "typecheck": "tsc -p tsconfig.json && npm -w client run lint",
     "e2e": "npm run build && playwright test -c tests/playwright.config.ts",
     "sweep": "node tools/screenshot-sweep.mjs",
     "db:seed": "tsx --env-file-if-exists=.env tools/seed-dev.ts",
     "admin:hash": "tsx tools/admin-hash.ts",
-    "vendor:sanitize": "node tools/vendor-sanitize.mjs"
+    "vendor:sanitize": "node tools/vendor-sanitize.mjs",
+    "theme:sync": "node tools/sync-theme.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
