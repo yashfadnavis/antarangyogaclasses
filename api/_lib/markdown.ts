@@ -1,5 +1,5 @@
 import { marked } from 'marked';
-import sanitizeHtml from 'sanitize-html';
+import sanitizeHtml from './vendor/sanitize-html.js';
 
 marked.setOptions({ gfm: true, breaks: false });
 

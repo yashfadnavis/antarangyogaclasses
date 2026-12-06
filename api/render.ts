@@ -90,11 +90,18 @@ export const GET = handle(async (req) => {
 
   // Data each page needs, read once per request (cheap; responses are edge-cached).
   const postMatch = pathname.match(/^\/blog\/([a-z0-9-]+)\/?$/);
+  // If the database is unreachable, still serve the page (with its "being finalised" states)
+  // rather than taking the whole site down; the error goes to the function logs.
+  let dbFailed = false;
   const [programs, posts, post] = await Promise.all([
     listPrograms({ publishedOnly: true }),
     listPosts({ publishedOnly: true, limit: pathname === '/blog' ? 200 : 6 }),
     postMatch ? getPublishedPost(postMatch[1]) : Promise.resolve(undefined),
-  ]);
+  ]).catch((err: unknown) => {
+    dbFailed = true;
+    console.error('[render] database unavailable, rendering without content:', err);
+    return [[], [], undefined] as [Awaited<ReturnType<typeof listPrograms>>, Awaited<ReturnType<typeof listPosts>>, undefined];
+  });
   const data = { programs, posts, ...(postMatch ? { post: post ?? null, postSlug: postMatch[1] } : {}) };
 
   const result = await render!(fullUrl, data, base);
@@ -106,6 +113,6 @@ export const GET = handle(async (req) => {
     .replace('<!--app-head-->', (pathname === '/' ? HERO_PRELOAD : '') + pageAssets(pathname) + result.head)
     .replace('<div id="root"></div>', `<div id="root">${result.html}</div>\n    <script type="application/json" id="antarang-data">${safeJson(data)}</script>`);
 
-  const cache = result.status === 200 ? 'public, max-age=0, s-maxage=60, stale-while-revalidate=86400' : 'public, max-age=0, s-maxage=30';
+  const cache = dbFailed ? 'no-store' : result.status === 200 ?'public, max-age=0, s-maxage=60, stale-while-revalidate=86400' : 'public, max-age=0, s-maxage=30';
   return new Response(html, { status: result.status, headers: { ...headers, 'Cache-Control': cache } });
 });

@@ -1,5 +1,9 @@
-import { createClient, type Client, type InValue } from '@libsql/client';
+// Production talks to Turso over HTTPS with the pure-JS client: no native binary to bundle.
+// The native client (needed only for local `file:` databases) is loaded lazily, so it is
+// never imported on Vercel, where its platform binary is often missing from the function bundle.
+import { createClient as createRemoteClient, type Client, type InValue } from '@libsql/client/web';
 import { mkdirSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { env } from './env.js';
 
 let client: Client | undefined;
@@ -85,10 +89,16 @@ export function db(): Client {
   if (!client) {
     const url = env().TURSO_DATABASE_URL;
     if (url.startsWith('file:')) {
+      if (process.env.VERCEL) {
+        throw new Error('TURSO_DATABASE_URL is not set (or is a file: path). Set it to your libsql://… Turso URL in Vercel → Settings → Environment Variables, then redeploy.');
+      }
       const dir = url.slice(5).split('/').slice(0, -1).join('/');
       if (dir) mkdirSync(dir, { recursive: true });
+      const local = createRequire(import.meta.url)('@libsql/client') as { createClient: typeof createRemoteClient };
+      client = local.createClient({ url });
+    } else {
+      client = createRemoteClient({ url, authToken: env().TURSO_AUTH_TOKEN });
     }
-    client = createClient({ url, authToken: env().TURSO_AUTH_TOKEN });
   }
   return client;
 }
