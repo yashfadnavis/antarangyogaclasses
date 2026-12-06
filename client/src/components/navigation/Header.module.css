@@ -16,9 +16,9 @@
 }
 
 .header[data-solid] {
-  background: color-mix(in oklab, var(--ivory) 94%, transparent);
-  backdrop-filter: saturate(1.2) blur(10px);
-  -webkit-backdrop-filter: saturate(1.2) blur(10px);
+  /* Solid, not a live backdrop blur: blurring the page behind a fixed bar on every scroll frame
+     made scrolling stutter on laptops and phones. */
+  background: var(--ivory);
   box-shadow: 0 1px 0 var(--line);
 }
 

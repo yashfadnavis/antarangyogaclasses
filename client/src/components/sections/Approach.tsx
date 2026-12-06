@@ -17,7 +17,7 @@ export default function Approach() {
         <div className={styles.lead}>
           <Lines id="approach-title" className={`t-h1 ${styles.title}`} lines={['Less effort,', 'more attention.']} />
           <div className={styles.media} data-reveal="image">
-            <div data-parallax="10" className={styles.parallax}>
+            <div>
               <Picture slot="approach" sizes="(min-width: 1024px) 30vw, 80vw" />
             </div>
           </div>

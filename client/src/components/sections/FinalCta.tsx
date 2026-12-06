@@ -18,7 +18,8 @@ export default function FinalCta({ title = ['Your journey inward', 'begins here.
       gsap.fromTo(
         line.current,
         { strokeDashoffset: 1 },
-        { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: root.current, start: 'top 85%', end: 'center 45%', scrub: 0.8 } },
+        // Drawn once on entry, not scrubbed: a scrubbed SVG stroke repaints on every scroll frame.
+        { strokeDashoffset: 0, duration: 2.4, ease: 'power2.inOut', scrollTrigger: { trigger: root.current, start: 'top 75%', once: true } },
       );
     },
     { scope: root },

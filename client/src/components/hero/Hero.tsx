@@ -16,23 +16,15 @@ export default function Hero() {
   useGSAP(
     () => {
       if (motionDisabled()) return;
-      const q = gsap.utils.selector(root);
       // The headline, arch and copy enter with CSS animations (they start on first paint, so LCP never waits for JS).
       // GSAP adds the parts that need it: the spiral drawing in, and scroll-linked motion.
       gsap.fromTo(spiral.current, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.4, ease: 'power2.inOut', delay: 0.2 });
 
-      // Gentle drift of the image as the hero scrolls away.
-      gsap.to(q(`.${styles.archInner}`), {
-        yPercent: 8,
-        ease: 'none',
-        scrollTrigger: { trigger: root.current, start: 'top top', end: 'bottom top', scrub: 0.6 },
-      });
-
-      // Scroll indicator: the small spiral fills in as the page is read.
+      // Scroll cue: the small (40px) spiral fills as the hero scrolls away; it stops updating once the hero is gone.
       gsap.fromTo(
         progress.current,
         { strokeDashoffset: 1 },
-        { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: 0.4 } },
+        { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: root.current, start: 'top top', end: 'bottom top', scrub: true } },
       );
     },
     { scope: root },

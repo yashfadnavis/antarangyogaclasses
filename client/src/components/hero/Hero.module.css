@@ -15,19 +15,19 @@
 /* Entrance: pure CSS, runs from first paint (no JS gate), disabled by the global reduced-motion rule.
    Elements start partly visible so the largest paint is not delayed. */
 :global(.js-motion) .title :global(.line) > span {
-  animation: hero-line 1.2s var(--ease-out) both;
+  animation: hero-line 1.2s var(--ease-out) backwards;
 }
 :global(.js-motion) .title :global(.line:nth-child(2)) > span {
   animation-delay: 0.1s;
 }
 :global(.js-motion) .archWrap {
-  animation: hero-arch 1.6s var(--ease-inout) both;
+  animation: hero-arch 1.6s var(--ease-inout) backwards;
 }
 :global(.js-motion) .archInner {
-  animation: hero-zoom 2.2s var(--ease-soft) both;
+  animation: hero-zoom 2.2s var(--ease-soft) backwards;
 }
 :global(.js-motion) .hero [data-hero-fade] {
-  animation: hero-fade 1s var(--ease-soft) both;
+  animation: hero-fade 1s var(--ease-soft) backwards;
   animation-delay: 0.7s;
 }
 :global(.js-motion) .hero [data-hero-fade] + [data-hero-fade] {
