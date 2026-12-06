@@ -1,5 +1,5 @@
-import { query } from './_lib/db';
-import { json } from './_lib/http';
+import { query } from './_lib/db.js';
+import { json } from './_lib/http.js';
 
 /** GET /api/health: uptime check; reports database reachability. */
 export async function GET(): Promise<Response> {

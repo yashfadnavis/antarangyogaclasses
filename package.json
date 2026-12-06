@@ -10,7 +10,7 @@
     "dev": "npm -w client run dev",
     "build": "npm -w client run build && npm -w client run build:ssr && node tools/finalize-build.mjs",
     "start": "tsx tools/serve-local.ts",
-    "test": "vitest run && npm -w client test",
+    "test": "node tools/check-functions.mjs && vitest run && npm -w client test",
     "typecheck": "tsc -p tsconfig.json && npm -w client run lint",
     "e2e": "npm run build && playwright test -c tests/playwright.config.ts",
     "sweep": "node tools/screenshot-sweep.mjs",

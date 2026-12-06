@@ -1,9 +1,9 @@
 import { put } from '@vercel/blob';
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { requireAdmin } from '../_lib/auth';
-import { env, isProduction } from '../_lib/env';
-import { HttpError, handle, json } from '../_lib/http';
+import { requireAdmin } from '../_lib/auth.js';
+import { env, isProduction } from '../_lib/env.js';
+import { HttpError, handle, json } from '../_lib/http.js';
 
 const MAX_BYTES = 4 * 1024 * 1024; // Vercel function request bodies are capped at 4.5 MB; the admin resizes images first.
 const TYPES: Record<string, string> = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/avif': 'avif' };

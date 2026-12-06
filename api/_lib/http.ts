@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
-import { env } from './env';
-import { query, run } from './db';
+import { env } from './env.js';
+import { query, run } from './db.js';
 
 export class HttpError extends Error {
   constructor(

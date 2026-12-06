@@ -2,9 +2,9 @@ import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { siteUrl } from './_lib/env';
-import { handle } from './_lib/http';
-import { getPublishedPost, listPosts, listPrograms } from './_lib/content';
+import { siteUrl } from './_lib/env.js';
+import { handle } from './_lib/http.js';
+import { getPublishedPost, listPosts, listPrograms } from './_lib/content.js';
 
 type Render = (url: string, data: unknown, site: string) => Promise<{ html: string; head: string; status: number; redirect?: string }>;
 

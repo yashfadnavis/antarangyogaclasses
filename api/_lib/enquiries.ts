@@ -1,5 +1,5 @@
-import { newId, nowIso, query, run } from './db';
-import type { EnquiryInput } from './enquiry-schema';
+import { newId, nowIso, query, run } from './db.js';
+import type { EnquiryInput } from './enquiry-schema.js';
 
 export const ENQUIRY_STATUSES = ['new', 'contacted', 'enrolled', 'closed'] as const;
 export type EnquiryStatus = (typeof ENQUIRY_STATUSES)[number];

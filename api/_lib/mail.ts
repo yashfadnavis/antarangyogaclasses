@@ -1,6 +1,6 @@
 import { Resend } from 'resend';
-import { env } from './env';
-import type { EnquiryInput } from './enquiry-schema';
+import { env } from './env.js';
+import type { EnquiryInput } from './enquiry-schema.js';
 
 let resend: Resend | null | undefined;
 function client(): Resend | null {

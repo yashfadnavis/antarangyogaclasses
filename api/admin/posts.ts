@@ -1,7 +1,7 @@
-import { requireAdmin } from '../_lib/auth';
-import { HttpError, handle, json, readJson } from '../_lib/http';
-import { deletePost, getPostById, listPosts, postDto, savePost } from '../_lib/content';
-import { pingIndexNow } from '../_lib/indexnow';
+import { requireAdmin } from '../_lib/auth.js';
+import { HttpError, handle, json, readJson } from '../_lib/http.js';
+import { deletePost, getPostById, listPosts, postDto, savePost } from '../_lib/content.js';
+import { pingIndexNow } from '../_lib/indexnow.js';
 
 const idOf = (req: Request) => new URL(req.url).searchParams.get('id') ?? undefined;
 const changed = (slug: string, prev?: string | null) => ['/blog', `/blog/${slug}`, ...(prev ? [`/blog/${prev}`] : []), '/sitemap.xml'];

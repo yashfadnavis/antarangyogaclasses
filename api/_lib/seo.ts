@@ -1,5 +1,5 @@
-import { STATIC_ROUTES } from '../../client/src/lib/routes';
-import { listPosts, listPrograms } from './content';
+import { STATIC_ROUTES } from '../../client/src/lib/routes.js';
+import { listPosts, listPrograms } from './content.js';
 
 const xml = (s: string) => s.replace(/[<>&'"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' })[c]!);
 

@@ -1,6 +1,6 @@
 import { z } from 'zod';
-import { clearedCookie, currentAdmin, sessionCookie, verifyLogin } from '../_lib/auth';
-import { HttpError, assertSameOrigin, handle, json, readJson } from '../_lib/http';
+import { clearedCookie, currentAdmin, sessionCookie, verifyLogin } from '../_lib/auth.js';
+import { HttpError, assertSameOrigin, handle, json, readJson } from '../_lib/http.js';
 
 const Login = z.object({ email: z.string().max(200), password: z.string().min(1).max(200) });
 

@@ -1,6 +1,6 @@
 import { createClient, type Client, type InValue } from '@libsql/client';
 import { mkdirSync } from 'node:fs';
-import { env } from './env';
+import { env } from './env.js';
 
 let client: Client | undefined;
 let migrated: Promise<void> | undefined;

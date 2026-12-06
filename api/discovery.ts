@@ -1,6 +1,6 @@
-import { env, siteUrl } from './_lib/env';
-import { handle, text } from './_lib/http';
-import { llmsTxt, robotsTxt, rssXml, sitemapXml } from './_lib/seo';
+import { env, siteUrl } from './_lib/env.js';
+import { handle, text } from './_lib/http.js';
+import { llmsTxt, robotsTxt, rssXml, sitemapXml } from './_lib/seo.js';
 
 /**
  * GET /api/discovery?file=sitemap|robots|llms|rss|indexnow

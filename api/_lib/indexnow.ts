@@ -1,4 +1,4 @@
-import { env, siteUrl } from './env';
+import { env, siteUrl } from './env.js';
 
 /**
  * Notifies IndexNow (Bing, Yandex, Seznam, Naver; Bing's index also feeds several AI search products)

@@ -1,7 +1,7 @@
 import { z } from 'zod';
-import { newId, nowIso, query, run } from './db';
-import { HttpError } from './http';
-import { plainText, readingMinutes, renderMarkdown } from './markdown';
+import { newId, nowIso, query, run } from './db.js';
+import { HttpError } from './http.js';
+import { plainText, readingMinutes, renderMarkdown } from './markdown.js';
 
 /* ───────── shared helpers ───────── */
 

@@ -1,8 +1,8 @@
 import bcrypt from 'bcryptjs';
 import { SignJWT, jwtVerify } from 'jose';
 import { timingSafeEqual } from 'node:crypto';
-import { env, isProduction } from './env';
-import { HttpError, assertSameOrigin, clientIp, hashIp, rateLimit } from './http';
+import { env, isProduction } from './env.js';
+import { HttpError, assertSameOrigin, clientIp, hashIp, rateLimit } from './http.js';
 
 const COOKIE = 'antarang_admin';
 const SESSION_DAYS = 7;

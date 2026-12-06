@@ -1,5 +1,5 @@
-import { HttpError, handle, json } from './_lib/http';
-import { getPublishedPost, listPosts, listPrograms } from './_lib/content';
+import { HttpError, handle, json } from './_lib/http.js';
+import { getPublishedPost, listPosts, listPrograms } from './_lib/content.js';
 
 const CACHE = { 'Cache-Control': 'public, max-age=0, s-maxage=60, stale-while-revalidate=86400' };
 

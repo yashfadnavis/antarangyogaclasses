@@ -1,7 +1,7 @@
 import { z } from 'zod';
-import { requireAdmin } from '../_lib/auth';
-import { HttpError, handle, json, readJson } from '../_lib/http';
-import { ENQUIRY_STATUSES, deleteEnquiry, listEnquiries, updateEnquiry } from '../_lib/enquiries';
+import { requireAdmin } from '../_lib/auth.js';
+import { HttpError, handle, json, readJson } from '../_lib/http.js';
+import { ENQUIRY_STATUSES, deleteEnquiry, listEnquiries, updateEnquiry } from '../_lib/enquiries.js';
 
 /** GET /api/admin/enquiries?status=&q=&offset= — leads list with counts per status. Add &format=csv to download. */
 export const GET = handle(async (req) => {
