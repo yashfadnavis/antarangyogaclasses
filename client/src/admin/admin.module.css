@@ -259,13 +259,13 @@
 .formError {
   background: #f6e3dc;
   color: #7a2a1d;
-  border-left: 3px solid #a2382b;
+  border: 1px solid #e3b9ab;
 }
 
 .formOk {
   background: #e1eee9;
   color: var(--teal-ink);
-  border-left: 3px solid var(--teal);
+  border: 1px solid #b9d6cc;
 }
 
 .error {
@@ -845,8 +845,15 @@
   overflow: hidden;
 }
 
-.lead[data-status='new'] {
-  border-left: 3px solid var(--terracotta);
+.lead[data-status='new'] .leadName::before {
+  content: '';
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: var(--terracotta);
+  vertical-align: 0.1em;
 }
 
 .leadHead {
