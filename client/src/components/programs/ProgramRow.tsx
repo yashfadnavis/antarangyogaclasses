@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import Picture from '../media/Picture';
+import { ContentImage } from '../media/RemoteImage';
 import { SampleTag } from '../common/Notices';
 import { formatList, LEVEL_LABEL, type Program } from '../../content';
 import styles from './ProgramRow.module.css';
@@ -10,7 +10,7 @@ export default function ProgramRow({ program, headingLevel = 3 }: { program: Pro
   return (
     <article className={styles.row} data-reveal="fade">
       <div className={styles.thumb}>
-        <Picture slot={program.image.slot} sizes="(min-width: 768px) 10rem, 28vw" />
+        <ContentImage url={program.imageUrl} alt={program.imageAlt} slot={`program-${program.slug}`} sizes="(min-width: 768px) 10rem, 28vw" />
       </div>
       <div className={styles.main}>
         <H className={styles.name}>

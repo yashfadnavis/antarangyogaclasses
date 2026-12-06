@@ -15,16 +15,17 @@ import './styles/typography.css';
 import './styles/utilities.css';
 
 import App from './app/App';
+import { readEmbeddedData } from './content';
 
 const container = document.getElementById('root')!;
 const app = (
   <StrictMode>
-    <App />
+    <App initial={readEmbeddedData()} />
   </StrictMode>
 );
 
-// Production pages are prerendered (tools/prerender.mjs): hydrate them so React adopts the existing DOM
-// instead of repainting it (repainting would push Largest Contentful Paint back to when JS finishes).
+// Public pages are server-rendered (api/render.ts): hydrate them so React adopts the existing DOM instead of
+// repainting it (repainting would push Largest Contentful Paint back to when JS finishes). The admin is client-only.
 if (container.hasChildNodes()) {
   hydrateRoot(container, app, {
     onRecoverableError: (err) => {

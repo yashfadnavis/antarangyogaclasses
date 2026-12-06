@@ -17,11 +17,14 @@ export type ImageRef = {
   slot: string;
 };
 
+/** A yoga program / service page. Created in the admin panel and stored in the database (shape of api/_lib/content.ts programDto). */
 export type Program = Publishable & {
+  id?: string;
   slug: string;
   name: string;
   summary: string;
-  description: string[];
+  /** Sanitised HTML rendered from the admin's markdown. */
+  bodyHtml: string;
   levels: Level[];
   durationMin?: number;
   formats: Format[];
@@ -29,8 +32,31 @@ export type Program = Publishable & {
   approach: string;
   benefits: string[];
   suitableFor: string[];
-  image: ImageRef;
+  imageUrl?: string | null;
+  imageAlt?: string;
+  seoTitle?: string | null;
+  seoDescription?: string | null;
+  updatedAt?: string;
 };
+
+/** Blog post summary for listings (shape of postDto without body). */
+export type PostSummary = {
+  id: string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  coverUrl: string | null;
+  coverAlt: string;
+  tags: string[];
+  author: string | null;
+  seoTitle: string | null;
+  seoDescription: string | null;
+  publishedAt: string | null;
+  updatedAt: string;
+  readingMinutes: number;
+};
+
+export type Post = PostSummary & { bodyHtml: string };
 
 export type Weekday = 'mon' | 'tue' | 'wed' | 'thu' | 'fri' | 'sat' | 'sun';
 

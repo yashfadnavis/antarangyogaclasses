@@ -83,3 +83,87 @@
 .prose h3 {
   margin-top: 2em;
 }
+
+/* Admin-written content (journal posts, program pages): sanitised HTML from markdown. */
+.rich-text {
+  font-size: var(--fs-body);
+  line-height: 1.75;
+  color: var(--ink);
+}
+.rich-text > * + * {
+  margin-top: 1.15em;
+}
+.rich-text h2,
+.rich-text h3,
+.rich-text h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--teal);
+  margin-top: 2em;
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+  text-wrap: balance;
+}
+.rich-text h2 {
+  font-size: var(--fs-h3);
+}
+.rich-text h3 {
+  font-size: 1.5rem;
+}
+.rich-text h4 {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+.rich-text a {
+  color: var(--teal-ink);
+  text-decoration-color: color-mix(in oklab, var(--teal) 45%, transparent);
+}
+.rich-text a:hover {
+  text-decoration-color: currentColor;
+}
+.rich-text ul,
+.rich-text ol {
+  padding-left: 1.2rem;
+}
+.rich-text li + li {
+  margin-top: 0.35em;
+}
+.rich-text li::marker {
+  color: var(--terracotta);
+}
+.rich-text blockquote {
+  margin-inline: 0;
+  padding-left: var(--space-5);
+  border-left: 1px solid var(--terracotta);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+.rich-text img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-m);
+}
+.rich-text hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin-block: 2.5em;
+}
+.rich-text code {
+  font-size: 0.9em;
+  padding: 0.1em 0.35em;
+  background: var(--sand);
+  border-radius: var(--radius-s);
+}
+.rich-text table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-small);
+}
+.rich-text th,
+.rich-text td {
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}

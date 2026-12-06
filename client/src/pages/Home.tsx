@@ -9,6 +9,7 @@ import InstructorTeaser from '../components/sections/InstructorTeaser';
 import Atmosphere from '../components/sections/Atmosphere';
 import Testimonials from '../components/sections/Testimonials';
 import SchedulePreview from '../components/sections/SchedulePreview';
+import JournalPreview from '../components/sections/JournalPreview';
 import FinalCta from '../components/sections/FinalCta';
 import { useScrollReveal } from '../components/motion/useScrollReveal';
 import { useHeaderTone } from '../app/chrome';
@@ -37,6 +38,7 @@ export default function Home() {
       <Atmosphere />
       <Testimonials />
       <SchedulePreview />
+      <JournalPreview />
       <FinalCta />
     </div>
   );

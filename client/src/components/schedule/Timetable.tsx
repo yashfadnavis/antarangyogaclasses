@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { SampleTag } from '../common/Notices';
-import { FORMAT_LABEL, WEEKDAYS, selectPrograms, type Format, type ScheduleSlot } from '../../content';
+import { FORMAT_LABEL, WEEKDAYS, usePrograms, type Format, type ScheduleSlot } from '../../content';
 import { enquiryPath } from '../../lib/routes';
 import styles from './Timetable.module.css';
 
@@ -18,7 +18,7 @@ function fmt12(t: string) {
 
 /** Weekly timetable: a 7-column week on wide screens, a day-by-day list on phones. Booking is by enquiry. */
 export default function Timetable({ slots, format, compact = false }: { slots: ScheduleSlot[]; format?: Format; compact?: boolean }) {
-  const programs = new Map(selectPrograms().map((p) => [p.slug, p]));
+  const programs = new Map((usePrograms() ?? []).map((p) => [p.slug, p]));
   const shown = slots.filter((s) => !format || s.format === format).sort((a, b) => a.start.localeCompare(b.start));
   const anySample = shown.some((s) => s.sample);
 

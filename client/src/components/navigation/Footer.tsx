@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom';
 import Logo from '../brand/Logo';
 import SpiralLine from '../brand/SpiralLine';
-import { business, factValue, selectPrograms } from '../../content';
+import { business, factValue, usePrograms } from '../../content';
 import { NAV, SECONDARY_NAV } from '../../lib/routes';
 import { contact, hasWhatsApp, telHref, whatsAppHref } from '../../lib/contact';
 import styles from './Footer.module.css';
 
 export default function Footer() {
-  const programs = selectPrograms().slice(0, 5);
+  const programs = (usePrograms() ?? []).slice(0, 5);
   const address = factValue(business.address);
   const socials = [
     ['Instagram', factValue(business.instagram)],

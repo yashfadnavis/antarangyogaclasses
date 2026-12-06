@@ -4,92 +4,10 @@
  * None of this is real Antarang information. Every item is flagged `sample: true`
  * and the UI shows a "Sample" tag on it. Production builds refuse demo mode (see vite.config.ts).
  */
-import type { Instructor, PricePlan, Program, ScheduleSlot } from './types';
+// Sample programs and a sample article are seeded into the local database instead: npm run db:seed (tools/seed-dev.ts).
+import type { Instructor, PricePlan, ScheduleSlot } from './types';
 
 const s = { status: 'confirmed' as const, sample: true };
-
-export const demoPrograms: Program[] = [
-  {
-    ...s,
-    slug: 'foundations',
-    name: 'Foundations',
-    summary: 'A slow, well-explained first step into yoga: posture, breath and rest.',
-    description: [
-      'Foundations is for anyone starting out or returning after a long break. Each class takes a small number of postures and teaches them properly, with time to ask questions.',
-      'You will learn how to use your breath, how to adapt a pose to your body, and how to rest.',
-    ],
-    levels: ['beginner', 'returning'],
-    durationMin: 60,
-    formats: ['studio', 'online'],
-    onlineFormats: ['live-group', 'on-demand'],
-    approach: 'Slow pace, clear instruction, props for support, plenty of rest.',
-    benefits: ['A safe starting point for a regular practice', 'Better awareness of posture and breath', 'Confidence to join other classes'],
-    suitableFor: ['Complete beginners', 'People returning after a break', 'Anyone who prefers a gentle pace'],
-    image: { slot: 'program-foundations' },
-  },
-  {
-    ...s,
-    slug: 'hatha',
-    name: 'Hatha',
-    summary: 'Traditional postures held with steady breath, building strength and balance.',
-    description: [
-      'A classical practice that moves between standing, seated and balancing postures, held for several breaths.',
-      'Each class closes with breathing practice and relaxation.',
-    ],
-    levels: ['beginner', 'intermediate'],
-    durationMin: 75,
-    formats: ['studio', 'online'],
-    onlineFormats: ['live-group', 'live-1to1'],
-    approach: 'Steady holds, alignment cues and breath awareness.',
-    benefits: ['Builds strength and stability', 'Develops balance and focus', 'Encourages a calmer breath'],
-    suitableFor: ['Students with a little experience', 'Beginners who enjoy a steady pace'],
-    image: { slot: 'program-hatha' },
-  },
-  {
-    ...s,
-    slug: 'vinyasa',
-    name: 'Vinyasa Flow',
-    summary: 'Breath-led sequences that move continuously, for a stronger, warming practice.',
-    description: ['Postures linked into flowing sequences, each movement on an inhale or an exhale.', 'Expect to work hard and to finish with a long rest.'],
-    levels: ['intermediate', 'experienced'],
-    durationMin: 60,
-    formats: ['studio'],
-    approach: 'Continuous movement synchronised with breath, with options to make it harder or easier.',
-    benefits: ['Builds stamina and strength', 'Develops coordination', 'A focused, moving meditation'],
-    suitableFor: ['Regular practitioners', 'Experienced students'],
-    image: { slot: 'program-vinyasa' },
-  },
-  {
-    ...s,
-    slug: 'pranayama-meditation',
-    name: 'Pranayama & Meditation',
-    summary: 'Breathing techniques and guided stillness, practised seated or lying down.',
-    description: ['A quiet class for learning traditional breathing practices and simple meditation techniques you can use every day.'],
-    levels: ['beginner', 'returning', 'intermediate', 'experienced'],
-    durationMin: 45,
-    formats: ['online'],
-    onlineFormats: ['live-group', 'on-demand'],
-    approach: 'Seated practice, clear guidance, no physical demands.',
-    benefits: ['Tools to settle the mind', 'Greater awareness of breathing habits', 'A daily practice you can do anywhere'],
-    suitableFor: ['All levels', 'Anyone who wants a quieter practice'],
-    image: { slot: 'program-pranayama' },
-  },
-  {
-    ...s,
-    slug: 'private',
-    name: 'One-to-one sessions',
-    summary: 'A practice built around you, in the studio or live online.',
-    description: ['Private sessions focus on your goals, experience and any limitations, at a time that suits you.'],
-    levels: ['beginner', 'returning', 'intermediate', 'experienced'],
-    durationMin: 60,
-    formats: ['studio', 'online'],
-    onlineFormats: ['live-1to1'],
-    approach: 'Personal attention and a plan you can continue at home.',
-    benefits: ['Fully personalised guidance', 'Flexible timing', 'Steady progress with feedback'],
-    suitableFor: ['Anyone wanting individual attention', 'People with specific goals'],
-    image: { slot: 'program-private' },
-  },
-];
 
 export const demoSchedule: ScheduleSlot[] = [
   { ...s, id: 'd1', day: 'mon', start: '06:30', durationMin: 60, programSlug: 'foundations', format: 'studio' },

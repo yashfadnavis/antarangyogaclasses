@@ -9,7 +9,7 @@ import { PendingNotice } from '../components/common/Notices';
 import FinalCta from '../components/sections/FinalCta';
 import { useScrollReveal } from '../components/motion/useScrollReveal';
 import { useHeaderTone } from '../app/chrome';
-import { ONLINE_FORMAT_LABEL, business, factValue, filterPrograms, selectPrograms, selectSchedule, type OnlineFormat } from '../content';
+import { ONLINE_FORMAT_LABEL, business, factValue, filterPrograms, usePrograms, selectSchedule, type OnlineFormat } from '../content';
 import { enquiryPath } from '../lib/routes';
 import { useSeo } from '../lib/seo';
 import styles from './Online.module.css';
@@ -48,7 +48,7 @@ export default function Online() {
 
   const formats = factValue(business.onlineFormats) ?? [];
   const platform = factValue(business.onlinePlatform);
-  const programs = filterPrograms(selectPrograms(), { format: 'online' });
+  const programs = filterPrograms(usePrograms() ?? [], { format: 'online' });
   const slots = selectSchedule().filter((s) => s.format === 'online');
 
   return (

@@ -2,11 +2,11 @@ import Lines from '../motion/Lines';
 import ProgramRow from '../programs/ProgramRow';
 import { ButtonLink } from '../common/Button';
 import { PendingNotice } from '../common/Notices';
-import { selectPrograms } from '../../content';
+import { usePrograms } from '../../content';
 import styles from './ProgramsPreview.module.css';
 
 export default function ProgramsPreview() {
-  const programs = selectPrograms();
+  const programs = usePrograms() ?? [];
   return (
     <section className={`section surface-ivory ${styles.wrap}`} aria-labelledby="programs-title">
       <div className="container">

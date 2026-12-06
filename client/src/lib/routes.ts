@@ -10,6 +10,7 @@ export const NAV = [
 export const SECONDARY_NAV = [
   { to: '/instructors', label: 'Instructors' },
   { to: '/gallery', label: 'Gallery' },
+  { to: '/blog', label: 'Journal' },
   { to: '/faq', label: 'FAQ' },
 ] as const;
 

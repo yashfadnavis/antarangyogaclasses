@@ -2,28 +2,49 @@
   "name": "antarang-yoga",
   "private": true,
   "version": "1.0.0",
-  "description": "Antarang Yoga Classes website: React client + Express enquiry API",
+  "description": "Antarang Yoga Classes website: React (server-rendered) + Vercel Functions, Turso, Resend, Vercel Blob",
   "workspaces": [
-    "client",
-    "server"
+    "client"
   ],
   "scripts": {
-    "dev": "concurrently -n api,web -c cyan,magenta \"npm -w server run dev\" \"npm -w client run dev\"",
-    "build": "npm -w client run build && node tools/prerender.mjs && npm -w server run build",
-    "start": "npm -w server run start",
-    "test": "npm -w server test && npm -w client test",
+    "dev": "npm -w client run dev",
+    "build": "npm -w client run build && npm -w client run build:ssr && node tools/finalize-build.mjs",
+    "start": "tsx tools/serve-local.ts",
+    "test": "vitest run && npm -w client test",
+    "typecheck": "tsc -p tsconfig.json && npm -w client run lint",
     "e2e": "playwright test -c tests/playwright.config.ts",
-    "sweep": "node tools/screenshot-sweep.mjs"
+    "sweep": "node tools/screenshot-sweep.mjs",
+    "db:seed": "tsx --env-file-if-exists=.env tools/seed-dev.ts",
+    "admin:hash": "tsx tools/admin-hash.ts"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/sanitize-html": "^2.16.2",
     "concurrently": "^10.1.0",
     "lighthouse": "^13.7.0",
-    "sharp": "^0.35.6"
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
     "mongodb-memory-server": false
-  }
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "@vercel/blob": "^2.9.0",
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.0",
+    "marked": "^18.4.0",
+    "resend": "^6.42.0",
+    "sanitize-html": "^2.18.2",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "zod": "$zod"
+  },
+  "type": "module"
 }

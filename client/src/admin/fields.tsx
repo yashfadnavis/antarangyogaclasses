@@ -1,0 +1,116 @@
+import { useRef, useState, type ReactNode } from 'react';
+import { ImagePlus, X } from 'lucide-react';
+import { uploadImage, ApiError } from './api';
+import styles from './admin.module.css';
+
+export function Field({ label, hint, error, children, count }: { label: string; hint?: string; error?: string; children: ReactNode; count?: { value: number; max: number } }) {
+  return (
+    <label className={styles.field} data-invalid={Boolean(error) || undefined}>
+      <span className={styles.labelRow}>
+        {label}
+        {count ? (
+          <small className={styles.counter} data-over={count.value > count.max || undefined}>
+            {count.value}/{count.max}
+          </small>
+        ) : null}
+      </span>
+      {hint ? <small className={styles.hint}>{hint}</small> : null}
+      {children}
+      {error ? <small className={styles.error}>{error}</small> : null}
+    </label>
+  );
+}
+
+/** One item per line: for lists like benefits or tags. */
+export function LinesField({ label, hint, value, onChange, error }: { label: string; hint?: string; value: string[]; onChange: (v: string[]) => void; error?: string }) {
+  const [text, setText] = useState(value.join('\n'));
+  return (
+    <Field label={label} hint={hint} error={error}>
+      <textarea rows={Math.max(3, value.length + 1)} value={text} onChange={(e) => setText(e.target.value)} onBlur={() => onChange(text.split('\n').map((s) => s.trim()).filter(Boolean))} />
+    </Field>
+  );
+}
+
+export function ImageField({ label, url, alt, onChange, error }: { label: string; url: string | null; alt: string; onChange: (url: string | null, alt: string) => void; error?: string }) {
+  const input = useRef<HTMLInputElement>(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+
+  async function pick(file: File) {
+    setBusy(true);
+    setErr(null);
+    try {
+      onChange(await uploadImage(file), alt);
+    } catch (e) {
+      setErr(e instanceof ApiError ? e.message : 'Upload failed.');
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className={styles.field}>
+      <span>{label}</span>
+      <div className={styles.imageField}>
+        {url ? (
+          <div className={styles.imagePreview}>
+            <img src={url} alt="" />
+            <button type="button" className={styles.imageRemove} onClick={() => onChange(null, alt)} aria-label="Remove image">
+              <X />
+            </button>
+          </div>
+        ) : null}
+        <button type="button" className={styles.ghostBtn} onClick={() => input.current?.click()} disabled={busy}>
+          <ImagePlus aria-hidden="true" /> {busy ? 'Uploading…' : url ? 'Replace image' : 'Upload image'}
+        </button>
+        <input ref={input} type="file" accept="image/jpeg,image/png,image/webp" hidden onChange={(e) => e.target.files?.[0] && pick(e.target.files[0])} />
+      </div>
+      {url ? (
+        <Field label="Image description (alt text)" hint="Describe what the photo shows, for screen readers and search engines.">
+          <input value={alt} maxLength={250} onChange={(e) => onChange(url, e.target.value)} />
+        </Field>
+      ) : null}
+      {err || error ? <small className={styles.error} role="alert">{err ?? error}</small> : null}
+    </div>
+  );
+}
+
+/** How the page will look in a Google result, with length guidance. */
+export function SeoPanel({
+  path,
+  title,
+  description,
+  fallbackTitle,
+  fallbackDescription,
+  onTitle,
+  onDescription,
+  errors,
+}: {
+  path: string;
+  title: string;
+  description: string;
+  fallbackTitle: string;
+  fallbackDescription: string;
+  onTitle: (v: string) => void;
+  onDescription: (v: string) => void;
+  errors: Record<string, string>;
+}) {
+  const site = typeof window !== 'undefined' ? window.location.host : 'yourdomain';
+  const shownTitle = `${title || fallbackTitle} | Antarang Yoga Classes`;
+  return (
+    <section className={styles.panel} aria-labelledby="seo-title">
+      <h2 id="seo-title" className={styles.h2}>Search appearance</h2>
+      <div className={styles.serp} aria-hidden="true">
+        <p className={styles.serpUrl}>{site}{path}</p>
+        <p className={styles.serpTitle}>{shownTitle.length > 62 ? `${shownTitle.slice(0, 60)}…` : shownTitle}</p>
+        <p className={styles.serpDesc}>{(description || fallbackDescription || 'Add a description…').slice(0, 160)}</p>
+      </div>
+      <Field label="Search title (optional)" hint="Leave empty to use the page title." count={{ value: title.length, max: 60 }} error={errors.seoTitle}>
+        <input value={title} maxLength={70} onChange={(e) => onTitle(e.target.value)} />
+      </Field>
+      <Field label="Search description (optional)" hint="One or two sentences that make someone want to click. Leave empty to use the summary." count={{ value: description.length, max: 160 }} error={errors.seoDescription}>
+        <textarea rows={3} value={description} maxLength={170} onChange={(e) => onDescription(e.target.value)} />
+      </Field>
+    </section>
+  );
+}

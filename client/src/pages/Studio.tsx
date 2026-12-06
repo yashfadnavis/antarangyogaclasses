@@ -8,7 +8,7 @@ import { ButtonA, ButtonLink } from '../components/common/Button';
 import { PendingNotice } from '../components/common/Notices';
 import FinalCta from '../components/sections/FinalCta';
 import { useScrollReveal } from '../components/motion/useScrollReveal';
-import { business, factValue, filterPrograms, selectPrograms, selectSchedule } from '../content';
+import { business, factValue, filterPrograms, usePrograms, selectSchedule } from '../content';
 import { enquiryPath } from '../lib/routes';
 import { useSeo } from '../lib/seo';
 import styles from './Studio.module.css';
@@ -29,7 +29,7 @@ export default function Studio() {
   const scope = useRef<HTMLDivElement>(null);
   useScrollReveal(scope);
 
-  const programs = filterPrograms(selectPrograms(), { format: 'studio' });
+  const programs = filterPrograms(usePrograms() ?? [], { format: 'studio' });
   const slots = selectSchedule().filter((s) => s.format === 'studio');
   const address = factValue(business.address);
   const directions = factValue(business.directions);

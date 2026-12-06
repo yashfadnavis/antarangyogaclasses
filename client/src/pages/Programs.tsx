@@ -5,7 +5,7 @@ import ProgramRow from '../components/programs/ProgramRow';
 import { PendingNotice } from '../components/common/Notices';
 import FinalCta from '../components/sections/FinalCta';
 import { useScrollReveal } from '../components/motion/useScrollReveal';
-import { FORMAT_LABEL, LEVEL_LABEL, filterPrograms, selectPrograms, type Format, type Level } from '../content';
+import { FORMAT_LABEL, LEVEL_LABEL, filterPrograms, usePrograms, type Format, type Level } from '../content';
 import { useSeo } from '../lib/seo';
 import styles from './Programs.module.css';
 
@@ -19,7 +19,8 @@ export default function Programs() {
   });
   const scope = useRef<HTMLDivElement>(null);
   const [params, setParams] = useSearchParams();
-  const all = selectPrograms();
+  const loaded = usePrograms();
+  const all = useMemo(() => loaded ?? [], [loaded]);
 
   // Filters only offer values that actually exist in the data.
   const levels = LEVEL_ORDER.filter((l) => all.some((p) => p.levels.includes(l)));

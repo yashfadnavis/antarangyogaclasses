@@ -1,7 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
 import { useLocation, useSearchParams } from 'react-router-dom';
 import { Button, ButtonA } from '../common/Button';
-import { ONLINE_FORMAT_LABEL, selectPrograms } from '../../content';
+import { ONLINE_FORMAT_LABEL, usePrograms } from '../../content';
 import { submitEnquiry, type SubmitResult } from '../../lib/api';
 import { validateAll, validateField, type EnquiryForm as Form, type FieldErrors } from '../../lib/validation';
 import { contact, hasWhatsApp, telHref, whatsAppHref } from '../../lib/contact';
@@ -34,7 +34,7 @@ export default function EnquiryForm() {
   const { pathname } = useLocation();
   const uid = useId();
   const id = (k: string) => `${uid}-${k}`;
-  const programs = selectPrograms();
+  const programs = usePrograms() ?? [];
 
   const initial = useMemo<Form>(() => {
     const format = params.get('format');

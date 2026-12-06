@@ -16,3 +16,8 @@ tools/.image-cache/
 docs/research/screenshots/
 docs/research/text/
 docs/qa/round-*/
+
+.data/
+client/dist-server/
+client/public/uploads/
+.vercel/

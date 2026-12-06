@@ -155,3 +155,8 @@
     top: calc(var(--header-h) + 1.5rem);
   }
 }
+
+.loading {
+  min-height: 100vh;
+  background: var(--sand);
+}

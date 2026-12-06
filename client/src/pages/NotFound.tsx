@@ -3,11 +3,12 @@ import SpiralMark from '../components/brand/SpiralMark';
 import { ButtonLink } from '../components/common/Button';
 import { useHeaderTone } from '../app/chrome';
 import { NAV } from '../lib/routes';
-import { useSeo } from '../lib/seo';
+import { useHttpStatus, useSeo } from '../lib/seo';
 import styles from './NotFound.module.css';
 
 export default function NotFound() {
   useHeaderTone('dark');
+  useHttpStatus(404);
   useSeo({ title: 'Page not found', path: '/404', description: 'This page could not be found.', noindex: true });
   return (
     <section className={`surface-deep ${styles.wrap}`} data-surface="dark" aria-labelledby="nf-title">
