@@ -1119,5 +1119,11 @@
     "category": "studio",
     "maxWidth": 1200,
     "file": "maps/m72.jpg"
+  },
+  "instructor-megha": {
+    "file": "WhatsApp Image 2026-12-14 at 20.16.35.jpeg",
+    "ratio": 0.8,
+    "position": "centre",
+    "alt": "Founder and teacher Megha Fadnavis seated in a yoga twist on a purple mat in the studio, in front of the Om mural"
   }
 }

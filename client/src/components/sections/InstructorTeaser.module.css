@@ -1,25 +1,37 @@
-.grid {
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-5);
+  margin-bottom: var(--space-7);
+}
+
+.head h2 {
+  color: var(--teal-ink);
+}
+
+.team {
   display: grid;
-  gap: var(--space-7);
-  align-items: center;
+  gap: var(--space-8);
+}
+
+.person {
+  display: grid;
+  gap: var(--space-5);
+  justify-items: center;
+  text-align: center;
 }
 
 .portrait {
   clip-path: url(#ellipse);
-  width: min(80%, 26rem);
-  justify-self: center;
+  width: min(78%, 22rem);
 }
 
 .copy {
   display: grid;
-  gap: var(--space-4);
-  justify-items: start;
-  max-width: 34rem;
-}
-
-.copy h2 {
-  color: var(--teal-ink);
-  margin-bottom: var(--space-3);
+  gap: var(--space-3);
+  max-width: 30rem;
 }
 
 .name {
@@ -30,35 +42,22 @@
 }
 
 .role {
-  color: var(--muted);
+  color: var(--teal-ink);
   font-size: var(--fs-small);
-  margin-top: calc(-1 * var(--space-3));
-}
-
-.quote {
-  margin: var(--space-3) 0;
-  padding-left: var(--space-5);
-  border-left: 1px solid var(--terracotta);
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: var(--fs-2xl);
-  line-height: 1.35;
-  color: var(--ink);
+  font-weight: var(--fw-medium);
 }
 
 .intro {
   color: var(--muted);
-  margin-bottom: var(--space-3);
+  text-wrap: pretty;
 }
 
-@media (min-width: 1024px) {
-  .grid {
+@media (min-width: 768px) {
+  .team {
     grid-template-columns: 1fr 1fr;
-    gap: clamp(3rem, 8vw, 9rem);
+    gap: clamp(2rem, 6vw, 6rem);
   }
   .portrait {
-    width: 100%;
-    max-width: 30rem;
-    justify-self: end;
+    width: min(100%, 22rem);
   }
 }

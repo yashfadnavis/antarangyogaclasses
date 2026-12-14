@@ -1429,5 +1429,13 @@
     "ratio": 0.75,
     "alt": "A smiling woman seated cross-legged in the studio",
     "category": "studio"
+  },
+  "instructor-megha": {
+    "src": "/images/instructor-megha",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8005,
+    "alt": "Founder and teacher Megha Fadnavis seated in a yoga twist on a purple mat in the studio, in front of the Om mural"
   }
 }

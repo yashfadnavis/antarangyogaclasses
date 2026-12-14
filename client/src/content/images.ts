@@ -32,6 +32,7 @@ export const images: Record<string, ImageSlot> = {
   'online': { alt: 'Two students meditating on a live group video class on a phone', ratio: 3 / 5, tone: 'teal' },
   'approach': { alt: 'A student stretching his arms straight overhead on a blue mat in the studio', ratio: 3 / 4, tone: 'sand' },
   'instructor-lead': { alt: 'Instructor Yash Fadnavis in a crow-pose squat in front of the painted Om mural in the studio', ratio: 4 / 5, tone: 'teal' },
+  'instructor-megha': { alt: 'Founder and teacher Megha Fadnavis seated in a yoga twist on a purple mat in the studio, in front of the Om mural', ratio: 4 / 5, tone: 'teal' },
   'atmos-1': { alt: 'A student balancing in tree pose with palms joined at his chest', ratio: 3 / 4, tone: 'sand' },
   'atmos-2': { alt: 'A young man balancing in tree pose with his arms overhead on a balcony', ratio: 4 / 5, tone: 'sand' },
   'atmos-3': { alt: 'A woman practising alternate-nostril breathing while seated at home', ratio: 1, tone: 'sand' },

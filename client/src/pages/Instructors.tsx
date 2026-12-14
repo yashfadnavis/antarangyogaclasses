@@ -32,7 +32,7 @@ export default function Instructors() {
       <PageHeader
         title={['The people', 'who guide you.']}
         crumbs={[{ to: '/instructors', label: 'Instructors' }]}
-        intro="Good teaching makes all the difference. Here is who you will practise with, in their own words."
+        intro="Antarang Yoga Classes was founded by Megha Fadnavis. Here is who you will practise with."
       />
       <section className="section surface-ivory" style={{ paddingTop: 0 }} aria-label="Instructors">
         <div className="container">
@@ -63,7 +63,7 @@ export default function Instructors() {
                       </ul>
                     </div>
                   ) : null}
-                  {t.experienceYears ? <p className={styles.muted}>Teaching for {t.experienceYears} years.</p> : null}
+                  {t.experienceYears ? <p className={styles.muted}>More than {t.experienceYears} years of teaching.</p> : null}
                 </div>
               </article>
             ))

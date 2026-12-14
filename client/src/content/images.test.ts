@@ -31,6 +31,7 @@ describe('image registry', () => {
 
   it('shows the real instructor portrait', () => {
     expect(images['instructor-lead'].owned).toBe(true);
+    expect(images['instructor-megha'].owned).toBe(true);
   });
 
 });

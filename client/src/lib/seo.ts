@@ -128,6 +128,7 @@ export function organizationJsonLd(base = SITE_URL): Record<string, unknown> {
     ...(phone ? { telephone: phone } : {}),
     ...(email ? { email } : {}),
     ...(sameAs.length ? { sameAs } : {}),
+    founder: { '@type': 'Person', name: 'Megha Fadnavis' },
   };
   if (address) {
     out.address = {

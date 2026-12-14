@@ -11,14 +11,29 @@ import type { FaqItem, GalleryItem, Instructor, PricePlan, Program, ScheduleSlot
 export const programs: Program[] = [];
 export const schedule: ScheduleSlot[] = [];
 export const pricing: PricePlan[] = [];
+// From the owner's Google Business Profile description and their message of 2026-12-14.
 export const instructors: Instructor[] = [
+  {
+    status: 'confirmed',
+    id: 'megha-fadnavis',
+    name: 'Megha Fadnavis',
+    role: 'Founder · Meditation expert and wellness trainer',
+    intro: [
+      'Megha founded Antarang Yoga Classes in Gautam Nagar, near MP Nagar, and has been teaching yoga for more than 16 years. She leads the group classes and the meditation practice.',
+      'Alongside yoga she teaches several forms of meditation: Nadabrahma, dynamic meditation, Kundalini meditation and Swara meditation. Students know her for the personal attention she gives each person, adjusting every practice to their ability and needs.',
+    ],
+    qualifications: [],
+    experienceYears: 16,
+    image: { slot: 'instructor-megha' },
+  },
   {
     status: 'confirmed',
     id: 'yash-fadnavis',
     name: 'Yash Fadnavis',
-    role: 'Yoga instructor',
+    role: 'Yoga instructor · One-to-one personal training',
     intro: [
-      'Yash teaches with Antarang Yoga Classes in Bhopal: group classes, one-to-one sessions at home and live online classes. A fuller introduction, with his training and teaching background, is coming soon.',
+      'Yash specialises in one-to-one personal training, at home and online, shaped around what your body needs: yoga for back pain, yoga for diabetes, heart health yoga and yoga for senior citizens.',
+      'He also teaches pranayama, including Mool and Sheetali pranayama, so breathing practice becomes part of your routine.',
     ],
     qualifications: [],
     image: { slot: 'instructor-lead' },
