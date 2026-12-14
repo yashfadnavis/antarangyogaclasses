@@ -15,6 +15,7 @@ export type Business = {
   whatsapp: Fact<string>;
   email: Fact<string>;
   address: Fact<{ line1: string; line2?: string; city: string; region: string; postalCode: string; country: string }>;
+  geo: Fact<{ lat: number; lng: number }>;
   mapEmbedUrl: Fact<string>;
   mapLink: Fact<string>;
   directions: Fact<string>;
@@ -54,20 +55,22 @@ export const business: Business = {
       country: 'IN',
     },
   },
+  // Exact pin and Google Business Profile listing, from the owner's Google Maps link (2026-12-14).
+  geo: { status: 'confirmed', value: { lat: 23.2366195, lng: 77.4370673 } },
   mapEmbedUrl: {
     status: 'confirmed',
-    value: 'https://www.google.com/maps?output=embed&q=' + encodeURIComponent('Ramayan Complex, 18 JR MIG, Gautam Nagar, Govindpura, Bhopal 462023'),
+    value: 'https://maps.google.com/maps?q=23.2366195,77.4370673&z=18&output=embed',
   },
   mapLink: {
     status: 'confirmed',
-    value: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Antarang Yoga Classes, Ramayan Complex, 18 JR MIG, Gautam Nagar, Govindpura, Bhopal 462023'),
+    value: 'https://maps.google.com/?cid=15552359940454419072',
   },
   directions: pending(),
   openingHours: pending(),
   instagram: pending(),
   facebook: pending(),
   youtube: pending(),
-  googleBusinessProfile: pending(),
+  googleBusinessProfile: { status: 'confirmed', value: 'https://maps.google.com/?cid=15552359940454419072' },
   onlineFormats: { status: 'confirmed', value: ['live-group', 'live-1to1', 'on-demand'] },
   onlinePlatform: pending('Live classes run on Zoom or Google Meet; owner to confirm which.'),
   trialOffer: pending(),

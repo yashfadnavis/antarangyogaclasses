@@ -138,6 +138,8 @@ export function organizationJsonLd(base = SITE_URL): Record<string, unknown> {
       postalCode: address.postalCode,
       addressCountry: address.country,
     };
+    const geo = factValue(business.geo);
+    if (geo) out.geo = { '@type': 'GeoCoordinates', latitude: geo.lat, longitude: geo.lng };
     const map = factValue(business.mapLink);
     if (map) out.hasMap = map;
     const area = factValue(business.serviceArea);
