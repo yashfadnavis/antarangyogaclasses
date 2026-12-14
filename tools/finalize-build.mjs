@@ -18,7 +18,7 @@ const PAGES = {
   '/our-story': 'OurStory', '/programs': 'Programs', '/programs/*': 'ProgramDetail', '/studio': 'Studio', '/online': 'Online',
   '/schedule': 'Schedule', '/instructors': 'Instructors', '/gallery': 'Gallery', '/contact': 'Contact', '/faq': 'Faq',
   '/services': 'Services', '/locations': 'Locations', '/testimonials': 'TestimonialsPage',
-  '/blog': 'Blog', '/blog/*': 'BlogPost', '/privacy': 'Legal', '/terms': 'Legal', '*': 'NotFound',
+  '/blog': 'Blog', '/blog/*': 'BlogPost', '/privacy': 'Legal', '/terms': 'Legal', '*': 'CustomPage',
 };
 const manifestPath = path.join(root, 'client', 'dist', '.vite', 'manifest.json');
 const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));

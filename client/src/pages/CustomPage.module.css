@@ -1,0 +1,155 @@
+.loading {
+  min-height: 70vh;
+}
+
+.blocks {
+  display: grid;
+  gap: clamp(3rem, 2rem + 4vw, 6rem);
+  padding-block: clamp(2rem, 1.5rem + 3vw, 4.5rem) clamp(3rem, 2rem + 4vw, 6rem);
+}
+
+.blocks[data-end-cta] {
+  padding-bottom: 0;
+}
+
+.heading {
+  color: var(--brand-ink);
+  margin-bottom: var(--space-4);
+  text-wrap: balance;
+}
+
+.text {
+  max-width: 46rem;
+}
+
+.image {
+  margin: 0 auto;
+  max-width: 70rem;
+}
+
+.caption {
+  margin-top: var(--space-3);
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+.split {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.splitMedia {
+  max-width: 30rem;
+}
+
+@media (min-width: 900px) {
+  .split {
+    grid-template-columns: 5fr 6fr;
+    gap: clamp(2.5rem, 6vw, 6rem);
+  }
+  .split[data-side='right'] .splitMedia {
+    order: 2;
+  }
+}
+
+.cta {
+  padding-block: clamp(3.5rem, 2.5rem + 4vw, 6.5rem);
+}
+
+.ctaInner {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-5);
+  max-width: 52rem;
+}
+
+.ctaTitle {
+  color: var(--on-brand);
+  text-wrap: balance;
+}
+
+.ctaText {
+  color: color-mix(in oklab, var(--on-brand) 85%, transparent);
+  font-size: var(--fs-lead);
+  max-width: 40rem;
+}
+
+.faq {
+  max-width: 52rem;
+}
+
+.faqList {
+  border-top: 1px solid var(--line);
+}
+
+.faqItem {
+  border-bottom: 1px solid var(--line);
+}
+
+.q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  min-height: 3.5rem;
+  padding-block: var(--space-4);
+  font-weight: var(--fw-semibold);
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+.q::-webkit-details-marker {
+  display: none;
+}
+
+.q:hover {
+  color: var(--brand-ink);
+}
+
+.icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 1rem;
+  height: 1rem;
+}
+
+.icon::before,
+.icon::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1.5px;
+  background: currentColor;
+  transition: transform var(--dur-ui) var(--ease-out);
+}
+
+.icon::after {
+  transform: rotate(90deg);
+}
+
+details[open] .icon::after {
+  transform: rotate(0deg);
+}
+
+.a {
+  padding-bottom: var(--space-5);
+  color: var(--muted);
+  max-width: 44rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+  }
+}

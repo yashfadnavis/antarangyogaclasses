@@ -78,6 +78,25 @@ const MIGRATIONS: string[] = [
     updated_at TEXT NOT NULL
   )`,
   `CREATE INDEX IF NOT EXISTS programs_published ON programs (status, sort_order)`,
+  `CREATE TABLE IF NOT EXISTS pages (
+    id TEXT PRIMARY KEY,
+    slug TEXT NOT NULL UNIQUE,
+    title TEXT NOT NULL,
+    intro TEXT NOT NULL DEFAULT '',
+    hero_url TEXT,
+    hero_alt TEXT,
+    blocks TEXT NOT NULL DEFAULT '[]',
+    show_in TEXT NOT NULL DEFAULT 'none',
+    nav_label TEXT,
+    sort_order INTEGER NOT NULL DEFAULT 0,
+    seo_title TEXT,
+    seo_description TEXT,
+    status TEXT NOT NULL DEFAULT 'draft',
+    published_at TEXT,
+    created_at TEXT NOT NULL,
+    updated_at TEXT NOT NULL
+  )`,
+  `CREATE INDEX IF NOT EXISTS pages_published ON pages (status, sort_order)`,
   `CREATE TABLE IF NOT EXISTS rate_hits (
     key TEXT NOT NULL,
     ts INTEGER NOT NULL

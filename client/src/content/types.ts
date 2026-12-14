@@ -154,3 +154,29 @@ export const WEEKDAYS: { key: Weekday; short: string; long: string }[] = [
 export function formatList(formats: Format[]): string {
   return formats.map((f, i) => (i === 0 ? FORMAT_LABEL[f] : FORMAT_LABEL[f].toLowerCase())).join(' and ');
 }
+
+/* Pages the studio builds in the admin (api/_lib/content.ts → pageDto). */
+export type PageBlock =
+  | { id: string; type: 'text'; heading: string; bodyMd: string; bodyHtml?: string }
+  | { id: string; type: 'image'; url: string; alt: string; caption: string }
+  | { id: string; type: 'imageText'; heading: string; bodyMd: string; bodyHtml?: string; url: string; alt: string; imageSide: 'left' | 'right' }
+  | { id: string; type: 'cta'; heading: string; text: string; action: 'book' | 'call' | 'whatsapp' | 'link'; label: string; href: string }
+  | { id: string; type: 'faq'; heading: string; items: { q: string; a: string }[] }
+  | { id: string; type: 'gallery'; heading: string; images: { url: string; alt: string }[] };
+
+export type PageSummary = {
+  id: string;
+  slug: string;
+  title: string;
+  intro: string;
+  heroUrl: string | null;
+  heroAlt: string;
+  showIn: 'none' | 'menu' | 'footer';
+  navLabel: string;
+  sortOrder: number;
+  seoTitle: string | null;
+  seoDescription: string;
+  updatedAt: string;
+};
+
+export type CustomPage = PageSummary & { blocks: PageBlock[] };

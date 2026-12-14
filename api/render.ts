@@ -4,7 +4,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { siteUrl } from './_lib/env.js';
 import { handle } from './_lib/http.js';
-import { getPublishedPost, listPosts, listPrograms } from './_lib/content.js';
+import { getPublishedPage, getPublishedPost, listPages, listPosts, listPrograms, PAGE_RESERVED } from './_lib/content.js';
 
 type Render = (url: string, data: unknown, site: string) => Promise<{ html: string; head: string; status: number; redirect?: string }>;
 
@@ -90,19 +90,36 @@ export const GET = handle(async (req) => {
 
   // Data each page needs, read once per request (cheap; responses are edge-cached).
   const postMatch = pathname.match(/^\/blog\/([a-z0-9-]+)\/?$/);
+  // A single-segment address that is not a built-in page may be a page built in the admin.
+  const pageSlug = pathname.match(/^\/([a-z0-9-]+)\/?$/)?.[1];
+  const pageMatch = pageSlug && !PAGE_RESERVED.has(pageSlug) ? pageSlug : undefined;
   // If the database is unreachable, still serve the page (with its "being finalised" states)
   // rather than taking the whole site down; the error goes to the function logs.
   let dbFailed = false;
-  const [programs, posts, post] = await Promise.all([
+  const [programs, posts, post, pages, page] = await Promise.all([
     listPrograms({ publishedOnly: true }),
     listPosts({ publishedOnly: true, limit: pathname === '/blog' ? 200 : 6 }),
     postMatch ? getPublishedPost(postMatch[1]) : Promise.resolve(undefined),
+    listPages({ publishedOnly: true }),
+    pageMatch ? getPublishedPage(pageMatch) : Promise.resolve(undefined),
   ]).catch((err: unknown) => {
     dbFailed = true;
     console.error('[render] database unavailable, rendering without content:', err);
-    return [[], [], undefined] as [Awaited<ReturnType<typeof listPrograms>>, Awaited<ReturnType<typeof listPosts>>, undefined];
+    return [[], [], undefined, [], undefined] as [
+      Awaited<ReturnType<typeof listPrograms>>,
+      Awaited<ReturnType<typeof listPosts>>,
+      undefined,
+      Awaited<ReturnType<typeof listPages>>,
+      undefined,
+    ];
   });
-  const data = { programs, posts, ...(postMatch ? { post: post ?? null, postSlug: postMatch[1] } : {}) };
+  const data = {
+    programs,
+    posts,
+    pages,
+    ...(postMatch ? { post: post ?? null, postSlug: postMatch[1] } : {}),
+    ...(pageMatch ? { page: page ?? null, pageSlug: pageMatch } : {}),
+  };
 
   const result = await render!(fullUrl, data, base);
   if (result.redirect) return new Response(null, { status: result.status, headers: { Location: result.redirect } });

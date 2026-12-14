@@ -1,5 +1,5 @@
 import { STATIC_ROUTES } from '../../client/src/lib/routes.js';
-import { listPosts, listPrograms } from './content.js';
+import { listPages, listPosts, listPrograms } from './content.js';
 
 const xml = (s: string) => s.replace(/[<>&'"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' })[c]!);
 
@@ -7,22 +7,24 @@ export const LEGAL = new Set(['/privacy', '/terms']);
 
 /** Everything a crawler should know about: static pages + published service pages + published posts. */
 export async function indexableUrls() {
-  const [programs, posts] = await Promise.all([listPrograms({ publishedOnly: true }), listPosts({ publishedOnly: true })]);
+  const [programs, posts, custom] = await Promise.all([listPrograms({ publishedOnly: true }), listPosts({ publishedOnly: true }), listPages({ publishedOnly: true })]);
   const realPrograms = programs.filter((p) => !p.sample);
   return {
     pages: [...STATIC_ROUTES, '/blog'],
+    custom: custom.map((p) => ({ path: `/${p.slug}`, title: p.title, description: p.seoDescription, updated: p.updatedAt })),
     programs: realPrograms.map((p) => ({ path: `/programs/${p.slug}`, title: p.name, description: p.seoDescription, updated: p.updatedAt })),
     posts: posts.map((p) => ({ path: `/blog/${p.slug}`, title: p.title, description: p.seoDescription, updated: p.updatedAt, published: p.publishedAt, tags: p.tags })),
   };
 }
 
 export async function sitemapXml(base: string) {
-  const { pages, programs, posts } = await indexableUrls();
+  const { pages, custom, programs, posts } = await indexableUrls();
   const latest = [...programs, ...posts].map((x) => x.updated).sort().pop();
   const entry = (path: string, lastmod?: string | null) =>
     `  <url><loc>${xml(base + (path === '/' ? '/' : path))}</loc>${lastmod ? `<lastmod>${lastmod.slice(0, 10)}</lastmod>` : ''}</url>`;
   const lines = [
     ...pages.map((p) => entry(p, p === '/' || p === '/blog' || p === '/programs' ? latest : undefined)),
+    ...custom.map((p) => entry(p.path, p.updated)),
     ...programs.map((p) => entry(p.path, p.updated)),
     ...posts.map((p) => entry(p.path, p.updated)),
   ];
@@ -45,7 +47,7 @@ export function robotsTxt(base: string) {
 
 /** llms.txt (llmstxt.org proposal): a plain-language map of the site for AI assistants. Optional, harmless. */
 export async function llmsTxt(base: string) {
-  const { programs, posts } = await indexableUrls();
+  const { custom, programs, posts } = await indexableUrls();
   const pageNames: Record<string, string> = {
     '/': 'Home: top rated yoga classes in Bhopal, for all age groups',
     '/services': 'Services: yoga for back pain, diabetes, weight loss, stress, kids, and a personal yoga trainer at home',
@@ -69,6 +71,7 @@ export async function llmsTxt(base: string) {
     '## Pages',
     ...Object.entries(pageNames).map(([p, d]) => `- [${d.split(':')[0]}](${base}${p}): ${d}`),
   ];
+  if (custom.length) out.push(...custom.map((p) => `- [${p.title}](${base}${p.path}): ${p.description}`));
   if (programs.length) out.push('', '## Programs', ...programs.map((p) => `- [${p.title}](${base}${p.path}): ${p.description}`));
   if (posts.length) out.push('', '## Journal', ...posts.slice(0, 50).map((p) => `- [${p.title}](${base}${p.path}): ${p.description}`));
   return out.join('\n') + '\n';

@@ -1,6 +1,7 @@
 import { useEffect, useRef, type RefObject } from 'react';
 import { NavLink } from 'react-router-dom';
 import { NAV, SECONDARY_NAV, enquiryPath } from '../../lib/routes';
+import { usePageLinks } from '../../content';
 import { ButtonA, ButtonLink } from '../common/Button';
 import { hasWhatsApp, whatsAppHref } from '../../lib/contact';
 import { gsap, motionDisabled } from '../motion/gsap';
@@ -11,6 +12,7 @@ type Props = { open: boolean; onClose: () => void; returnFocusTo: RefObject<HTML
 
 export default function MobileMenu({ open, onClose, returnFocusTo }: Props) {
   const panel = useRef<HTMLDivElement>(null);
+  const extra = usePageLinks('menu');
 
   // Focus trap, Escape to close, scroll lock, focus return.
   useEffect(() => {
@@ -76,7 +78,7 @@ export default function MobileMenu({ open, onClose, returnFocusTo }: Props) {
             <li data-item>
               <NavLink to="/" end className={({ isActive }) => (isActive ? styles.active : undefined)}>Home</NavLink>
             </li>
-            {NAV.map((n) => (
+            {[...NAV, ...extra].map((n) => (
               <li key={n.to} data-item>
                 <NavLink to={n.to} className={({ isActive }) => (isActive ? styles.active : undefined)}>
                   {n.label}

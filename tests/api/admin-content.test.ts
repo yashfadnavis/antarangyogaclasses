@@ -8,6 +8,7 @@ const programs = await import('../../api/admin/programs');
 const content = await import('../../api/content');
 const discovery = await import('../../api/discovery');
 const upload = await import('../../api/admin/upload');
+const pages = await import('../../api/admin/pages');
 
 const origin = { origin: 'https://antarang.example' };
 
@@ -164,5 +165,61 @@ describe('form payloads from the admin UI', () => {
       req('POST', '/api/admin/programs', { name: 'Null fields program', summary: 'A summary long enough.', levels: ['beginner'], formats: ['studio'], imageUrl: null, imageAlt: '', durationMin: null, seoTitle: '', seoDescription: '' }, { cookie, origin: 'https://antarang.example' }),
     );
     expect(program.status).toBe(201);
+  });
+});
+
+describe('custom pages', () => {
+  let cookie = '';
+  beforeAll(async () => {
+    cookie = await loginCookie();
+  });
+  const auth = () => ({ cookie, ...origin });
+  const blocks = [
+    { id: 'a', type: 'text', heading: 'Why it helps', bodyMd: 'Gentle **movement**.\n\n<script>alert(1)</script>' },
+    { id: 'b', type: 'faq', heading: 'Questions', items: [{ q: 'Is it safe?', a: 'Tell your teacher first.' }] },
+    { id: 'c', type: 'cta', heading: 'Start this week', action: 'whatsapp' },
+  ];
+
+  it('requires a session', async () => {
+    expect((await pages.GET(req('GET', '/api/admin/pages'))).status).toBe(401);
+    expect((await pages.POST(req('POST', '/api/admin/pages', { title: 'x' }, origin))).status).toBe(401);
+  });
+
+  it('refuses addresses used by built-in pages', async () => {
+    const res = await pages.POST(req('POST', '/api/admin/pages', { title: 'Gallery', blocks: [] }, auth()));
+    expect(res.status).toBe(400);
+    expect((await res.json()).errors.slug).toMatch(/already used/);
+    const res2 = await pages.POST(req('POST', '/api/admin/pages', { title: 'Anything', slug: 'contact' }, auth()));
+    expect(res2.status).toBe(400);
+  });
+
+  it('points block errors at the block', async () => {
+    const res = await pages.POST(req('POST', '/api/admin/pages', { title: 'Broken', blocks: [{ id: 'x', type: 'image', url: '' }] }, auth()));
+    expect(res.status).toBe(400);
+    expect((await res.json()).errors['blocks.0']).toBeTruthy();
+  });
+
+  it('keeps drafts private, publishes, sanitises text and lists the page in the sitemap and menu data', async () => {
+    const created = await pages.POST(req('POST', '/api/admin/pages', { title: 'Yoga for Pregnancy', intro: 'Gentle classes.', blocks, showIn: 'menu', navLabel: 'Pregnancy' }, auth()));
+    expect(created.status).toBe(201);
+    const { id, slug } = await created.json();
+    expect(slug).toBe('yoga-for-pregnancy');
+    expect((await content.GET(req('GET', `/api/content?type=page&slug=${slug}`))).status).toBe(404);
+
+    const put = await pages.PUT(req('PUT', `/api/admin/pages?id=${id}`, { title: 'Yoga for Pregnancy', intro: 'Gentle classes.', blocks, showIn: 'menu', navLabel: 'Pregnancy', status: 'published' }, auth()));
+    expect(put.status).toBe(200);
+    const { page } = await (await content.GET(req('GET', `/api/content?type=page&slug=${slug}`))).json();
+    expect(page.blocks).toHaveLength(3);
+    expect(page.blocks[0].bodyHtml).toContain('<strong>movement</strong>');
+    expect(page.blocks[0].bodyHtml).not.toContain('<script');
+    const list = await (await content.GET(req('GET', '/api/content?type=pages'))).json();
+    expect(list.pages[0]).toMatchObject({ slug, showIn: 'menu', navLabel: 'Pregnancy' });
+    expect(list.pages[0].blocks).toBeUndefined();
+    const sitemap = await (await discovery.GET(req('GET', '/api/discovery?file=sitemap'))).text();
+    expect(sitemap).toContain(`https://antarang.example/${slug}</loc>`);
+
+    expect((await pages.POST(req('POST', '/api/admin/pages', { title: 'Yoga for Pregnancy' }, auth()))).status).toBe(409);
+    expect((await pages.DELETE(req('DELETE', `/api/admin/pages?id=${id}`, undefined, auth()))).status).toBe(200);
+    expect((await content.GET(req('GET', `/api/content?type=page&slug=${slug}`))).status).toBe(404);
   });
 });

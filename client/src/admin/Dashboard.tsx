@@ -53,6 +53,7 @@ export default function Dashboard() {
         <section className={styles.panel} aria-labelledby="quick">
           <h2 id="quick" className={styles.h2}>Quick actions</h2>
           <ul role="list" className={styles.quick}>
+            <li><Link to="/admin/pages/new">Create a new page</Link></li>
             <li><Link to="/admin/journal/new">Write a journal article</Link></li>
             <li><Link to="/admin/programs/new">Add a program or service page</Link></li>
             <li><Link to="/admin/enquiries">Reply to enquiries</Link></li>

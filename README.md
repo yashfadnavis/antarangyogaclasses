@@ -11,6 +11,7 @@ A premium, conversion-focused website for a hybrid yoga brand (studio + online),
 
 ## What the studio can do in the admin panel (`/admin`)
 
+- **Pages:** create new pages at `/<address>` (for example `/yoga-for-pregnancy`) from blocks: text, photo, photo + text, photo gallery, questions & answers, and call-to-action bands (book, call, WhatsApp or link). Blocks can be reordered. Each page has its own search title/description, an optional top photo, and can be linked from the main menu or the footer. Published pages are added to the sitemap and `llms.txt`. Addresses used by built-in pages are refused.
 - **Journal:** write, preview and publish articles (Markdown toolbar, images, topics, search-result preview). Published articles appear at `/blog/<address>`, on the home page, in the sitemap, RSS feed and `llms.txt` within about a minute.
 - **Programs:** create service pages at `/programs/<address>` (levels, studio/online, length, photo, content). They appear on the home page, Programs page, footer, enquiry form and sitemap.
 - **Enquiries:** every contact-form submission (also emailed via Resend), with status (new → contacted → enrolled → closed), private notes, call/WhatsApp links and CSV export.

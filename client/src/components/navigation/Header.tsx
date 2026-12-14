@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import Logo from '../brand/Logo';
 import { ButtonLink } from '../common/Button';
 import { NAV, enquiryPath } from '../../lib/routes';
+import { usePageLinks } from '../../content';
 import { useScrollState } from '../../hooks/useScrollState';
 import { useChrome } from '../../app/chrome';
 import MobileMenu from './MobileMenu';
@@ -15,6 +16,7 @@ export default function Header() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
   const toggleRef = useRef<HTMLButtonElement>(null);
+  const extra = usePageLinks('menu');
 
   useEffect(() => setOpen(false), [location.pathname]);
 
@@ -37,7 +39,7 @@ export default function Header() {
 
         <nav aria-label="Main" className={styles.nav}>
           <ul role="list" className={styles.links}>
-            {NAV.map((n) => (
+            {[...NAV, ...extra].map((n) => (
               <li key={n.to}>
                 <NavLink to={n.to} className={({ isActive }) => [styles.link, isActive && styles.active].filter(Boolean).join(' ')}>
                   {n.label}

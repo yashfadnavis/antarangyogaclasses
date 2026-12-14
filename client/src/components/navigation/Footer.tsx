@@ -2,13 +2,14 @@ import NapAddressLines from '../common/NapAddress';
 import { Link } from 'react-router-dom';
 import Logo from '../brand/Logo';
 import SpiralLine from '../brand/SpiralLine';
-import { business, factValue, usePrograms } from '../../content';
+import { business, factValue, usePageLinks, usePrograms } from '../../content';
 import { NAV, SECONDARY_NAV } from '../../lib/routes';
 import { contact, hasWhatsApp, telHref, whatsAppHref } from '../../lib/contact';
 import styles from './Footer.module.css';
 
 export default function Footer() {
   const programs = (usePrograms() ?? []).slice(0, 5);
+  const extra = usePageLinks('footer');
   const address = factValue(business.address);
   const socials = [
     ['Instagram', factValue(business.instagram)],
@@ -35,7 +36,7 @@ export default function Footer() {
         <nav aria-label="Footer" className={styles.col}>
           <h2 className={styles.heading}>Explore</h2>
           <ul role="list">
-            {[...NAV, ...SECONDARY_NAV].map((n) => (
+            {[...NAV, ...SECONDARY_NAV, ...extra].map((n) => (
               <li key={n.to}>
                 <Link to={n.to}>{n.label}</Link>
               </li>

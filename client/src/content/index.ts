@@ -5,7 +5,7 @@ import type { Format, Level, Program, Publishable } from './types';
 export * from './types';
 export { business, isConfirmed, factValue } from './business';
 export { faq, gallery };
-export { ContentProvider, usePrograms, useProgram, usePosts, usePost, readEmbeddedData, type InitialData } from './store';
+export { ContentProvider, usePrograms, useProgram, usePosts, usePost, usePages, usePage, usePageLinks, readEmbeddedData, type InitialData } from './store';
 
 type Opts = { demo?: boolean };
 

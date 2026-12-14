@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 import { NavLink, Navigate, Route, Routes, useNavigate } from 'react-router-dom';
-import { Inbox, LayoutDashboard, LogOut, Newspaper, Layers, ExternalLink } from 'lucide-react';
+import { Inbox, LayoutDashboard, LogOut, Newspaper, Layers, ExternalLink, FileText } from 'lucide-react';
 import Logo from '../components/brand/Logo';
 import { useSeo } from '../lib/seo';
 import { api } from './api';
@@ -11,6 +11,8 @@ import PostsList from './PostsList';
 import PostEditor from './PostEditor';
 import ProgramsList from './ProgramsList';
 import ProgramEditor from './ProgramEditor';
+import PagesList from './PagesList';
+import PageEditor from './PageEditor';
 import styles from './admin.module.css';
 
 type Session = { email: string } | null;
@@ -40,6 +42,8 @@ export default function AdminApp() {
             <Route path="journal/:id" element={<PostEditor />} />
             <Route path="programs" element={<ProgramsList />} />
             <Route path="programs/:id" element={<ProgramEditor />} />
+            <Route path="pages" element={<PagesList />} />
+            <Route path="pages/:id" element={<PageEditor />} />
             <Route path="*" element={<Navigate to="/admin" replace />} />
           </Routes>
         </Shell>
@@ -81,6 +85,11 @@ function Shell({ children }: { children: ReactNode }) {
             <li>
               <NavLink to="/admin/enquiries" className={link}>
                 <Inbox aria-hidden="true" /> Enquiries
+              </NavLink>
+            </li>
+            <li>
+              <NavLink to="/admin/pages" className={link}>
+                <FileText aria-hidden="true" /> Pages
               </NavLink>
             </li>
             <li>

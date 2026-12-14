@@ -20,7 +20,7 @@ const Faq = lazy(() => import('../pages/Faq'));
 const Legal = lazy(() => import('../pages/Legal'));
 const Blog = lazy(() => import('../pages/Blog'));
 const BlogPost = lazy(() => import('../pages/BlogPost'));
-const NotFound = lazy(() => import('../pages/NotFound'));
+const CustomPage = lazy(() => import('../pages/CustomPage'));
 const AdminApp = lazy(() => import('../admin/AdminApp'));
 
 /** One route table for the browser router and the server renderer (entry-server.tsx). */
@@ -47,7 +47,8 @@ export const routes: RouteObject[] = [
       { path: '/blog/:slug', element: <BlogPost /> },
       { path: '/privacy', element: <Legal kind="privacy" /> },
       { path: '/terms', element: <Legal kind="terms" /> },
-      { path: '*', element: <NotFound /> },
+      // Pages built in the admin live at /<address>; anything else falls through to the 404 page.
+      { path: '*', element: <CustomPage /> },
     ],
   },
   // The admin panel is client-only (never server-rendered or indexed).
