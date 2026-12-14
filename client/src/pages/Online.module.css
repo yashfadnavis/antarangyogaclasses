@@ -126,3 +126,30 @@
   color: var(--muted);
   font-size: var(--fs-label);
 }
+
+/* Phone and laptop screenshots from real online classes: a masonry of mixed shapes. */
+.screensIntro {
+  max-width: 40rem;
+  margin-top: var(--space-4);
+  color: var(--muted);
+}
+
+.screens {
+  columns: 2;
+  column-gap: var(--space-4);
+  margin-top: clamp(2rem, 1.5rem + 2vw, 3rem);
+}
+
+.screens li {
+  break-inside: avoid;
+  margin-bottom: var(--space-4);
+  overflow: hidden;
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-float);
+}
+
+@media (min-width: 900px) {
+  .screens {
+    columns: 4;
+  }
+}

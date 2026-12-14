@@ -20,9 +20,9 @@
   --brand: #419dac;
   /* Call-to-action colour: every "book / enquire / call" button. */
   --cta: #ff6b35;
-  /* Label on CTA buttons. White on #ff6b35 is only 2.8:1, so labels use the
-     body ink (5.4:1, WCAG AA). Change to var(--pure) for white labels. */
-  --cta-fg: var(--ink-base);
+  /* Label on CTA buttons: white, as the owner prefers (white on #ff6b35 is 2.8:1;
+     labels are semibold to help). Set to var(--ink-base) for WCAG AA dark labels. */
+  --cta-fg: var(--pure);
 
   /* Warm secondary accent (lines, markers, spiral art). */
   --accent: #b4694b;
@@ -92,8 +92,8 @@
   --on-brand-accent: var(--pure); /* spiral art, links underline on brand */
 
   /* Buttons (filled) are calls to action: they use the CTA colour. The hover
-     fill lightens it, which keeps the dark label readable. */
-  --cta-hover: color-mix(in oklab, var(--cta) 78%, var(--pure));
+     fill deepens it, which keeps the white label readable. */
+  --cta-hover: color-mix(in oklab, var(--cta) 82%, black);
   --cta-tint: color-mix(in oklab, var(--cta) 14%, var(--paper));
   --cta-ink: color-mix(in oklab, var(--cta) 72%, black); /* CTA-coloured small text on light backgrounds */
   --button-bg: var(--cta);

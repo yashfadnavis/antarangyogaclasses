@@ -12,6 +12,7 @@ import { useHeaderTone } from '../app/chrome';
 import { ONLINE_FORMAT_LABEL, business, factValue, filterPrograms, usePrograms, selectSchedule, type OnlineFormat } from '../content';
 import { enquiryPath } from '../lib/routes';
 import { useSeo } from '../lib/seo';
+import { gallery } from '../content';
 import styles from './Online.module.css';
 
 const FORMAT_DETAIL: Record<OnlineFormat, { lead: string; points: string[] }> = {
@@ -70,6 +71,24 @@ export default function Online() {
           </ButtonLink>
         </div>
       </PageHeader>
+
+      <section className="section surface-sand" aria-labelledby="screens-title">
+        <div className="container">
+          <Lines id="screens-title" className={`t-h2 ${styles.h2}`} lines={['On your phone', 'or your laptop.']} />
+          <p className={styles.screensIntro} data-reveal="fade">
+            Real moments from our live online classes: one-to-one sessions and small groups, joined from a phone or a laptop at home.
+          </p>
+          <ul role="list" className={styles.screens}>
+            {gallery
+              .filter((g) => g.group === 'online')
+              .map((g) => (
+                <li key={g.id} data-reveal="image">
+                  <Picture slot={g.image.slot} sizes="(min-width: 900px) 22vw, 45vw" />
+                </li>
+              ))}
+          </ul>
+        </div>
+      </section>
 
       <section className="section surface-ivory" aria-labelledby="formats-title">
         <div className="container">

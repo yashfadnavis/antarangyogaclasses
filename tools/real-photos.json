@@ -12,10 +12,9 @@
     "maxWidth": 1800
   },
   "banner-3": {
-    "ratio": 1.6,
-    "position": "centre",
-    "alt": "A live online yoga class on a laptop screen, with the teacher guiding a student",
-    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (5).jpeg",
+    "ratio": "source",
+    "alt": "Two students practising a breathing exercise on their mats in the studio",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (4).jpeg",
     "maxWidth": 1800
   },
   "banner-4": {
@@ -53,9 +52,13 @@
     "file": "WhatsApp Image 2026-12-13 at 16.20.14 (27).jpeg"
   },
   "online": {
-    "ratio": 1,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (9).jpeg",
+    "ratio": 0.6,
     "position": "centre",
-    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (5).jpeg"
+    "crop": {
+      "t": 0.07,
+      "b": 0.14
+    }
   },
   "approach": {
     "ratio": 0.75,
@@ -203,7 +206,7 @@
   },
   "gallery-08": {
     "ratio": "source",
-    "alt": "A smiling student squatting in crow-pose preparation in front of a painted Om mural",
+    "alt": "Instructor Yash Fadnavis in a crow-pose squat in front of the painted Om mural in the studio",
     "category": "studio",
     "maxWidth": 1200,
     "file": "WhatsApp Image 2026-12-13 at 16.20.06 (2).jpeg"
@@ -486,5 +489,133 @@
       "b": 0.14
     },
     "file": "WhatsApp Image 2026-12-13 at 16.20.14 (9).jpeg"
+  },
+  "instructor-lead": {
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (2).jpeg",
+    "ratio": 0.8,
+    "position": "centre"
+  },
+  "gallery-47": {
+    "ratio": "source",
+    "alt": "Two people seated on mats with arms raised on a rooftop, captioned \"Yoga Therapy for Cancer Patient\"",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (3).jpeg"
+  },
+  "gallery-48": {
+    "ratio": "source",
+    "alt": "A student following an online class on a laptop, with the teacher on video",
+    "category": "online",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (6).jpeg"
+  },
+  "gallery-49": {
+    "ratio": "source",
+    "alt": "A man lifting both legs straight up from the floor during a home session",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (2).jpeg"
+  },
+  "gallery-50": {
+    "ratio": "source",
+    "alt": "A man in tree pose with his palms joined at his chest in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (4).jpeg"
+  },
+  "gallery-51": {
+    "ratio": "source",
+    "alt": "A student stretching his arms wide during a one-to-one video class, the teacher shown in the corner",
+    "category": "online",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (1).jpeg"
+  },
+  "gallery-52": {
+    "ratio": "source",
+    "alt": "An elderly man doing a seated arm exercise in his living room",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (13).jpeg"
+  },
+  "gallery-53": {
+    "ratio": "source",
+    "alt": "A woman seated on her bed doing an arm exercise during a home session",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (15).jpeg"
+  },
+  "gallery-54": {
+    "ratio": "source",
+    "alt": "An elderly couple stretching their arms overhead at home",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (17).jpeg"
+  },
+  "gallery-55": {
+    "ratio": "source",
+    "alt": "An elderly couple with palms joined in a seated stretch at home",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (20).jpeg"
+  },
+  "gallery-56": {
+    "ratio": "source",
+    "alt": "A young man reaching one arm overhead in a side stretch on his balcony",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (25).jpeg"
+  },
+  "gallery-57": {
+    "ratio": "source",
+    "alt": "A student bending forward outdoors during a video class with her teacher",
+    "category": "online",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (31).jpeg",
+    "crop": {
+      "t": 0.07
+    }
+  },
+  "gallery-58": {
+    "ratio": "source",
+    "alt": "Two students in low lunges on a group video call",
+    "category": "online",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (7).jpeg",
+    "crop": {
+      "t": 0.07,
+      "b": 0.14
+    }
+  },
+  "gallery-59": {
+    "ratio": "source",
+    "alt": "Two students resting in child’s pose on a group video call",
+    "category": "online",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (8).jpeg",
+    "crop": {
+      "t": 0.07,
+      "b": 0.14
+    }
+  },
+  "gallery-60": {
+    "ratio": "source",
+    "alt": "A student lying in a twist on a rooftop mat while the teacher looks on",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (3).jpeg"
+  },
+  "gallery-61": {
+    "ratio": "source",
+    "alt": "Two students seated with arms stretched overhead on an evening rooftop",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (6).jpeg"
+  },
+  "gallery-62": {
+    "ratio": "source",
+    "alt": "A woman seated on her bed with palms joined during a home session",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (9).jpeg"
   }
 }

@@ -7,6 +7,7 @@ import AgeGroups from '../components/sections/AgeGroups';
 import ClassVideos from '../components/sections/ClassVideos';
 import HowItWorks from '../components/sections/HowItWorks';
 import PhotoStrip from '../components/sections/PhotoStrip';
+import InstructorTeaser from '../components/sections/InstructorTeaser';
 import Testimonials from '../components/sections/Testimonials';
 import HomeFaq, { homeFaq } from '../components/sections/HomeFaq';
 import FinalCta from '../components/sections/FinalCta';
@@ -47,6 +48,7 @@ export default function Home() {
       <TwoWays />
       <ClassVideos />
       <HowItWorks />
+      <InstructorTeaser />
       <Testimonials limit={3} />
       <PhotoStrip />
       <HomeFaq />

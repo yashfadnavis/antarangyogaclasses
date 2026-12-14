@@ -11,7 +11,19 @@ import type { FaqItem, GalleryItem, Instructor, PricePlan, Program, ScheduleSlot
 export const programs: Program[] = [];
 export const schedule: ScheduleSlot[] = [];
 export const pricing: PricePlan[] = [];
-export const instructors: Instructor[] = [];
+export const instructors: Instructor[] = [
+  {
+    status: 'confirmed',
+    id: 'yash-fadnavis',
+    name: 'Yash Fadnavis',
+    role: 'Yoga instructor',
+    intro: [
+      'Yash teaches with Antarang Yoga Classes in Bhopal: group classes, one-to-one sessions at home and live online classes. A fuller introduction, with his training and teaching background, is coming soon.',
+    ],
+    qualifications: [],
+    image: { slot: 'instructor-lead' },
+  },
+];
 /**
  * Reviews from our Google Business Profile (owner request, 2026-12-06). To publish one, paste the
  * reviewer's name and review text exactly as on Google and set status to 'confirmed'.
@@ -103,6 +115,7 @@ export const GALLERY_GROUPS = [
 ] as const;
 
 /** Every gallery photo is the owner's own, imported by tools/import-real-photos.mjs (slots gallery-01, gallery-02, ...). */
+const GROUP_ORDER: string[] = GALLERY_GROUPS.map((g) => g.id);
 export const gallery: GalleryItem[] = slotsWithPrefix('gallery-').map((slot) => {
   const img = getImage(slot);
   return {
@@ -110,8 +123,8 @@ export const gallery: GalleryItem[] = slotsWithPrefix('gallery-').map((slot) => 
     image: { slot },
     group: img.category,
     layout: img.ratio > 1.2 ? 'wide' : img.ratio < 0.85 ? 'tall' : 'square',
-  };
-});
+  } satisfies GalleryItem;
+}).sort((a, b) => GROUP_ORDER.indexOf(a.group ?? '') - GROUP_ORDER.indexOf(b.group ?? ''));
 
 /**
  * FAQ answers here are general guidance that holds for any well-run yoga class.

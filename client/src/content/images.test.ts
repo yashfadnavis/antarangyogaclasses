@@ -29,7 +29,8 @@ describe('image registry', () => {
     expect(stock).toEqual([]);
   });
 
-  it('never fills the instructor portrait with stock imagery', () => {
-    expect(images['instructor-lead'].src).toBeUndefined();
+  it('shows the real instructor portrait', () => {
+    expect(images['instructor-lead'].owned).toBe(true);
   });
+
 });
