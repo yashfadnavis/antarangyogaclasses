@@ -8,7 +8,7 @@ const COOKIE = 'antarang_admin';
 const SESSION_DAYS = 7;
 
 function secret(): Uint8Array {
-  const s = env().SESSION_SECRET;
+  const s = env().SESSION_SECRET && clean(env().SESSION_SECRET!);
   if (!s || s.length < 32) throw new HttpError(503, 'Admin login is not configured. Set SESSION_SECRET (32+ characters).');
   return new TextEncoder().encode(s);
 }
@@ -33,9 +33,33 @@ export async function verifyLogin(req: Request, email: string, password: string)
   if (!adminConfigured()) throw new HttpError(503, 'Admin login is not configured. Set ADMIN_EMAIL and ADMIN_PASSWORD_HASH.');
   const ipHash = hashIp(clientIp(req));
   await rateLimit(`login:${ipHash}`, 8, 15 * 60_000, 'Too many sign-in attempts. Please wait 15 minutes and try again.');
-  const emailOk = safeEqual(email.trim().toLowerCase(), env().ADMIN_EMAIL!.trim().toLowerCase());
-  const passwordOk = await bcrypt.compare(password, emailOk ? env().ADMIN_PASSWORD_HASH! : dummy());
+  const emailOk = safeEqual(email.trim().toLowerCase(), clean(env().ADMIN_EMAIL!).toLowerCase());
+  const passwordOk = await passwordMatches(password, emailOk ? clean(env().ADMIN_PASSWORD_HASH!) : dummy());
   return emailOk && passwordOk;
+}
+
+/** Values pasted into the hosting dashboard often carry stray spaces, line breaks or quote marks. */
+const clean = (v: string) => v.trim().replace(/^(['"])(.*)\1$/s, '$2').trim();
+const BCRYPT = /^\$2[aby]\$\d{2}\$[./A-Za-z0-9]{53}$/;
+let warned = false;
+
+/**
+ * ADMIN_PASSWORD_HASH should be a bcrypt hash (npm run admin:hash). If the plain password was pasted there
+ * instead, still accept it (compared in constant time) rather than locking the owner out, and log a warning.
+ * A space typed by accident before or after the password is forgiven.
+ */
+async function passwordMatches(password: string, stored: string): Promise<boolean> {
+  const tries = password === password.trim() ? [password] : [password, password.trim()];
+  if (BCRYPT.test(stored)) {
+    for (const t of tries) if (await bcrypt.compare(t, stored)) return true;
+    return false;
+  }
+  if (!warned) {
+    console.warn('[auth] ADMIN_PASSWORD_HASH is not a bcrypt hash; comparing it as a plain password. Run npm run admin:hash to store a hash instead.');
+    warned = true;
+  }
+  await bcrypt.compare(password, dummy()); // keep the timing similar to the hashed path
+  return tries.some((t) => safeEqual(t, stored));
 }
 
 export async function sessionCookie(email: string): Promise<string> {
