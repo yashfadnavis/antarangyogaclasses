@@ -3,13 +3,11 @@ import { Link } from 'react-router-dom';
 import { House, MapPin, MonitorPlay, Phone } from 'lucide-react';
 import PageHeader from '../components/common/PageHeader';
 import NapAddressLines from '../components/common/NapAddress';
-import WhatsAppIcon from '../components/brand/WhatsAppIcon';
 import { ButtonA, ButtonLink } from '../components/common/Button';
 import CallStrip from '../components/sections/CallStrip';
 import FinalCta from '../components/sections/FinalCta';
 import { useScrollReveal } from '../components/motion/useScrollReveal';
 import { business, factValue } from '../content';
-import { hasWhatsApp, whatsAppHref } from '../lib/contact';
 import { NAP } from '../lib/nap';
 import { enquiryPath } from '../lib/routes';
 import { useSeo } from '../lib/seo';
@@ -50,7 +48,6 @@ export default function Locations() {
 
   const mapLink = factValue(business.mapLink);
   const mapEmbed = factValue(business.mapEmbedUrl);
-  const wa = whatsAppHref({ format: 'studio' });
 
   return (
     <div ref={scope}>
@@ -81,11 +78,6 @@ export default function Locations() {
               {mapLink ? (
                 <ButtonA href={mapLink} icon={<MapPin size={18} strokeWidth={1.8} />}>
                   Get directions
-                </ButtonA>
-              ) : null}
-              {hasWhatsApp && wa ? (
-                <ButtonA href={wa} variant="secondary" icon={<WhatsAppIcon size={18} />}>
-                  WhatsApp us
                 </ButtonA>
               ) : null}
             </div>
@@ -127,8 +119,8 @@ export default function Locations() {
         </div>
       </section>
 
-      <CallStrip />
-      <FinalCta title={['See you', 'in Gautam Nagar.']} />
+      <CallStrip channel="whatsapp" />
+      <FinalCta title={['See you', 'in Gautam Nagar.']} channel="call" />
     </div>
   );
 }

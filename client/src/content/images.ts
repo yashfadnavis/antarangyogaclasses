@@ -27,8 +27,8 @@ export type ImageSlot = {
 export const images: Record<string, ImageSlot> = {
   'hero': { alt: 'A man and a woman practising alternate-nostril breathing on their mats in the studio', ratio: 4 / 5, tone: 'sand' },
   'intro': { alt: 'Two students practising a breathing exercise together in the studio', ratio: 1, tone: 'sand' },
-  'studio': { alt: 'Two women holding warrior pose on their mats in the studio', ratio: 3 / 4, tone: 'sand' },
-  'studio-detail': { alt: 'A student on his back raising one leg towards the ceiling in the studio', ratio: 4 / 5, tone: 'sand' },
+  'studio': { alt: 'Three students in pigeon pose on their mats in the Antarang studio', ratio: 3 / 4, tone: 'sand' },
+  'studio-detail': { alt: 'The empty Antarang studio hall with its painted walls and open floor', ratio: 4 / 5, tone: 'sand' },
   'online': { alt: 'Two students meditating on a live group video class on a phone', ratio: 3 / 5, tone: 'teal' },
   'approach': { alt: 'A student stretching his arms straight overhead on a blue mat in the studio', ratio: 3 / 4, tone: 'sand' },
   'instructor-lead': { alt: 'Instructor Yash Fadnavis in a crow-pose squat in front of the painted Om mural in the studio', ratio: 4 / 5, tone: 'teal' },

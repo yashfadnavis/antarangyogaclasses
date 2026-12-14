@@ -15,7 +15,7 @@
   },
   "studio": {
     "src": "/images/studio",
-    "maxWidth": 1200,
+    "maxWidth": 1800,
     "owned": true,
     "credit": "Antarang Yoga Classes",
     "ratio": 0.75
@@ -141,47 +141,47 @@
   },
   "banner-1": {
     "src": "/images/banner-1",
-    "maxWidth": 1200,
-    "owned": true,
-    "credit": "Antarang Yoga Classes",
-    "ratio": 2.228,
-    "alt": "A group yoga class practising together on mats in an open courtyard in Bhopal"
-  },
-  "banner-2": {
-    "src": "/images/banner-2",
-    "maxWidth": 1200,
+    "maxWidth": 1800,
     "owned": true,
     "credit": "Antarang Yoga Classes",
     "ratio": 1.3333,
-    "alt": "An elderly couple raising their arms overhead during a yoga session at home"
+    "alt": "A group class balancing in tree pose in the Antarang studio"
+  },
+  "banner-2": {
+    "src": "/images/banner-2",
+    "maxWidth": 1800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.4584,
+    "alt": "A group of women raising their arms in tree pose on a leafy terrace"
   },
   "banner-3": {
     "src": "/images/banner-3",
-    "maxWidth": 1200,
+    "maxWidth": 1800,
     "owned": true,
     "credit": "Antarang Yoga Classes",
-    "ratio": 1,
-    "alt": "Two students practising a breathing exercise on their mats in the studio"
+    "ratio": 1.3333,
+    "alt": "Three women in a deep squat with palms joined on a terrace among trees"
   },
   "banner-4": {
     "src": "/images/banner-4",
-    "maxWidth": 1200,
+    "maxWidth": 1800,
     "owned": true,
     "credit": "Antarang Yoga Classes",
-    "ratio": 2.2212,
-    "alt": "Students lying on yoga mats on the grass during a morning group class in a Bhopal park"
+    "ratio": 1.3333,
+    "alt": "Three students in pigeon pose on their mats in the studio"
   },
   "banner-5": {
     "src": "/images/banner-5",
-    "maxWidth": 1200,
+    "maxWidth": 1800,
     "owned": true,
     "credit": "Antarang Yoga Classes",
-    "ratio": 1.7778,
-    "alt": "Two students stretching their arms overhead on mats during an evening rooftop class"
+    "ratio": 1.3333,
+    "alt": "Students on hands and knees in cat-cow pose in the studio"
   },
   "studio-detail": {
     "src": "/images/studio-detail",
-    "maxWidth": 1200,
+    "maxWidth": 1800,
     "owned": true,
     "credit": "Antarang Yoga Classes",
     "ratio": 0.8
@@ -781,5 +781,653 @@
     "ratio": 0.75,
     "alt": "A woman seated on her bed with palms joined during a home session",
     "category": "home"
+  },
+  "maps-01": {
+    "src": "/images/maps-01",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "Three students in pigeon pose in the studio",
+    "category": "studio"
+  },
+  "maps-02": {
+    "src": "/images/maps-02",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A woman holding a standing pose in the studio",
+    "category": "studio"
+  },
+  "maps-03": {
+    "src": "/images/maps-03",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333,
+    "alt": "A group class balancing in tree pose in the studio",
+    "category": "studio"
+  },
+  "maps-04": {
+    "src": "/images/maps-04",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "Two women in a standing balance on the terrace",
+    "category": "outdoor"
+  },
+  "maps-05": {
+    "src": "/images/maps-05",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.7502,
+    "alt": "Two women in a standing backbend on the terrace",
+    "category": "outdoor"
+  },
+  "maps-06": {
+    "src": "/images/maps-06",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A man balancing in tree pose beside an exercise ball",
+    "category": "studio"
+  },
+  "maps-07": {
+    "src": "/images/maps-07",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.9433,
+    "alt": "A woman in a seated wide-leg stretch, holding her toes",
+    "category": "studio"
+  },
+  "maps-08": {
+    "src": "/images/maps-08",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A woman stretching her arms wide in the studio",
+    "category": "studio"
+  },
+  "maps-09": {
+    "src": "/images/maps-09",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "The empty studio hall with its painted walls",
+    "category": "space"
+  },
+  "maps-10": {
+    "src": "/images/maps-10",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5624,
+    "alt": "A smiling student seated cross-legged",
+    "category": "studio"
+  },
+  "maps-11": {
+    "src": "/images/maps-11",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An older woman seated with palms joined on her mat",
+    "category": "studio"
+  },
+  "maps-12": {
+    "src": "/images/maps-12",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "The building that houses the studio",
+    "category": "space"
+  },
+  "maps-13": {
+    "src": "/images/maps-13",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.6832,
+    "alt": "A woman in a standing side bend on the terrace",
+    "category": "outdoor"
+  },
+  "maps-14": {
+    "src": "/images/maps-14",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "Students practising standing poses in the studio",
+    "category": "studio"
+  },
+  "maps-15": {
+    "src": "/images/maps-15",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "A collage of yoga sessions outdoors and with children",
+    "category": "community"
+  },
+  "maps-16": {
+    "src": "/images/maps-16",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "The open terrace used for outdoor classes",
+    "category": "space"
+  },
+  "maps-17": {
+    "src": "/images/maps-17",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.7502,
+    "alt": "A student lifting both legs into a supported shoulder stand",
+    "category": "studio"
+  },
+  "maps-18": {
+    "src": "/images/maps-18",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.6832,
+    "alt": "A woman in a standing side bend on the terrace, in black and white",
+    "category": "outdoor"
+  },
+  "maps-19": {
+    "src": "/images/maps-19",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "The studio building seen from the street",
+    "category": "space"
+  },
+  "maps-20": {
+    "src": "/images/maps-20",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A teacher guiding students in the studio",
+    "category": "studio"
+  },
+  "maps-21": {
+    "src": "/images/maps-21",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A teacher supporting a student in a standing balance",
+    "category": "studio"
+  },
+  "maps-22": {
+    "src": "/images/maps-22",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A student in a lunge on her mat",
+    "category": "studio"
+  },
+  "maps-23": {
+    "src": "/images/maps-23",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333,
+    "alt": "Students in cat-cow pose in the studio",
+    "category": "studio"
+  },
+  "maps-24": {
+    "src": "/images/maps-24",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333,
+    "alt": "Three women in a deep squat with palms joined on the terrace",
+    "category": "outdoor"
+  },
+  "maps-25": {
+    "src": "/images/maps-25",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.7502,
+    "alt": "Two women in tree pose with palms joined overhead on the terrace",
+    "category": "outdoor"
+  },
+  "maps-26": {
+    "src": "/images/maps-26",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A man in a seated twist on a blue mat",
+    "category": "studio"
+  },
+  "maps-27": {
+    "src": "/images/maps-27",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A woman stretching up onto her toes in the studio",
+    "category": "studio"
+  },
+  "maps-28": {
+    "src": "/images/maps-28",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A woman seated on her mat with arms raised",
+    "category": "studio"
+  },
+  "maps-29": {
+    "src": "/images/maps-29",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student in a supported backbend over a bolster",
+    "category": "studio"
+  },
+  "maps-30": {
+    "src": "/images/maps-30",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student moving through a kneeling pose",
+    "category": "studio"
+  },
+  "maps-31": {
+    "src": "/images/maps-31",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "The teacher with an elderly couple at a community yoga session",
+    "category": "community"
+  },
+  "maps-32": {
+    "src": "/images/maps-32",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "A group of seniors and volunteers at a community yoga session",
+    "category": "community"
+  },
+  "maps-33": {
+    "src": "/images/maps-33",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "Students in child’s pose in the studio",
+    "category": "studio"
+  },
+  "maps-34": {
+    "src": "/images/maps-34",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A student stretching against the studio wall",
+    "category": "studio"
+  },
+  "maps-35": {
+    "src": "/images/maps-35",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student in a seated twist on her mat",
+    "category": "studio"
+  },
+  "maps-36": {
+    "src": "/images/maps-36",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A student moving her arms in a standing exercise",
+    "category": "studio"
+  },
+  "maps-37": {
+    "src": "/images/maps-37",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An older woman seated cross-legged with palms joined",
+    "category": "studio"
+  },
+  "maps-38": {
+    "src": "/images/maps-38",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "The teacher with seniors at a community session",
+    "category": "community"
+  },
+  "maps-39": {
+    "src": "/images/maps-39",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.7667,
+    "alt": "A community yoga session being filmed",
+    "category": "community"
+  },
+  "maps-40": {
+    "src": "/images/maps-40",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5624,
+    "alt": "A smiling older woman seated in a breathing practice",
+    "category": "studio"
+  },
+  "maps-41": {
+    "src": "/images/maps-41",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A teacher helping a student into a standing balance",
+    "category": "studio"
+  },
+  "maps-42": {
+    "src": "/images/maps-42",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333,
+    "alt": "Three students in pigeon pose in the studio",
+    "category": "studio"
+  },
+  "maps-43": {
+    "src": "/images/maps-43",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "Four women in standing poses on the terrace",
+    "category": "outdoor"
+  },
+  "maps-44": {
+    "src": "/images/maps-44",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "A woman balancing on one leg, holding her raised foot, on the terrace",
+    "category": "outdoor"
+  },
+  "maps-45": {
+    "src": "/images/maps-45",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student resting in child’s pose",
+    "category": "studio"
+  },
+  "maps-46": {
+    "src": "/images/maps-46",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student in a seated twist on a blue mat",
+    "category": "studio"
+  },
+  "maps-47": {
+    "src": "/images/maps-47",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An older woman seated with palms joined",
+    "category": "studio"
+  },
+  "maps-48": {
+    "src": "/images/maps-48",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.606,
+    "alt": "An older man in tree pose with palms joined",
+    "category": "studio"
+  },
+  "maps-49": {
+    "src": "/images/maps-49",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student in a seated twist in front of the class",
+    "category": "studio"
+  },
+  "maps-50": {
+    "src": "/images/maps-50",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5624,
+    "alt": "A smiling woman seated cross-legged",
+    "category": "studio"
+  },
+  "maps-51": {
+    "src": "/images/maps-51",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3581,
+    "alt": "A student practising a breathing exercise on a live online class",
+    "category": "online"
+  },
+  "maps-52": {
+    "src": "/images/maps-52",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.7778,
+    "alt": "Three students in seated breathing practice",
+    "category": "studio"
+  },
+  "maps-53": {
+    "src": "/images/maps-53",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "Students in a deep forward fold on their mats",
+    "category": "studio"
+  },
+  "maps-54": {
+    "src": "/images/maps-54",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333,
+    "alt": "A mother practising breathing beside her young son on their mats",
+    "category": "kids"
+  },
+  "maps-55": {
+    "src": "/images/maps-55",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A student standing on the terrace with hands together",
+    "category": "outdoor"
+  },
+  "maps-56": {
+    "src": "/images/maps-56",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.4584,
+    "alt": "A group raising their arms in tree pose on the terrace",
+    "category": "outdoor"
+  },
+  "maps-57": {
+    "src": "/images/maps-57",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student balancing in boat pose",
+    "category": "studio"
+  },
+  "maps-58": {
+    "src": "/images/maps-58",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A woman seated in butterfly pose with palms joined",
+    "category": "studio"
+  },
+  "maps-59": {
+    "src": "/images/maps-59",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student folding forward over a rolled blanket",
+    "category": "studio"
+  },
+  "maps-60": {
+    "src": "/images/maps-60",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5527,
+    "alt": "A smiling woman with palms joined in greeting",
+    "category": "studio"
+  },
+  "maps-61": {
+    "src": "/images/maps-61",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "Students seated on their mats in the bright studio",
+    "category": "studio"
+  },
+  "maps-62": {
+    "src": "/images/maps-62",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A teacher guiding a child and adults through stretches",
+    "category": "studio"
+  },
+  "maps-63": {
+    "src": "/images/maps-63",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "A woman holding her foot in a standing stretch on the terrace",
+    "category": "outdoor"
+  },
+  "maps-64": {
+    "src": "/images/maps-64",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A smiling woman seated cross-legged with palms joined",
+    "category": "studio"
+  },
+  "maps-65": {
+    "src": "/images/maps-65",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A teacher adjusting a student’s standing side bend",
+    "category": "studio"
+  },
+  "maps-66": {
+    "src": "/images/maps-66",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student in a seated twist with one arm raised",
+    "category": "studio"
+  },
+  "maps-67": {
+    "src": "/images/maps-67",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student reaching into a low lunge with one arm raised",
+    "category": "studio"
+  },
+  "maps-68": {
+    "src": "/images/maps-68",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "Students bending forward during a group class",
+    "category": "studio"
+  },
+  "maps-69": {
+    "src": "/images/maps-69",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student lifting her knee in a balance on the terrace",
+    "category": "outdoor"
+  },
+  "maps-70": {
+    "src": "/images/maps-70",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A student holding her raised foot in a standing balance",
+    "category": "outdoor"
+  },
+  "maps-71": {
+    "src": "/images/maps-71",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A teacher helping a student into a standing balance",
+    "category": "studio"
+  },
+  "maps-72": {
+    "src": "/images/maps-72",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A smiling woman seated cross-legged in the studio",
+    "category": "studio"
   }
 }

@@ -5,7 +5,7 @@ import { ButtonLink } from '../common/Button';
 import styles from './HomeExtras.module.css';
 
 /** A hand-picked mix across studio, home, rooftop, online and kids. */
-const PICKS = ['gallery-01', 'gallery-03', 'gallery-21', 'gallery-42', 'gallery-09', 'gallery-08', 'gallery-24', 'gallery-12'];
+const PICKS = ['maps-03', 'maps-56', 'gallery-21', 'maps-54', 'maps-44', 'maps-24', 'maps-48', 'maps-42'];
 
 /** Home: a mosaic of real class photos leading to the gallery. */
 export default function PhotoStrip() {

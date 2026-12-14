@@ -65,9 +65,9 @@ for (const [slot, sel] of Object.entries(selection)) {
   for (const width of widths) {
     const img = sharp(graded).resize({ width });
     const name = path.join(outDir, `${slot}-${width}`);
-    await img.clone().avif({ quality: 50, effort: 5 }).toFile(`${name}.avif`);
-    await img.clone().webp({ quality: 74 }).toFile(`${name}.webp`);
-    await img.clone().jpeg({ quality: 78, mozjpeg: true, progressive: true }).toFile(`${name}.jpg`);
+    await img.clone().avif({ quality: slot.startsWith('banner') ? 64 : 50, effort: 5 }).toFile(`${name}.avif`);
+    await img.clone().webp({ quality: slot.startsWith('banner') ? 84 : 74 }).toFile(`${name}.webp`);
+    await img.clone().jpeg({ quality: slot.startsWith('banner') ? 86 : 78, mozjpeg: true, progressive: true }).toFile(`${name}.jpg`);
   }
   manifest[slot] = {
     src: `/images/${slot}`,

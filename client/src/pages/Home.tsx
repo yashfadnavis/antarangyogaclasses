@@ -43,7 +43,7 @@ export default function Home() {
     <div ref={scope}>
       <Hero />
       <Services />
-      <CallStrip />
+      <CallStrip channel="whatsapp" />
       <AgeGroups />
       <TwoWays />
       <ClassVideos />
@@ -52,7 +52,7 @@ export default function Home() {
       <Testimonials limit={3} />
       <PhotoStrip />
       <HomeFaq />
-      <CallStrip title="Ready to start yoga in Bhopal?" text="Call or WhatsApp us today and book your first class." />
+      <CallStrip title="Ready to start yoga in Bhopal?" text="Call us today and book your first class." channel="call" />
       <FinalCta title={['Your practice', 'begins here.']} />
     </div>
   );

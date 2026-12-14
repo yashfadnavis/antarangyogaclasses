@@ -11,11 +11,11 @@ import styles from './Hero.module.css';
 
 /** Banner slides: the owner's own photos, each with a short tag naming what it shows. */
 const SLIDES = [
-  { slot: 'banner-1', tag: 'Group yoga classes in Bhopal', focal: '50% 60%' },
-  { slot: 'banner-2', tag: 'Personal yoga trainer at your home', focal: '50% 35%' },
-  { slot: 'banner-3', tag: 'Live online yoga classes', focal: '50% 45%' },
-  { slot: 'banner-4', tag: 'Yoga for every age group', focal: '50% 70%' },
-  { slot: 'banner-5', tag: 'Yoga for back pain, diabetes and stress', focal: '50% 55%' },
+  { slot: 'banner-1', tag: 'Group yoga classes in Bhopal', focal: '50% 45%' },
+  { slot: 'banner-2', tag: 'Yoga on the terrace, in the open air', focal: '50% 40%' },
+  { slot: 'banner-3', tag: 'Strength and balance for every body', focal: '50% 50%' },
+  { slot: 'banner-4', tag: 'Studio classes in Gautam Nagar', focal: '50% 55%' },
+  { slot: 'banner-5', tag: 'Yoga for back pain and stiffness', focal: '50% 55%' },
 ] as const;
 
 /** Areas our students come from (from their Google reviews), plus the studio's own neighbourhood. */

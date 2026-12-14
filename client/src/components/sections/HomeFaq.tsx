@@ -34,7 +34,7 @@ export default function HomeFaq() {
         </div>
 
         <p className={styles.foot}>
-          For anything else about yoga classes in Bhopal, call or WhatsApp us.{' '}
+          For anything else about yoga classes in Bhopal, message us on WhatsApp.{' '}
           <Link to="/faq" className={styles.all}>
             View all FAQs
             <ArrowRight aria-hidden="true" size={16} strokeWidth={1.8} />

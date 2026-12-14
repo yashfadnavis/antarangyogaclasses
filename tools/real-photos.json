@@ -1,35 +1,32 @@
 {
   "banner-1": {
     "ratio": "source",
-    "alt": "A group yoga class practising together on mats in an open courtyard in Bhopal",
-    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (7).jpeg",
+    "alt": "A group class balancing in tree pose in the Antarang studio",
+    "file": "maps/m03.jpg",
     "maxWidth": 1800
   },
   "banner-2": {
     "ratio": "source",
-    "alt": "An elderly couple raising their arms overhead during a yoga session at home",
-    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (16).jpeg",
+    "alt": "A group of women raising their arms in tree pose on a leafy terrace",
+    "file": "maps/m56.jpg",
     "maxWidth": 1800
   },
   "banner-3": {
     "ratio": "source",
-    "alt": "Two students practising a breathing exercise on their mats in the studio",
-    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (4).jpeg",
+    "alt": "Three women in a deep squat with palms joined on a terrace among trees",
+    "file": "maps/m24.jpg",
     "maxWidth": 1800
   },
   "banner-4": {
     "ratio": "source",
-    "crop": {
-      "b": 0.4
-    },
-    "alt": "Students lying on yoga mats on the grass during a morning group class in a Bhopal park",
-    "file": "WhatsApp Image 2026-12-13 at 16.20.06.jpeg",
+    "alt": "Three students in pigeon pose on their mats in the studio",
+    "file": "maps/m42.jpg",
     "maxWidth": 1800
   },
   "banner-5": {
     "ratio": "source",
-    "alt": "Two students stretching their arms overhead on mats during an evening rooftop class",
-    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (1).jpeg",
+    "alt": "Students on hands and knees in cat-cow pose in the studio",
+    "file": "maps/m23.jpg",
     "maxWidth": 1800
   },
   "hero": {
@@ -43,13 +40,14 @@
     "file": "WhatsApp Image 2026-12-13 at 16.20.06 (4).jpeg"
   },
   "studio": {
+    "file": "maps/m42.jpg",
     "ratio": 0.75,
-    "position": "centre",
-    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (10).jpeg"
+    "position": "centre"
   },
   "studio-detail": {
+    "file": "maps/m09.jpg",
     "ratio": 0.8,
-    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (27).jpeg"
+    "position": "centre"
   },
   "online": {
     "file": "WhatsApp Image 2026-12-13 at 16.20.14 (9).jpeg",
@@ -617,5 +615,509 @@
     "category": "home",
     "maxWidth": 1200,
     "file": "WhatsApp Image 2026-12-13 at 16.20.15 (9).jpeg"
+  },
+  "maps-01": {
+    "ratio": "source",
+    "alt": "Three students in pigeon pose in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m01.jpg"
+  },
+  "maps-02": {
+    "ratio": "source",
+    "alt": "A woman holding a standing pose in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m02.jpg"
+  },
+  "maps-03": {
+    "ratio": "source",
+    "alt": "A group class balancing in tree pose in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m03.jpg"
+  },
+  "maps-04": {
+    "ratio": "source",
+    "alt": "Two women in a standing balance on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m04.jpg"
+  },
+  "maps-05": {
+    "ratio": "source",
+    "alt": "Two women in a standing backbend on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m05.jpg"
+  },
+  "maps-06": {
+    "ratio": "source",
+    "alt": "A man balancing in tree pose beside an exercise ball",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m06.jpg"
+  },
+  "maps-07": {
+    "ratio": "source",
+    "alt": "A woman in a seated wide-leg stretch, holding her toes",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m07.jpg"
+  },
+  "maps-08": {
+    "ratio": "source",
+    "alt": "A woman stretching her arms wide in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m08.jpg"
+  },
+  "maps-09": {
+    "ratio": "source",
+    "alt": "The empty studio hall with its painted walls",
+    "category": "space",
+    "maxWidth": 1200,
+    "file": "maps/m09.jpg"
+  },
+  "maps-10": {
+    "ratio": "source",
+    "alt": "A smiling student seated cross-legged",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m10.jpg"
+  },
+  "maps-11": {
+    "ratio": "source",
+    "alt": "An older woman seated with palms joined on her mat",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m11.jpg"
+  },
+  "maps-12": {
+    "ratio": "source",
+    "alt": "The building that houses the studio",
+    "category": "space",
+    "maxWidth": 1200,
+    "file": "maps/m12.jpg"
+  },
+  "maps-13": {
+    "ratio": "source",
+    "alt": "A woman in a standing side bend on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m13.jpg"
+  },
+  "maps-14": {
+    "ratio": "source",
+    "alt": "Students practising standing poses in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m14.jpg"
+  },
+  "maps-15": {
+    "ratio": "source",
+    "alt": "A collage of yoga sessions outdoors and with children",
+    "category": "community",
+    "maxWidth": 1200,
+    "file": "maps/m15.jpg"
+  },
+  "maps-16": {
+    "ratio": "source",
+    "alt": "The open terrace used for outdoor classes",
+    "category": "space",
+    "maxWidth": 1200,
+    "file": "maps/m16.jpg"
+  },
+  "maps-17": {
+    "ratio": "source",
+    "alt": "A student lifting both legs into a supported shoulder stand",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m17.jpg"
+  },
+  "maps-18": {
+    "ratio": "source",
+    "alt": "A woman in a standing side bend on the terrace, in black and white",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m18.jpg"
+  },
+  "maps-19": {
+    "ratio": "source",
+    "alt": "The studio building seen from the street",
+    "category": "space",
+    "maxWidth": 1200,
+    "file": "maps/m19.jpg"
+  },
+  "maps-20": {
+    "ratio": "source",
+    "alt": "A teacher guiding students in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m20.jpg"
+  },
+  "maps-21": {
+    "ratio": "source",
+    "alt": "A teacher supporting a student in a standing balance",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m21.jpg"
+  },
+  "maps-22": {
+    "ratio": "source",
+    "alt": "A student in a lunge on her mat",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m22.jpg"
+  },
+  "maps-23": {
+    "ratio": "source",
+    "alt": "Students in cat-cow pose in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m23.jpg"
+  },
+  "maps-24": {
+    "ratio": "source",
+    "alt": "Three women in a deep squat with palms joined on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m24.jpg"
+  },
+  "maps-25": {
+    "ratio": "source",
+    "alt": "Two women in tree pose with palms joined overhead on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m25.jpg"
+  },
+  "maps-26": {
+    "ratio": "source",
+    "alt": "A man in a seated twist on a blue mat",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m26.jpg"
+  },
+  "maps-27": {
+    "ratio": "source",
+    "alt": "A woman stretching up onto her toes in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m27.jpg"
+  },
+  "maps-28": {
+    "ratio": "source",
+    "alt": "A woman seated on her mat with arms raised",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m28.jpg"
+  },
+  "maps-29": {
+    "ratio": "source",
+    "alt": "A student in a supported backbend over a bolster",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m29.jpg"
+  },
+  "maps-30": {
+    "ratio": "source",
+    "alt": "A student moving through a kneeling pose",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m30.jpg"
+  },
+  "maps-31": {
+    "ratio": "source",
+    "alt": "The teacher with an elderly couple at a community yoga session",
+    "category": "community",
+    "maxWidth": 1200,
+    "file": "maps/m31.jpg"
+  },
+  "maps-32": {
+    "ratio": "source",
+    "alt": "A group of seniors and volunteers at a community yoga session",
+    "category": "community",
+    "maxWidth": 1200,
+    "file": "maps/m32.jpg"
+  },
+  "maps-33": {
+    "ratio": "source",
+    "alt": "Students in child’s pose in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m33.jpg"
+  },
+  "maps-34": {
+    "ratio": "source",
+    "alt": "A student stretching against the studio wall",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m34.jpg"
+  },
+  "maps-35": {
+    "ratio": "source",
+    "alt": "A student in a seated twist on her mat",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m35.jpg"
+  },
+  "maps-36": {
+    "ratio": "source",
+    "alt": "A student moving her arms in a standing exercise",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m36.jpg"
+  },
+  "maps-37": {
+    "ratio": "source",
+    "alt": "An older woman seated cross-legged with palms joined",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m37.jpg"
+  },
+  "maps-38": {
+    "ratio": "source",
+    "alt": "The teacher with seniors at a community session",
+    "category": "community",
+    "maxWidth": 1200,
+    "file": "maps/m38.jpg"
+  },
+  "maps-39": {
+    "ratio": "source",
+    "alt": "A community yoga session being filmed",
+    "category": "community",
+    "maxWidth": 1200,
+    "file": "maps/m39.jpg"
+  },
+  "maps-40": {
+    "ratio": "source",
+    "alt": "A smiling older woman seated in a breathing practice",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m40.jpg"
+  },
+  "maps-41": {
+    "ratio": "source",
+    "alt": "A teacher helping a student into a standing balance",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m41.jpg"
+  },
+  "maps-42": {
+    "ratio": "source",
+    "alt": "Three students in pigeon pose in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m42.jpg"
+  },
+  "maps-43": {
+    "ratio": "source",
+    "alt": "Four women in standing poses on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m43.jpg"
+  },
+  "maps-44": {
+    "ratio": "source",
+    "alt": "A woman balancing on one leg, holding her raised foot, on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m44.jpg"
+  },
+  "maps-45": {
+    "ratio": "source",
+    "alt": "A student resting in child’s pose",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m45.jpg"
+  },
+  "maps-46": {
+    "ratio": "source",
+    "alt": "A student in a seated twist on a blue mat",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m46.jpg"
+  },
+  "maps-47": {
+    "ratio": "source",
+    "alt": "An older woman seated with palms joined",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m47.jpg"
+  },
+  "maps-48": {
+    "ratio": "source",
+    "alt": "An older man in tree pose with palms joined",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m48.jpg"
+  },
+  "maps-49": {
+    "ratio": "source",
+    "alt": "A student in a seated twist in front of the class",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m49.jpg"
+  },
+  "maps-50": {
+    "ratio": "source",
+    "alt": "A smiling woman seated cross-legged",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m50.jpg"
+  },
+  "maps-51": {
+    "ratio": "source",
+    "alt": "A student practising a breathing exercise on a live online class",
+    "category": "online",
+    "maxWidth": 1200,
+    "file": "maps/m51.jpg"
+  },
+  "maps-52": {
+    "ratio": "source",
+    "alt": "Three students in seated breathing practice",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m52.jpg"
+  },
+  "maps-53": {
+    "ratio": "source",
+    "alt": "Students in a deep forward fold on their mats",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m53.jpg"
+  },
+  "maps-54": {
+    "ratio": "source",
+    "alt": "A mother practising breathing beside her young son on their mats",
+    "category": "kids",
+    "maxWidth": 1200,
+    "file": "maps/m54.jpg"
+  },
+  "maps-55": {
+    "ratio": "source",
+    "alt": "A student standing on the terrace with hands together",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m55.jpg"
+  },
+  "maps-56": {
+    "ratio": "source",
+    "alt": "A group raising their arms in tree pose on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m56.jpg"
+  },
+  "maps-57": {
+    "ratio": "source",
+    "alt": "A student balancing in boat pose",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m57.jpg"
+  },
+  "maps-58": {
+    "ratio": "source",
+    "alt": "A woman seated in butterfly pose with palms joined",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m58.jpg"
+  },
+  "maps-59": {
+    "ratio": "source",
+    "alt": "A student folding forward over a rolled blanket",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m59.jpg"
+  },
+  "maps-60": {
+    "ratio": "source",
+    "alt": "A smiling woman with palms joined in greeting",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m60.jpg"
+  },
+  "maps-61": {
+    "ratio": "source",
+    "alt": "Students seated on their mats in the bright studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m61.jpg"
+  },
+  "maps-62": {
+    "ratio": "source",
+    "alt": "A teacher guiding a child and adults through stretches",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m62.jpg"
+  },
+  "maps-63": {
+    "ratio": "source",
+    "alt": "A woman holding her foot in a standing stretch on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m63.jpg"
+  },
+  "maps-64": {
+    "ratio": "source",
+    "alt": "A smiling woman seated cross-legged with palms joined",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m64.jpg"
+  },
+  "maps-65": {
+    "ratio": "source",
+    "alt": "A teacher adjusting a student’s standing side bend",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m65.jpg"
+  },
+  "maps-66": {
+    "ratio": "source",
+    "alt": "A student in a seated twist with one arm raised",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m66.jpg"
+  },
+  "maps-67": {
+    "ratio": "source",
+    "alt": "A student reaching into a low lunge with one arm raised",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m67.jpg"
+  },
+  "maps-68": {
+    "ratio": "source",
+    "alt": "Students bending forward during a group class",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m68.jpg"
+  },
+  "maps-69": {
+    "ratio": "source",
+    "alt": "A student lifting her knee in a balance on the terrace",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m69.jpg"
+  },
+  "maps-70": {
+    "ratio": "source",
+    "alt": "A student holding her raised foot in a standing balance",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "maps/m70.jpg"
+  },
+  "maps-71": {
+    "ratio": "source",
+    "alt": "A teacher helping a student into a standing balance",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m71.jpg"
+  },
+  "maps-72": {
+    "ratio": "source",
+    "alt": "A smiling woman seated cross-legged in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "maps/m72.jpg"
   }
 }

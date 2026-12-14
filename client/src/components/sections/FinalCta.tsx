@@ -4,10 +4,11 @@ import SpiralMark from '../brand/SpiralMark';
 import SpiralLine from '../brand/SpiralLine';
 import { ButtonA, ButtonLink } from '../common/Button';
 import { gsap, motionDisabled, useGSAP } from '../motion/gsap';
-import { hasWhatsApp, whatsAppHref } from '../../lib/contact';
+import { contact, hasWhatsApp, telHref, whatsAppHref } from '../../lib/contact';
 import styles from './FinalCta.module.css';
 
-export default function FinalCta({ title = ['Your journey inward', 'begins here.'] }: { title?: string[] }) {
+/** Offers one contact channel (WhatsApp by default); pass channel="call" where the section above already offers WhatsApp. */
+export default function FinalCta({ title = ['Your journey inward', 'begins here.'], channel = 'whatsapp' }: { title?: string[]; channel?: 'call' | 'whatsapp' }) {
   const root = useRef<HTMLElement>(null);
   const line = useRef<SVGPathElement>(null);
   const wa = whatsAppHref();
@@ -43,7 +44,11 @@ export default function FinalCta({ title = ['Your journey inward', 'begins here.
           <ButtonLink to="/online" variant="ghost-light" size="lg">
             Join online
           </ButtonLink>
-          {hasWhatsApp && wa ? (
+          {channel === 'call' && contact.phone ? (
+            <ButtonA href={telHref(contact.phone)} variant="text-light">
+              Call {contact.phone}
+            </ButtonA>
+          ) : hasWhatsApp && wa ? (
             <ButtonA href={wa} variant="text-light">
               Ask us on WhatsApp
             </ButtonA>

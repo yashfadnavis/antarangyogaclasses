@@ -109,14 +109,16 @@ export const testimonials: Testimonial[] = [
 export const GALLERY_GROUPS = [
   { id: 'studio', label: 'Studio classes' },
   { id: 'home', label: 'Personal trainer at home' },
-  { id: 'outdoor', label: 'Park & rooftop' },
+  { id: 'outdoor', label: 'Terrace, park & rooftop' },
   { id: 'online', label: 'Online classes' },
   { id: 'kids', label: 'Kids' },
+  { id: 'community', label: 'Community events' },
+  { id: 'space', label: 'Our studio space' },
 ] as const;
 
 /** Every gallery photo is the owner's own, imported by tools/import-real-photos.mjs (slots gallery-01, gallery-02, ...). */
 const GROUP_ORDER: string[] = GALLERY_GROUPS.map((g) => g.id);
-export const gallery: GalleryItem[] = slotsWithPrefix('gallery-').map((slot) => {
+export const gallery: GalleryItem[] = [...slotsWithPrefix("maps-"), ...slotsWithPrefix("gallery-")].map((slot) => {
   const img = getImage(slot);
   return {
     id: slot,

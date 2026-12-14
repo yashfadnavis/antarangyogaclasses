@@ -1,9 +1,10 @@
-/** Main menu, in the order the owner asked for (2026-12-06). */
+/** Main menu, in the order the owner asked for (2026-12-06); Gallery added 2026-12-14. */
 export const NAV = [
   { to: '/services', label: 'Services' },
   { to: '/locations', label: 'Locations' },
   { to: '/online', label: 'Online Yoga Classes' },
   { to: '/testimonials', label: 'Testimonials' },
+  { to: '/gallery', label: 'Gallery' },
   { to: '/our-story', label: 'About Us' },
   { to: '/programs', label: 'Yoga Types' },
 ] as const;
@@ -13,7 +14,6 @@ export const SECONDARY_NAV = [
   { to: '/schedule', label: 'Schedule & Pricing' },
   { to: '/contact', label: 'Contact' },
   { to: '/instructors', label: 'Instructors' },
-  { to: '/gallery', label: 'Gallery' },
   { to: '/blog', label: 'Journal' },
   { to: '/faq', label: 'FAQ' },
 ] as const;
