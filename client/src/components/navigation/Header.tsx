@@ -48,7 +48,7 @@ export default function Header() {
         </nav>
 
         <div className={styles.actions}>
-          <ButtonLink to={enquiryPath({ intent: 'trial' })} variant={onDark ? 'light' : 'primary'} className={styles.cta}>
+          <ButtonLink to={enquiryPath({ intent: 'trial' })} className={styles.cta}>
             Book a class
           </ButtonLink>
           <button

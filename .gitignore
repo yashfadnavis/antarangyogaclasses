@@ -23,3 +23,5 @@ client/public/uploads/
 .vercel/
 docs/qa/police/*/*.png
 .functions-check/
+Gallery/
+Banner Exmple.mp4

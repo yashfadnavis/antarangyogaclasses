@@ -65,7 +65,7 @@ export default function Online() {
         }
       >
         <div className={styles.headActions} data-reveal="fade">
-          <ButtonLink to={enquiryPath({ format: 'online', intent: 'trial' })} variant="light">
+          <ButtonLink to={enquiryPath({ format: 'online', intent: 'trial' })}>
             Request an online class
           </ButtonLink>
         </div>

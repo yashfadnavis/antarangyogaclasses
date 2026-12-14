@@ -51,7 +51,7 @@ export default function TwoWays() {
                 </li>
               ))}
             </ul>
-            <ButtonLink to="/online" variant="light">
+            <ButtonLink to="/online">
               Explore online classes
             </ButtonLink>
           </div>

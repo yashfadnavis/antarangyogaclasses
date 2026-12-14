@@ -1,58 +1,90 @@
-import { forwardRef, useRef } from 'react';
-import { Phone } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { MapPin, Pause, Phone, Play } from 'lucide-react';
 import { ButtonA, ButtonLink } from '../common/Button';
 import { contact, telHref } from '../../lib/contact';
 import { enquiryPath } from '../../lib/routes';
 import Picture from '../media/Picture';
-import SpiralLine from '../brand/SpiralLine';
-import { gsap, motionDisabled, useGSAP } from '../motion/gsap';
+import { motionDisabled } from '../motion/gsap';
 import HeroForm from './HeroForm';
 import styles from './Hero.module.css';
 
-const HEADLINE = ['Top Rated Yoga', 'Classes in Bhopal'];
+/** Banner slides: the owner's own photos, each with a short tag naming what it shows. */
+const SLIDES = [
+  { slot: 'banner-1', tag: 'Group yoga classes in Bhopal', focal: '50% 60%' },
+  { slot: 'banner-2', tag: 'Personal yoga trainer at your home', focal: '50% 35%' },
+  { slot: 'banner-3', tag: 'Live online yoga classes', focal: '50% 45%' },
+  { slot: 'banner-4', tag: 'Yoga for every age group', focal: '50% 70%' },
+  { slot: 'banner-5', tag: 'Yoga for back pain, diabetes and stress', focal: '50% 55%' },
+] as const;
+
+/** Areas our students come from (from their Google reviews), plus the studio's own neighbourhood. */
+const AREAS = ['Gautam Nagar', 'Govindpura', 'Arera Colony', 'Shahpura', 'Gulmohar Colony', 'Bawadia Kalan', 'Kolar Road', 'VIP Road'];
+
+const INTERVAL = 6500;
 
 export default function Hero() {
-  const root = useRef<HTMLElement>(null);
-  const spiral = useRef<SVGPathElement>(null);
-  const progress = useRef<SVGPathElement>(null);
+  const [active, setActive] = useState(0);
+  const [loadRest, setLoadRest] = useState(false);
+  const [playing, setPlaying] = useState(true);
+  const [held, setHeld] = useState(false);
 
-  useGSAP(
-    () => {
-      if (motionDisabled()) return;
-      // The headline, arch and copy enter with CSS animations (they start on first paint, so LCP never waits for JS).
-      // GSAP adds the parts that need it: the spiral drawing in, and scroll-linked motion.
-      gsap.fromTo(spiral.current, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.4, ease: 'power2.inOut', delay: 0.2 });
+  // Only the first slide loads with the page; the rest wait until the page has finished loading.
+  useEffect(() => {
+    if (motionDisabled()) setPlaying(false);
+    const go = () => setLoadRest(true);
+    if (document.readyState === 'complete') go();
+    else window.addEventListener('load', go, { once: true });
+    return () => window.removeEventListener('load', go);
+  }, []);
 
-      // Scroll cue: the small (40px) spiral fills as the hero scrolls away; it stops updating once the hero is gone.
-      gsap.fromTo(
-        progress.current,
-        { strokeDashoffset: 1 },
-        { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: root.current, start: 'top top', end: 'bottom top', scrub: true } },
-      );
-    },
-    { scope: root },
-  );
+  useEffect(() => {
+    if (!loadRest || !playing || held) return;
+    const t = window.setTimeout(() => setActive((a) => (a + 1) % SLIDES.length), INTERVAL);
+    return () => window.clearTimeout(t);
+  }, [active, loadRest, playing, held]);
 
   return (
-    <section ref={root} className={`surface-deep ${styles.hero}`} data-surface="dark" aria-labelledby="hero-title">
+    <section
+      className={`surface-deep ${styles.hero}`}
+      data-surface="dark"
+      aria-labelledby="hero-title"
+      onPointerEnter={() => setHeld(true)}
+      onPointerLeave={() => setHeld(false)}
+      onFocusCapture={() => setHeld(true)}
+      onBlurCapture={() => setHeld(false)}
+    >
+      <div className={styles.slides} aria-hidden="true">
+        {SLIDES.map((s, i) =>
+          i === 0 || loadRest ? (
+            <div key={s.slot} className={styles.slide} data-active={i === active || undefined} style={{ ['--focal' as string]: s.focal }}>
+              <Picture slot={s.slot} fill priority={i === 0} sizes="100vw" alt="" />
+            </div>
+          ) : null,
+        )}
+        <div className={styles.scrim} />
+      </div>
+
       <div className={`container ${styles.grid}`}>
         <div className={styles.copy}>
+          <p className={styles.tag} data-hero-fade aria-live="polite">
+            <span className={styles.tagDot} aria-hidden="true" />
+            <span key={active} className={styles.tagText}>
+              {SLIDES[active].tag}
+            </span>
+          </p>
+
           <h1 id="hero-title" className={`t-display ${styles.title}`}>
-            {HEADLINE.map((l, i) => (
-              <span className="line" key={i}>
-                <span>{l}</span>
-                {i === 0 ? ' ' : null}
-              </span>
-            ))}
+            <span className={styles.line}>Top Rated Yoga Classes</span> <span className={`${styles.line} ${styles.accent}`}>in Bhopal</span>
           </h1>
 
           <p className={`t-lead ${styles.lead}`} data-hero-fade>
-            Group classes at our Gautam Nagar studio, a personal yoga trainer at your home, and online classes, for every age group.
-            Yoga for back pain, diabetes, weight loss, stress and kids.
+            Group classes at our Gautam Nagar studio, a personal yoga trainer at your home, and live online classes, for kids, adults and
+            seniors.
           </p>
 
           <div className={styles.actions} data-hero-fade>
-            <ButtonLink to={enquiryPath({ intent: 'trial' })} variant="light" size="lg">
+            <ButtonLink to={enquiryPath({ intent: 'trial' })} size="lg">
               Book your yoga class
             </ButtonLink>
             {contact.phone ? (
@@ -63,61 +95,51 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className={styles.media}>
-          <div className={styles.spiral} aria-hidden="true">
-            <SpiralLine ref={spiral} turns={3.4} rotate={150} strokeWidth={1.1} className={styles.spiralSvg} />
-          </div>
-          <div className={styles.archWrap}>
-          <div className={styles.archClip}>
-            <div className={styles.archInner}>
-              <Picture slot="hero" priority fill sizes="(min-width: 900px) 30vw, 70vw" />
+        <div className={styles.formWrap} data-hero-fade data-hide-floating>
+          <HeroForm />
+        </div>
+      </div>
+
+      <div className={styles.foot}>
+        <div className={`container ${styles.footInner}`}>
+          <ul role="list" className={styles.areas} aria-label="Areas we serve in Bhopal">
+            <li className={styles.areasLabel}>
+              <MapPin size={14} strokeWidth={2} aria-hidden="true" /> Serving
+            </li>
+            {AREAS.map((a) => (
+              <li key={a}>{a}</li>
+            ))}
+          </ul>
+          <div className={styles.controls}>
+            <div className={styles.dots} role="group" aria-label="Banner photos">
+              {SLIDES.map((s, i) => (
+                <button
+                  key={s.slot}
+                  type="button"
+                  className={styles.dot}
+                  aria-current={i === active || undefined}
+                  onClick={() => {
+                    setLoadRest(true);
+                    setActive(i);
+                  }}
+                >
+                  <span className="visually-hidden">
+                    Photo {i + 1}: {s.tag}
+                  </span>
+                </button>
+              ))}
             </div>
-          </div>
-          </div>
-          <div className={styles.formWrap} data-hero-fade data-hide-floating>
-            <HeroForm />
+            <button type="button" className={styles.pause} onClick={() => setPlaying((p) => !p)} aria-pressed={!playing}>
+              {playing ? <Pause size={14} aria-hidden="true" /> : <Play size={14} aria-hidden="true" />}
+              <span className="visually-hidden">{playing ? 'Pause' : 'Play'} the banner slideshow</span>
+            </button>
           </div>
         </div>
       </div>
 
-      <div className={`container ${styles.foot}`} data-hero-fade>
-        <ul role="list" className={styles.formats} aria-label="Ways to practise">
-          <li>Group classes in Gautam Nagar</li>
-          <li>Personal yoga trainer at home</li>
-          <li>Online yoga classes</li>
-        </ul>
-        <a href="#services" className={styles.scroll}>
-          <svg viewBox="0 0 200 200" aria-hidden="true" className={styles.scrollSpiral}>
-            <SpiralTrack />
-            <SpiralProgress ref={progress} />
-          </svg>
-          <span className="visually-hidden">Skip to our services</span>
-        </a>
-      </div>
+      <Link to={enquiryPath({ intent: 'trial' })} className={styles.sideTab}>
+        Enquire now
+      </Link>
     </section>
   );
 }
-
-function spiralD(turns = 2.6) {
-  const pts: string[] = [];
-  const steps = Math.round(turns * 60);
-  for (let i = 0; i <= steps; i++) {
-    const t = i / steps;
-    const r = 8 + 86 * Math.pow(1 - t, 1.1);
-    const a = -Math.PI / 2 + t * turns * Math.PI * 2;
-    pts.push(`${i ? 'L' : 'M'}${(100 + r * Math.cos(a)).toFixed(1)} ${(100 + r * Math.sin(a)).toFixed(1)}`);
-  }
-  return pts.join(' ');
-}
-const SCROLL_D = spiralD();
-
-function SpiralTrack() {
-  return <path d={SCROLL_D} fill="none" stroke="currentColor" strokeOpacity="0.25" strokeWidth="6" strokeLinecap="round" />;
-}
-
-const SpiralProgress = forwardRef<SVGPathElement>(function SpiralProgress(_p, ref) {
-  return (
-    <path ref={ref} d={SCROLL_D} fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" pathLength={1} strokeDasharray="1" strokeDashoffset="1" />
-  );
-});
-

@@ -123,7 +123,7 @@ export type FaqItem = {
   home?: boolean;
 };
 
-export type GalleryItem = { id: string; image: ImageRef; caption?: string; layout?: 'tall' | 'wide' | 'square' };
+export type GalleryItem = { id: string; image: ImageRef; caption?: string; group?: string; layout?: 'tall' | 'wide' | 'square' };
 
 export const LEVEL_LABEL: Record<Level, string> = {
   beginner: 'Beginner',

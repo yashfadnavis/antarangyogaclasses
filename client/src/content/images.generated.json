@@ -2,253 +2,633 @@
   "hero": {
     "src": "/images/hero",
     "maxWidth": 800,
-    "owned": false,
-    "credit": "Yoga Pose by Burst, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/yoga-pose-USCQIUGHQW"
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8001
   },
   "intro": {
     "src": "/images/intro",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "People Woman by Matthew Henry, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/people-woman-AYWO7QN7K7"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1
   },
   "studio": {
     "src": "/images/studio",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Woman Yoga by Bruce Mars, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/woman-yoga-NK0FIGBQJM"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75
   },
   "online": {
     "src": "/images/online",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Yoga Mom by Yoga Mom, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/yoga-mom-ORC8KGJSVS"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1
   },
   "approach": {
     "src": "/images/approach",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Yoga Stretch by Christopher Campbell, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/yoga-stretch-IJ5FMCOR7O"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75
   },
   "atmos-1": {
     "src": "/images/atmos-1",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Incense Scent by Jay Mantri, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/incense-scent-5C9084CBEA"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75
   },
   "atmos-2": {
     "src": "/images/atmos-2",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "People Man by Mali Maeder, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/people-man-0XS1YTHVJ4"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8
   },
   "atmos-3": {
     "src": "/images/atmos-3",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Incense Scent by Milada Vigerova, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/incense-scent-SH7ZEUENNZ"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1
   },
   "atmos-4": {
     "src": "/images/atmos-4",
     "maxWidth": 800,
-    "owned": false,
-    "credit": "Agra Fort: Moti Masjid, view, via rawpixel (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://www.rawpixel.com/image/13963949/image-pattern-watercolour-public-domain"
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.5997
   },
   "program-foundations": {
     "src": "/images/program-foundations",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Male Fitness by Direct Media, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/male-fitness-MB4AFLSZDT"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8
   },
   "program-hatha": {
     "src": "/images/program-hatha",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Yoga tree pose, woman wellness, via rawpixel (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://www.rawpixel.com/image/8809332/photo-image-plant-tree-woman"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8
   },
   "program-vinyasa": {
     "src": "/images/program-vinyasa",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Woman Yoga by Burst, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/woman-yoga-ZM6UUXW2SB"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8
   },
   "program-pranayama": {
     "src": "/images/program-pranayama",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "People Woman by Matthew Henry, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/people-woman-3LG8C13C8D"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8
   },
   "program-private": {
     "src": "/images/program-private",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Free yoga position image, via rawpixel (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://www.rawpixel.com/image/5921924/photo-image-public-domain-leaf-plant"
-  },
-  "gallery-1": {
-    "src": "/images/gallery-1",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Woman Yoga by Burst, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/woman-yoga-PY35Y2APEQ"
-  },
-  "gallery-2": {
-    "src": "/images/gallery-2",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Goverdhun; Upper Portion Palace, Showing by thegetty, via rawpixel (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://www.rawpixel.com/image/14324518/image-art-public-domain-arch"
-  },
-  "gallery-3": {
-    "src": "/images/gallery-3",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Yoga Fitness by Dominik%20Wycis%u0142o, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/yoga-fitness-4S23GF9HGW"
-  },
-  "gallery-4": {
-    "src": "/images/gallery-4",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Woman Yoga by Burst, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/woman-yoga-MM6OVJGYRU"
-  },
-  "gallery-5": {
-    "src": "/images/gallery-5",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "Closeup of teal yoga mat, via rawpixel (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://www.rawpixel.com/image/11515772/closeup-teal-yoga-mat"
-  },
-  "gallery-6": {
-    "src": "/images/gallery-6",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Yoga Pose, via rawpixel (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://www.rawpixel.com/image/5969981/yoga-pose"
-  },
-  "gallery-7": {
-    "src": "/images/gallery-7",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Yoga Stretch by Burst, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/yoga-stretch-OYD9ZOOCCQ"
-  },
-  "gallery-8": {
-    "src": "/images/gallery-8",
-    "maxWidth": 480,
-    "owned": false,
-    "credit": "People Woman by Matthew Henry, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/people-woman-VGXL0IV43X"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8
   },
   "service-back-pain": {
     "src": "/images/service-back-pain",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Free woman doing yoga pose, via rawpixel (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://www.rawpixel.com/image/5928379/photo-image-public-domain-pink-black"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333
   },
   "service-diabetes": {
     "src": "/images/service-diabetes",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Fitness programming Greenville Aquatics &, via rawpixel (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://www.rawpixel.com/image/9658113/image-person-woman-public-domain"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333
   },
   "service-home-trainer": {
     "src": "/images/service-home-trainer",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Mom Yoga by Yoga Mom, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/mom-yoga-JY6NBVDAT9"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333
   },
   "service-weight-loss": {
     "src": "/images/service-weight-loss",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Fitness programming Greenville Aquatics &, via rawpixel (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://www.rawpixel.com/image/9657956/image-people-woman-public-domain"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333
   },
   "service-kids": {
     "src": "/images/service-kids",
-    "maxWidth": 800,
-    "owned": false,
-    "credit": "Yoga Mom by Yoga Mom, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/yoga-mom-SWCXGJMJ59"
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333
   },
   "service-stress": {
     "src": "/images/service-stress",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3327
+  },
+  "banner-1": {
+    "src": "/images/banner-1",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 2.228,
+    "alt": "A group yoga class practising together on mats in an open courtyard in Bhopal"
+  },
+  "banner-2": {
+    "src": "/images/banner-2",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333,
+    "alt": "An elderly couple raising their arms overhead during a yoga session at home"
+  },
+  "banner-3": {
+    "src": "/images/banner-3",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.6004,
+    "alt": "A live online yoga class on a laptop screen, with the teacher guiding a student"
+  },
+  "banner-4": {
+    "src": "/images/banner-4",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 2.2212,
+    "alt": "Students lying on yoga mats on the grass during a morning group class in a Bhopal park"
+  },
+  "banner-5": {
+    "src": "/images/banner-5",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.7778,
+    "alt": "Two students stretching their arms overhead on mats during an evening rooftop class"
+  },
+  "studio-detail": {
+    "src": "/images/studio-detail",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8
+  },
+  "final-cta": {
+    "src": "/images/final-cta",
     "maxWidth": 800,
-    "owned": false,
-    "credit": "Young Woman by Altered Reality, via stocksnap (CC0)",
-    "license": "cc0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://stocksnap.io/photo/young-woman-YRE7TNGEOW"
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75
+  },
+  "age-kids": {
+    "src": "/images/age-kids",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8,
+    "alt": "A young boy stretching forward towards his toes on a purple yoga mat"
+  },
+  "age-adults": {
+    "src": "/images/age-adults",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8,
+    "alt": "Two women holding warrior pose on their mats in the studio"
+  },
+  "age-seniors": {
+    "src": "/images/age-seniors",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.8,
+    "alt": "An elderly couple stretching their arms overhead in their living room"
+  },
+  "gallery-01": {
+    "src": "/images/gallery-01",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 2.228,
+    "alt": "A large group class lying on mats in a sunny courtyard",
+    "category": "outdoor"
+  },
+  "gallery-02": {
+    "src": "/images/gallery-02",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "A man and a woman practising alternate-nostril breathing on mats in the studio",
+    "category": "studio"
+  },
+  "gallery-03": {
+    "src": "/images/gallery-03",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "Two women in warrior pose on their mats in the studio",
+    "category": "studio"
+  },
+  "gallery-04": {
+    "src": "/images/gallery-04",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A man balancing in tree pose with his palms joined at his chest",
+    "category": "studio"
+  },
+  "gallery-05": {
+    "src": "/images/gallery-05",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A man stretching his arms straight overhead on a blue mat in the studio",
+    "category": "studio"
+  },
+  "gallery-06": {
+    "src": "/images/gallery-06",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A man on his back raising one leg towards the ceiling",
+    "category": "studio"
+  },
+  "gallery-07": {
+    "src": "/images/gallery-07",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A man in a seated forward stretch, reaching for his toes",
+    "category": "studio"
+  },
+  "gallery-08": {
+    "src": "/images/gallery-08",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.7494,
+    "alt": "A smiling student squatting in crow-pose preparation in front of a painted Om mural",
+    "category": "studio"
+  },
+  "gallery-09": {
+    "src": "/images/gallery-09",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 2.1033,
+    "alt": "Students resting on mats on the grass during a morning class in a park",
+    "category": "outdoor"
+  },
+  "gallery-10": {
+    "src": "/images/gallery-10",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 2.2212,
+    "alt": "A park class with students lying on mats on the lawn",
+    "category": "outdoor"
+  },
+  "gallery-11": {
+    "src": "/images/gallery-11",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.7778,
+    "alt": "A man seated cross-legged on his mat during an evening rooftop class",
+    "category": "outdoor"
+  },
+  "gallery-12": {
+    "src": "/images/gallery-12",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.7778,
+    "alt": "A student lying in a twist on a rooftop while the teacher watches",
+    "category": "outdoor"
+  },
+  "gallery-13": {
+    "src": "/images/gallery-13",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.7778,
+    "alt": "Two students stretching their arms overhead on an evening rooftop",
+    "category": "outdoor"
+  },
+  "gallery-14": {
+    "src": "/images/gallery-14",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.7778,
+    "alt": "Two students in a seated side stretch on an evening rooftop",
+    "category": "outdoor"
+  },
+  "gallery-15": {
+    "src": "/images/gallery-15",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.7778,
+    "alt": "Two students in a seated forward bend on their mats on a rooftop",
+    "category": "outdoor"
+  },
+  "gallery-16": {
+    "src": "/images/gallery-16",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A man seated cross-legged with his palms joined above his head on a rooftop",
+    "category": "outdoor"
+  },
+  "gallery-17": {
+    "src": "/images/gallery-17",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5625,
+    "alt": "A man stretching forward over his legs on a rooftop mat",
+    "category": "outdoor"
+  },
+  "gallery-18": {
+    "src": "/images/gallery-18",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A man stretching his arms overhead at home",
+    "category": "home"
+  },
+  "gallery-19": {
+    "src": "/images/gallery-19",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A woman raising her arms overhead in her living room",
+    "category": "home"
+  },
+  "gallery-20": {
+    "src": "/images/gallery-20",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An elderly man practising a breathing exercise while seated on a chair",
+    "category": "home"
+  },
+  "gallery-21": {
+    "src": "/images/gallery-21",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An elderly couple stretching their arms up during a home session",
+    "category": "home"
+  },
+  "gallery-22": {
+    "src": "/images/gallery-22",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333,
+    "alt": "An elderly couple doing seated arm exercises at home",
+    "category": "home"
+  },
+  "gallery-23": {
+    "src": "/images/gallery-23",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1.3333,
+    "alt": "An elderly couple with palms joined overhead in a seated stretch",
+    "category": "home"
+  },
+  "gallery-24": {
+    "src": "/images/gallery-24",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An elderly couple seated with palms joined above their heads",
+    "category": "home"
+  },
+  "gallery-25": {
+    "src": "/images/gallery-25",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An elderly couple standing with arms raised in their living room",
+    "category": "home"
+  },
+  "gallery-26": {
+    "src": "/images/gallery-26",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A man in a seated stretch on a floor mat at home, with a woman beside him",
+    "category": "home"
+  },
+  "gallery-27": {
+    "src": "/images/gallery-27",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A woman in a standing side bend in her living room",
+    "category": "home"
+  },
+  "gallery-28": {
+    "src": "/images/gallery-28",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An elderly man in a standing side stretch at home",
+    "category": "home"
+  },
+  "gallery-29": {
+    "src": "/images/gallery-29",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An elderly couple practising standing stretches together at home",
+    "category": "home"
+  },
+  "gallery-30": {
+    "src": "/images/gallery-30",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An older man practising a breathing exercise on a chair while a woman practises beside him",
+    "category": "home"
+  },
+  "gallery-31": {
+    "src": "/images/gallery-31",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A woman practising alternate-nostril breathing while seated at home",
+    "category": "home"
+  },
+  "gallery-32": {
+    "src": "/images/gallery-32",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A woman seated on a rug with her hands clasped, mid-exercise",
+    "category": "home"
+  },
+  "gallery-33": {
+    "src": "/images/gallery-33",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "An elderly man doing a seated arm stretch on a low stool",
+    "category": "home"
+  },
+  "gallery-34": {
+    "src": "/images/gallery-34",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A couple in seated forward stretches at home",
+    "category": "home"
+  },
+  "gallery-35": {
+    "src": "/images/gallery-35",
+    "maxWidth": 800,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A woman bending forward to touch her toes beside her mat",
+    "category": "home"
+  },
+  "gallery-36": {
+    "src": "/images/gallery-36",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A man lifting his legs and hips in a supported shoulder-stand preparation at home",
+    "category": "home"
+  },
+  "gallery-37": {
+    "src": "/images/gallery-37",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A young man in cobra pose on a pink mat",
+    "category": "home"
+  },
+  "gallery-38": {
+    "src": "/images/gallery-38",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A young man in a standing side stretch on a balcony",
+    "category": "home"
+  },
+  "gallery-39": {
+    "src": "/images/gallery-39",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A young man on hands and knees in cat-cow on a pink mat",
+    "category": "home"
+  },
+  "gallery-40": {
+    "src": "/images/gallery-40",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A young man balancing in tree pose with arms overhead on a balcony",
+    "category": "home"
+  },
+  "gallery-41": {
+    "src": "/images/gallery-41",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A girl in a standing side bend on her mat beside an open door",
+    "category": "home"
+  },
+  "gallery-42": {
+    "src": "/images/gallery-42",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.75,
+    "alt": "A young boy reaching for his toes in a seated forward stretch",
+    "category": "kids"
+  },
+  "gallery-43": {
+    "src": "/images/gallery-43",
+    "maxWidth": 1200,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 1,
+    "alt": "A live online class on a laptop, the student mirroring the teacher on screen",
+    "category": "online"
+  },
+  "gallery-44": {
+    "src": "/images/gallery-44",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.496,
+    "alt": "A student stretching sideways at home while her teacher watches on a video call",
+    "category": "online"
+  },
+  "gallery-45": {
+    "src": "/images/gallery-45",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.496,
+    "alt": "A student raising her legs during a one-to-one video class",
+    "category": "online"
+  },
+  "gallery-46": {
+    "src": "/images/gallery-46",
+    "maxWidth": 480,
+    "owned": true,
+    "credit": "Antarang Yoga Classes",
+    "ratio": 0.5839,
+    "alt": "Two students seated in meditation on a group video call",
+    "category": "online"
   }
 }

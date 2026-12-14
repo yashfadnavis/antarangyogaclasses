@@ -1,3 +1,45 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0 1.1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  color: var(--ink);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  cursor: pointer;
+}
+
+.filters button span {
+  color: var(--muted);
+  font-size: var(--fs-xs);
+}
+
+.filters button[aria-pressed='true'] {
+  background: var(--selected-bg);
+  border-color: var(--selected-bg);
+  color: var(--on-brand);
+}
+
+.filters button[aria-pressed='true'] span {
+  color: var(--on-brand);
+}
+
+.filters button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

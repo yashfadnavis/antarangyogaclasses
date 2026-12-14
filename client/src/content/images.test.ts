@@ -24,6 +24,11 @@ describe('image registry', () => {
     for (const [slot, img] of Object.entries(images)) expect(img.alt.length, slot).toBeGreaterThan(12);
   });
 
+  it('uses only the owner\'s own photographs (no stock imagery)', () => {
+    const stock = Object.entries(images).filter(([, img]) => img.src && !img.owned).map(([slot]) => slot);
+    expect(stock).toEqual([]);
+  });
+
   it('never fills the instructor portrait with stock imagery', () => {
     expect(images['instructor-lead'].src).toBeUndefined();
   });

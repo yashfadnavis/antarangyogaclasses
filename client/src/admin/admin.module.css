@@ -883,7 +883,7 @@
 }
 
 .chips button[aria-pressed='true'] {
-  background: var(--button-bg);
+  background: var(--selected-bg);
   border-color: var(--brand-ink);
   color: var(--on-brand);
 }

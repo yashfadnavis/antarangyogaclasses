@@ -37,7 +37,7 @@ export default function FinalCta({ title = ['Your journey inward', 'begins here.
           Choose the way you want to practise. We will help with the rest.
         </p>
         <div className={styles.actions} data-reveal="fade">
-          <ButtonLink to="/studio" variant="light" size="lg">
+          <ButtonLink to="/studio" size="lg">
             Visit the studio
           </ButtonLink>
           <ButtonLink to="/online" variant="ghost-light" size="lg">

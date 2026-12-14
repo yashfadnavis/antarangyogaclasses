@@ -1,23 +1,29 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import PageHeader from '../components/common/PageHeader';
 import Picture from '../components/media/Picture';
 import FinalCta from '../components/sections/FinalCta';
+import ClassVideos from '../components/sections/ClassVideos';
 import { useScrollReveal } from '../components/motion/useScrollReveal';
 import { gallery } from '../content';
+import { GALLERY_GROUPS } from '../content/collections';
 import { getImage } from '../content/images';
 import { useSeo } from '../lib/seo';
 import styles from './Gallery.module.css';
 
 export default function Gallery() {
-  useSeo({ title: 'Gallery', path: '/gallery', description: 'Moments of practice, stillness and the spaces we practise in at Antarang Yoga Classes.' });
+  useSeo({
+    title: 'Gallery: Yoga Classes in Bhopal',
+    path: '/gallery',
+    description: 'Photos and videos from our yoga classes in Bhopal: the Gautam Nagar studio, personal trainer sessions at home, park and rooftop classes, online classes and kids yoga.',
+  });
   const scope = useRef<HTMLDivElement>(null);
   useScrollReveal(scope);
   const dialog = useRef<HTMLDialogElement>(null);
   const opener = useRef<HTMLButtonElement | null>(null);
   const [index, setIndex] = useState<number | null>(null);
-  const anyOwned = gallery.some((g) => getImage(g.image.slot).owned);
-  const anyReal = gallery.some((g) => getImage(g.image.slot).src);
+  const [group, setGroup] = useState<string>('all');
+  const items = useMemo(() => (group === 'all' ? gallery : gallery.filter((g) => g.group === group)), [group]);
 
   const open = (i: number, btn: HTMLButtonElement) => {
     opener.current = btn;
@@ -25,7 +31,7 @@ export default function Gallery() {
     dialog.current?.showModal();
   };
   const close = () => dialog.current?.close();
-  const step = useCallback((d: number) => setIndex((i) => (i === null ? i : (i + d + gallery.length) % gallery.length)), []);
+  const step = useCallback((d: number) => setIndex((i) => (i === null ? i : (i + d + items.length) % items.length)), [items.length]);
 
   useEffect(() => {
     const el = dialog.current;
@@ -46,7 +52,7 @@ export default function Gallery() {
     };
   }, [step]);
 
-  const current = index !== null ? gallery[index] : null;
+  const current = index !== null ? items[index] : null;
   const currentImg = current ? getImage(current.image.slot) : null;
 
   return (
@@ -54,16 +60,23 @@ export default function Gallery() {
       <PageHeader
         title={['Moments of', 'practice.']}
         crumbs={[{ to: '/gallery', label: 'Gallery' }]}
-        intro={
-          anyReal && !anyOwned
-            ? 'Moments of practice and stillness. Photographs of our own studio and classes will be added soon.'
-            : 'Moments of practice, stillness and the spaces we practise in.'
-        }
+        intro="Real photos from our classes in Bhopal: the studio, home sessions with a personal trainer, park and rooftop classes, online classes and our youngest students."
       />
       <section className="section surface-ivory" style={{ paddingTop: 0 }} aria-label="Photographs">
         <div className="container">
+          <div className={styles.filters} role="group" aria-label="Filter photos">
+            {[{ id: 'all', label: 'All photos' }, ...GALLERY_GROUPS].map((f) => {
+              const count = f.id === 'all' ? gallery.length : gallery.filter((g) => g.group === f.id).length;
+              if (!count) return null;
+              return (
+                <button key={f.id} type="button" aria-pressed={group === f.id} onClick={() => setGroup(f.id)}>
+                  {f.label} <span className="t-num">{count}</span>
+                </button>
+              );
+            })}
+          </div>
           <ul role="list" className={styles.grid}>
-            {gallery.map((g, i) => {
+            {items.map((g, i) => {
               const img = getImage(g.image.slot);
               return (
                 <li key={g.id} className={styles[g.layout ?? 'square']} data-reveal="image">
@@ -87,7 +100,7 @@ export default function Gallery() {
             <p className={styles.caption}>
               <span>{current.caption ?? currentImg.alt}</span>
               <span className="t-num">
-                {index! + 1} / {gallery.length}
+                {index! + 1} / {items.length}
               </span>
             </p>
             <button type="button" className={`${styles.ctrl} ${styles.prev}`} onClick={() => step(-1)}>
@@ -105,6 +118,7 @@ export default function Gallery() {
           </div>
         ) : null}
       </dialog>
+      <ClassVideos title={['Watch our', 'classes']} />
       <FinalCta />
     </div>
   );

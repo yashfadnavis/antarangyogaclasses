@@ -22,7 +22,7 @@ export default function CallStrip({
         </div>
         <div className={styles.actions}>
           {contact.phone ? (
-            <ButtonA href={telHref(contact.phone)} variant="light" icon={<Phone size={18} strokeWidth={1.8} />}>
+            <ButtonA href={telHref(contact.phone)} icon={<Phone size={18} strokeWidth={1.8} />}>
               Call {contact.phone}
             </ButtonA>
           ) : null}

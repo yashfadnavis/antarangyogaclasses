@@ -93,7 +93,7 @@ export default function MobileMenu({ open, onClose, returnFocusTo }: Props) {
           </ul>
         </nav>
         <div className={styles.cta} data-item>
-          <ButtonLink to={enquiryPath({ intent: 'trial' })} variant="light" size="lg">
+          <ButtonLink to={enquiryPath({ intent: 'trial' })} size="lg">
             Book a class
           </ButtonLink>
           {hasWhatsApp && wa ? (

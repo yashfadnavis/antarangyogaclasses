@@ -1,0 +1,490 @@
+{
+  "banner-1": {
+    "ratio": "source",
+    "alt": "A group yoga class practising together on mats in an open courtyard in Bhopal",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (7).jpeg",
+    "maxWidth": 1800
+  },
+  "banner-2": {
+    "ratio": "source",
+    "alt": "An elderly couple raising their arms overhead during a yoga session at home",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (16).jpeg",
+    "maxWidth": 1800
+  },
+  "banner-3": {
+    "ratio": 1.6,
+    "position": "centre",
+    "alt": "A live online yoga class on a laptop screen, with the teacher guiding a student",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (5).jpeg",
+    "maxWidth": 1800
+  },
+  "banner-4": {
+    "ratio": "source",
+    "crop": {
+      "b": 0.4
+    },
+    "alt": "Students lying on yoga mats on the grass during a morning group class in a Bhopal park",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06.jpeg",
+    "maxWidth": 1800
+  },
+  "banner-5": {
+    "ratio": "source",
+    "alt": "Two students stretching their arms overhead on mats during an evening rooftop class",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (1).jpeg",
+    "maxWidth": 1800
+  },
+  "hero": {
+    "ratio": 0.8,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (4).jpeg"
+  },
+  "intro": {
+    "ratio": 1,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (4).jpeg"
+  },
+  "studio": {
+    "ratio": 0.75,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (10).jpeg"
+  },
+  "studio-detail": {
+    "ratio": 0.8,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (27).jpeg"
+  },
+  "online": {
+    "ratio": 1,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (5).jpeg"
+  },
+  "approach": {
+    "ratio": 0.75,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (6).jpeg"
+  },
+  "atmos-1": {
+    "ratio": 0.75,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (4).jpeg"
+  },
+  "atmos-2": {
+    "ratio": 0.8,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (12).jpeg"
+  },
+  "atmos-3": {
+    "ratio": 1,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (6).jpeg"
+  },
+  "atmos-4": {
+    "ratio": 1.6,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (1).jpeg"
+  },
+  "program-foundations": {
+    "ratio": 0.8,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (5).jpeg"
+  },
+  "program-hatha": {
+    "ratio": 0.8,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (3).jpeg"
+  },
+  "program-vinyasa": {
+    "ratio": 0.8,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (24).jpeg"
+  },
+  "program-pranayama": {
+    "ratio": 0.8,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (11).jpeg"
+  },
+  "program-private": {
+    "ratio": 0.8,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (2).jpeg"
+  },
+  "service-back-pain": {
+    "ratio": 1.3333333333333333,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (24).jpeg"
+  },
+  "service-diabetes": {
+    "ratio": 1.3333333333333333,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (14).jpeg"
+  },
+  "service-home-trainer": {
+    "ratio": 1.3333333333333333,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (19).jpeg"
+  },
+  "service-weight-loss": {
+    "ratio": 1.3333333333333333,
+    "position": "attention",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (26).jpeg"
+  },
+  "service-kids": {
+    "ratio": 1.3333333333333333,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (29).jpeg"
+  },
+  "service-stress": {
+    "ratio": 1.3333333333333333,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (4).jpeg"
+  },
+  "final-cta": {
+    "ratio": 0.75,
+    "position": "centre",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15.jpeg"
+  },
+  "age-kids": {
+    "ratio": 0.8,
+    "position": "centre",
+    "alt": "A young boy stretching forward towards his toes on a purple yoga mat",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (29).jpeg"
+  },
+  "age-adults": {
+    "ratio": 0.8,
+    "position": "centre",
+    "alt": "Two women holding warrior pose on their mats in the studio",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (10).jpeg"
+  },
+  "age-seniors": {
+    "ratio": 0.8,
+    "position": "centre",
+    "alt": "An elderly couple stretching their arms overhead in their living room",
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (19).jpeg"
+  },
+  "gallery-01": {
+    "ratio": "source",
+    "alt": "A large group class lying on mats in a sunny courtyard",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (7).jpeg"
+  },
+  "gallery-02": {
+    "ratio": "source",
+    "alt": "A man and a woman practising alternate-nostril breathing on mats in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (4).jpeg"
+  },
+  "gallery-03": {
+    "ratio": "source",
+    "alt": "Two women in warrior pose on their mats in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (10).jpeg"
+  },
+  "gallery-04": {
+    "ratio": "source",
+    "alt": "A man balancing in tree pose with his palms joined at his chest",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (3).jpeg"
+  },
+  "gallery-05": {
+    "ratio": "source",
+    "alt": "A man stretching his arms straight overhead on a blue mat in the studio",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (6).jpeg"
+  },
+  "gallery-06": {
+    "ratio": "source",
+    "alt": "A man on his back raising one leg towards the ceiling",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (27).jpeg"
+  },
+  "gallery-07": {
+    "ratio": "source",
+    "alt": "A man in a seated forward stretch, reaching for his toes",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (28).jpeg"
+  },
+  "gallery-08": {
+    "ratio": "source",
+    "alt": "A smiling student squatting in crow-pose preparation in front of a painted Om mural",
+    "category": "studio",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (2).jpeg"
+  },
+  "gallery-09": {
+    "ratio": "source",
+    "alt": "Students resting on mats on the grass during a morning class in a park",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (1).jpeg"
+  },
+  "gallery-10": {
+    "ratio": "source",
+    "alt": "A park class with students lying on mats on the lawn",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "crop": {
+      "b": 0.4
+    },
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06.jpeg"
+  },
+  "gallery-11": {
+    "ratio": "source",
+    "alt": "A man seated cross-legged on his mat during an evening rooftop class",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (32).jpeg"
+  },
+  "gallery-12": {
+    "ratio": "source",
+    "alt": "A student lying in a twist on a rooftop while the teacher watches",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (33).jpeg"
+  },
+  "gallery-13": {
+    "ratio": "source",
+    "alt": "Two students stretching their arms overhead on an evening rooftop",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (1).jpeg"
+  },
+  "gallery-14": {
+    "ratio": "source",
+    "alt": "Two students in a seated side stretch on an evening rooftop",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (2).jpeg"
+  },
+  "gallery-15": {
+    "ratio": "source",
+    "alt": "Two students in a seated forward bend on their mats on a rooftop",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (4).jpeg"
+  },
+  "gallery-16": {
+    "ratio": "source",
+    "alt": "A man seated cross-legged with his palms joined above his head on a rooftop",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15.jpeg"
+  },
+  "gallery-17": {
+    "ratio": "source",
+    "alt": "A man stretching forward over his legs on a rooftop mat",
+    "category": "outdoor",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (5).jpeg"
+  },
+  "gallery-18": {
+    "ratio": "source",
+    "alt": "A man stretching his arms overhead at home",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (5).jpeg"
+  },
+  "gallery-19": {
+    "ratio": "source",
+    "alt": "A woman raising her arms overhead in her living room",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13.jpeg"
+  },
+  "gallery-20": {
+    "ratio": "source",
+    "alt": "An elderly man practising a breathing exercise while seated on a chair",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (11).jpeg"
+  },
+  "gallery-21": {
+    "ratio": "source",
+    "alt": "An elderly couple stretching their arms up during a home session",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (12).jpeg"
+  },
+  "gallery-22": {
+    "ratio": "source",
+    "alt": "An elderly couple doing seated arm exercises at home",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (14).jpeg"
+  },
+  "gallery-23": {
+    "ratio": "source",
+    "alt": "An elderly couple with palms joined overhead in a seated stretch",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (16).jpeg"
+  },
+  "gallery-24": {
+    "ratio": "source",
+    "alt": "An elderly couple seated with palms joined above their heads",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (18).jpeg"
+  },
+  "gallery-25": {
+    "ratio": "source",
+    "alt": "An elderly couple standing with arms raised in their living room",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (19).jpeg"
+  },
+  "gallery-26": {
+    "ratio": "source",
+    "alt": "A man in a seated stretch on a floor mat at home, with a woman beside him",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (2).jpeg"
+  },
+  "gallery-27": {
+    "ratio": "source",
+    "alt": "A woman in a standing side bend in her living room",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (21).jpeg"
+  },
+  "gallery-28": {
+    "ratio": "source",
+    "alt": "An elderly man in a standing side stretch at home",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (22).jpeg"
+  },
+  "gallery-29": {
+    "ratio": "source",
+    "alt": "An elderly couple practising standing stretches together at home",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (23).jpeg"
+  },
+  "gallery-30": {
+    "ratio": "source",
+    "alt": "An older man practising a breathing exercise on a chair while a woman practises beside him",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (5).jpeg"
+  },
+  "gallery-31": {
+    "ratio": "source",
+    "alt": "A woman practising alternate-nostril breathing while seated at home",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (6).jpeg"
+  },
+  "gallery-32": {
+    "ratio": "source",
+    "alt": "A woman seated on a rug with her hands clasped, mid-exercise",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14.jpeg"
+  },
+  "gallery-33": {
+    "ratio": "source",
+    "alt": "An elderly man doing a seated arm stretch on a low stool",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (10).jpeg"
+  },
+  "gallery-34": {
+    "ratio": "source",
+    "alt": "A couple in seated forward stretches at home",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (7).jpeg"
+  },
+  "gallery-35": {
+    "ratio": "source",
+    "alt": "A woman bending forward to touch her toes beside her mat",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (8).jpeg"
+  },
+  "gallery-36": {
+    "ratio": "source",
+    "alt": "A man lifting his legs and hips in a supported shoulder-stand preparation at home",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.13 (1).jpeg"
+  },
+  "gallery-37": {
+    "ratio": "source",
+    "alt": "A young man in cobra pose on a pink mat",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (24).jpeg"
+  },
+  "gallery-38": {
+    "ratio": "source",
+    "alt": "A young man in a standing side stretch on a balcony",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (26).jpeg"
+  },
+  "gallery-39": {
+    "ratio": "source",
+    "alt": "A young man on hands and knees in cat-cow on a pink mat",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (11).jpeg"
+  },
+  "gallery-40": {
+    "ratio": "source",
+    "alt": "A young man balancing in tree pose with arms overhead on a balcony",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.15 (12).jpeg"
+  },
+  "gallery-41": {
+    "ratio": "source",
+    "alt": "A girl in a standing side bend on her mat beside an open door",
+    "category": "home",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (3).jpeg"
+  },
+  "gallery-42": {
+    "ratio": "source",
+    "alt": "A young boy reaching for his toes in a seated forward stretch",
+    "category": "kids",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (29).jpeg"
+  },
+  "gallery-43": {
+    "ratio": "source",
+    "alt": "A live online class on a laptop, the student mirroring the teacher on screen",
+    "category": "online",
+    "maxWidth": 1200,
+    "file": "WhatsApp Image 2026-12-13 at 16.20.06 (5).jpeg"
+  },
+  "gallery-44": {
+    "ratio": "source",
+    "alt": "A student stretching sideways at home while her teacher watches on a video call",
+    "category": "online",
+    "maxWidth": 1200,
+    "crop": {
+      "t": 0.07
+    },
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (30).jpeg"
+  },
+  "gallery-45": {
+    "ratio": "source",
+    "alt": "A student raising her legs during a one-to-one video class",
+    "category": "online",
+    "maxWidth": 1200,
+    "crop": {
+      "t": 0.07
+    },
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (4).jpeg"
+  },
+  "gallery-46": {
+    "ratio": "source",
+    "alt": "Two students seated in meditation on a group video call",
+    "category": "online",
+    "maxWidth": 1200,
+    "crop": {
+      "t": 0.07,
+      "b": 0.14
+    },
+    "file": "WhatsApp Image 2026-12-13 at 16.20.14 (9).jpeg"
+  }
+}

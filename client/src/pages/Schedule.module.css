@@ -44,7 +44,7 @@
 }
 
 .toggle button[aria-pressed='true'] {
-  background: var(--button-bg);
+  background: var(--selected-bg);
   color: var(--on-brand);
 }
 

@@ -1,0 +1,252 @@
+/* Shared styles for the home sections built around real class photos and videos:
+   AgeGroups, ClassVideos, HowItWorks, PhotoStrip. */
+
+.head {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-4);
+  max-width: 48rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.headRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.headRow .eyebrow {
+  display: inline-block;
+  margin-bottom: var(--space-4);
+}
+
+.eyebrow {
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-semibold);
+  color: var(--brand-ink);
+}
+
+.eyebrowLight {
+  border-color: var(--line-on-dark);
+  color: var(--on-brand);
+}
+
+.intro {
+  color: var(--muted);
+}
+
+.introLight {
+  color: var(--on-brand);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(2.5rem, 2rem + 2vw, 3.5rem);
+}
+
+.arrowLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  color: var(--cta-ink);
+  font-weight: var(--fw-semibold);
+  text-decoration: none;
+}
+
+.arrowLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+/* ---- Age groups -------------------------------------------------------- */
+.ages {
+  display: grid;
+  gap: var(--space-5);
+  margin-top: clamp(2.5rem, 2rem + 3vw, 4rem);
+}
+
+.age {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+  background: var(--white);
+  box-shadow: var(--shadow-float);
+}
+
+.ageBody {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  color: var(--muted);
+}
+
+.ageTitle {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-medium);
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+@media (min-width: 900px) {
+  .ages {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ---- Videos ------------------------------------------------------------ */
+.clips {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: clamp(2.5rem, 2rem + 3vw, 4rem);
+}
+
+@media (min-width: 900px) {
+  .clips {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+}
+
+.clip {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.clip figcaption {
+  font-size: var(--fs-small);
+  color: var(--on-brand);
+}
+
+.clipFrame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 9 / 16;
+  border-radius: var(--radius-m);
+  background: var(--brand-deep);
+}
+
+.clipFrame video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.clipBtn {
+  position: absolute;
+  right: var(--space-3);
+  bottom: var(--space-3);
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--cta);
+  color: var(--cta-fg);
+  cursor: pointer;
+  box-shadow: var(--shadow-float);
+}
+
+.clipBtn:focus-visible {
+  outline: 2px solid var(--focus-on-brand);
+  outline-offset: 2px;
+}
+
+/* ---- Steps ------------------------------------------------------------- */
+.steps {
+  display: grid;
+  gap: var(--space-5);
+  margin-top: clamp(2.5rem, 2rem + 3vw, 4rem);
+  padding: 0;
+  list-style: none;
+  counter-reset: none;
+}
+
+.step {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-5) var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--white);
+  color: var(--muted);
+}
+
+.stepNum {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-5);
+  font-family: var(--font-display);
+  font-size: var(--fs-5xl);
+  line-height: 1;
+  color: var(--line-strong);
+}
+
+.stepIcon {
+  justify-self: start;
+  box-sizing: content-box;
+  padding: 0.7rem;
+  border-radius: 50%;
+  background: var(--cta-tint);
+  color: var(--cta-ink);
+}
+
+.stepTitle {
+  font-family: var(--font-display);
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-semibold);
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+@media (min-width: 900px) {
+  .steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ---- Photo mosaic ------------------------------------------------------ */
+.mosaic {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: clamp(9rem, 22vw, 16rem);
+  gap: var(--space-3);
+  margin-top: clamp(2rem, 1.5rem + 2vw, 3rem);
+}
+
+.mosaic li {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+}
+
+.mosaic li:nth-child(1) {
+  grid-row: span 2;
+}
+
+/* 1 large + 6 + 1 wide fills whole rows at both 2 and 4 columns. */
+.mosaic li:nth-child(8) {
+  grid-column: span 2;
+}
+
+@media (min-width: 900px) {
+  .mosaic {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .mosaic li:nth-child(1) {
+    grid-column: span 2;
+  }
+}

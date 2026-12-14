@@ -1,4 +1,5 @@
 import { NAP } from '../lib/nap';
+import { getImage, slotsWithPrefix } from './images';
 import type { FaqItem, GalleryItem, Instructor, PricePlan, Program, ScheduleSlot, Testimonial } from './types';
 
 /*
@@ -92,17 +93,25 @@ export const testimonials: Testimonial[] = [
   },
 ];
 
-/** Gallery uses the image registry; interim licensed images are mood imagery, not the Antarang studio. */
-export const gallery: GalleryItem[] = [
-  { id: 'g1', image: { slot: 'gallery-1' }, layout: 'tall' },
-  { id: 'g2', image: { slot: 'gallery-2' }, layout: 'wide' },
-  { id: 'g3', image: { slot: 'gallery-3' }, layout: 'square' },
-  { id: 'g4', image: { slot: 'gallery-4' }, layout: 'tall' },
-  { id: 'g5', image: { slot: 'gallery-5' }, layout: 'square' },
-  { id: 'g6', image: { slot: 'gallery-6' }, layout: 'wide' },
-  { id: 'g7', image: { slot: 'gallery-7' }, layout: 'tall' },
-  { id: 'g8', image: { slot: 'gallery-8' }, layout: 'square' },
-];
+/** Gallery filter groups, in display order. */
+export const GALLERY_GROUPS = [
+  { id: 'studio', label: 'Studio classes' },
+  { id: 'home', label: 'Personal trainer at home' },
+  { id: 'outdoor', label: 'Park & rooftop' },
+  { id: 'online', label: 'Online classes' },
+  { id: 'kids', label: 'Kids' },
+] as const;
+
+/** Every gallery photo is the owner's own, imported by tools/import-real-photos.mjs (slots gallery-01, gallery-02, ...). */
+export const gallery: GalleryItem[] = slotsWithPrefix('gallery-').map((slot) => {
+  const img = getImage(slot);
+  return {
+    id: slot,
+    image: { slot },
+    group: img.category,
+    layout: img.ratio > 1.2 ? 'wide' : img.ratio < 0.85 ? 'tall' : 'square',
+  };
+});
 
 /**
  * FAQ answers here are general guidance that holds for any well-run yoga class.

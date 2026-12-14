@@ -49,4 +49,4 @@ Where each item goes:
 
 ## 4. Photography
 
-See `docs/ASSET_REQUIREMENTS.md`. The interim images are licensed CC0 mood photography and are **not** Antarang's studio, students or teacher.
+See `docs/ASSET_REQUIREMENTS.md`. Since 2026-12-14 every photo and video on the site is the owner's own (classes, home sessions, online sessions in Bhopal), imported from `Gallery/` with `node tools/import-real-photos.mjs` (selection in `tools/real-photos.json`). A real portrait of the teacher is still pending.
